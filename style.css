@@ -635,3 +635,179 @@ h1 em,h2 em,h3 em,.quote-band em,.footer-top p em{font-family:Georgia,serif;font
   outline: 2px solid #315c48;
   outline-offset: 4px;
 }
+
+/* ==========================================
+   WYOMING SCHOOL — OFFICIAL BRAND IDENTITY
+========================================== */
+
+:root {
+  --wyoming-orange: #b85c17;
+}
+
+/* Logo oficial */
+
+.brand-logo {
+  display: block;
+  width: 145px;
+  height: 72px;
+  object-fit: contain;
+  object-position: center;
+  flex-shrink: 0;
+}
+
+/* Cabeçalho */
+
+.site-header .brand {
+  flex-shrink: 0;
+}
+
+.site-header .brand-logo {
+  mix-blend-mode: multiply;
+}
+
+/* Rodapé */
+
+.brand-footer .brand-logo {
+  width: 220px;
+  height: auto;
+  max-width: 100%;
+  border-radius: 3px;
+}
+
+/* Tablets */
+
+@media (max-width: 1000px) {
+  .site-header .brand-logo {
+    width: 130px;
+    height: 65px;
+  }
+}
+
+/* Dispositivos móveis */
+
+@media (max-width: 700px) {
+  .site-header .brand-logo {
+    width: 112px;
+    height: 58px;
+  }
+
+  .brand-footer .brand-logo {
+    width: 170px;
+  }
+}
+
+/* Celulares menores */
+
+@media (max-width: 390px) {
+  .site-header .brand-logo {
+    width: 95px;
+    height: 52px;
+  }
+
+  .brand-footer .brand-logo {
+    width: 150px;
+  }
+}
+
+/* ==========================================
+   WYOMING SCHOOL — AUTHENTICATION BRAND
+========================================== */
+
+/* Logo na página de acesso */
+
+.auth-header .brand {
+  flex-shrink: 0;
+}
+
+.auth-header .brand-logo {
+  display: block;
+  width: 145px;
+  height: 72px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+/* Logo na página de recuperação */
+
+.recovery-brand {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.recovery-brand a {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+}
+
+.recovery-logo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Ajustes da página de recuperação */
+
+.recovery-card h2 {
+  font-family: var(--display);
+  font-size: 25px;
+  font-weight: 600;
+  letter-spacing: -.04em;
+  margin-bottom: 10px;
+}
+
+.recovery-card section > p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--muted);
+  margin-bottom: 15px;
+}
+
+.recovery-card > a {
+  display: block;
+  margin-top: 20px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--pine);
+}
+
+.recovery-card > a:hover {
+  text-decoration: underline;
+}
+
+/* Responsividade */
+
+@media (max-width: 700px) {
+
+  .auth-header .brand-logo {
+    width: 112px;
+    height: 58px;
+  }
+
+  .recovery-card {
+    width: calc(100% - 32px);
+    margin: 40px auto;
+    padding: 25px;
+  }
+
+  .recovery-brand a {
+    max-width: 200px;
+  }
+
+}
+
+@media (max-width: 390px) {
+
+  .auth-header .brand-logo {
+    width: 95px;
+    height: 52px;
+  }
+
+  .recovery-brand a {
+    max-width: 175px;
+  }
+
+}
