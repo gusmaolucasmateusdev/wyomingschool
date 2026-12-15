@@ -32,7 +32,7 @@ button{font:inherit}
 .header-cta:hover{background:var(--forest);color:var(--cream)}
 .menu-toggle{display:none}
 .hero{height:min(740px,calc(100svh - 116px));min-height:610px;position:relative;background:var(--forest);color:var(--cream);overflow:hidden}
-.hero-image{position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2200&q=88") center 48%/cover;transform:scale(1.02);animation:heroZoom 1.5s ease-out both}
+.hero-image{position:absolute;inset:0;background:url("route66.jpeg") center 48%/cover;transform:scale(1.02);animation:heroZoom 1.5s ease-out both}
 .hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,34,27,.83) 0%,rgba(16,40,31,.58) 46%,rgba(16,40,31,.1) 100%),linear-gradient(0deg,rgba(12,31,25,.35),transparent 35%)}
 .hero-content{position:relative;z-index:1;padding:clamp(95px,13vw,178px) 10% 90px;max-width:970px}
 .eyebrow{display:flex;align-items:center;gap:10px;font-size:9px;letter-spacing:.19em;font-weight:600}
@@ -85,7 +85,7 @@ h1 em,h2 em,h3 em,.quote-band em,.footer-top p em{font-family:Georgia,serif;font
 .level-arrow{margin-left:auto;color:var(--forest);font-size:17px}
 .journey-foot{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:17px;margin-top:49px;font-size:8px;letter-spacing:.15em;color:#73796f}
 .method{display:grid;grid-template-columns:1fr 1fr;background:var(--forest);color:var(--cream);min-height:690px}
-.method-image{position:relative;background:url("https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1400&q=88") center/cover}
+.method-image{position:relative;background:url("w2.jpeg") center/cover}
 .method-image:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,32,25,.48),transparent 45%)}
 .method-image-caption{position:absolute;z-index:1;bottom:29px;left:8%;right:8%;display:flex;justify-content:space-between;font-size:8px;letter-spacing:.15em;color:#f3f0e6}
 .method-content{padding:105px 12% 85px 11%;align-self:center}
