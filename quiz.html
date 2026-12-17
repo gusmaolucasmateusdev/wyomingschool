@@ -581,36 +581,70 @@
       }, 110);
     }
 
-    function showResult() {
+    async function showResult() {
       const correct = correctCount;
       const total = questions.length;
       const pct = Math.round(correct / total * 100);
       const categoryLabel = selectedCategory === "vocabulary" ? "VOCABULÁRIO" : "GRAMÁTICA";
       const topicLabel = getTopicTitle(selectedCategory, selectedTopic).toUpperCase();
       el("resultKicker").textContent = `${categoryLabel} · ${topicLabel}`;
-      el("score").textContent = `${score} pts`;
+      el("score").textContent = "…";
       el("percent").textContent = `${pct}% de aproveitamento`;
       el("resultMeter").style.width = pct + "%";
       document.querySelector('#result [role="progressbar"]').setAttribute("aria-valuenow", pct);
       el("correct").textContent = correct;
       el("wrong").textContent = wrongCount;
-      el("message").textContent =
-        pct === 100 ? "Excelente! Você acertou todas as perguntas e concluiu o desafio." :
-        pct >= 70 ? "Muito bem! Você teve um ótimo desempenho." :
-        pct >= 40 ? "Bom trabalho! Continue praticando." :
-        "Que tal tentar novamente? Você pode melhorar sua pontuação.";
+      el("message").textContent = "Registrando seu resultado...";
       show("result");
-      saveAttempt();
+      await saveAttempt();
     }
 
     async function saveAttempt() {
-      if (!currentUser) return;
+      if (!currentUser) {
+        el("score").textContent = `${score} pts`;
+        el("message").textContent += " Entre na sua conta para salvar seu progresso e receber pontos.";
+        return;
+      }
+
+      // Confere no banco se este aluno já recebeu a recompensa deste tema.
+      // A consulta é feita novamente ao concluir para evitar premiar uma repetição.
+      const { data: previousAttempt, error: checkError } = await supabase
+        .from("quiz_attempts")
+        .select("id")
+        .eq("user_id", currentUser.id)
+        .eq("category", selectedCategory)
+        .eq("topic", selectedTopic)
+        .limit(1)
+        .maybeSingle();
+
+      if (checkError) {
+        console.error("Não foi possível verificar tentativas anteriores:", checkError.message);
+        el("score").textContent = `${score} pts`;
+        el("message").textContent = "Não foi possível confirmar se este desafio já foi pontuado. Seu resultado não foi salvo; atualize a página e tente novamente.";
+        return;
+      }
+
+      const isRepeat = Boolean(previousAttempt);
+      const awardedScore = isRepeat ? 0 : score;
+      el("score").textContent = `${awardedScore} pts`;
+
+      if (isRepeat) {
+        el("message").textContent = "Você já recebeu os pontos deste desafio na primeira conclusão. Pode refazê-lo quantas vezes quiser para praticar, mas novas tentativas não concedem pontos.";
+      } else {
+        const pct = Math.round(correctCount / questions.length * 100);
+        el("message").textContent =
+          pct === 100 ? "Excelente! Você acertou todas as perguntas e concluiu o desafio. Seus pontos foram adicionados ao seu perfil!" :
+          pct >= 70 ? "Muito bem! Você teve um ótimo desempenho. Seus pontos foram adicionados ao seu perfil!" :
+          pct >= 40 ? "Bom trabalho! Seus pontos foram adicionados ao seu perfil. Continue praticando." :
+          "Desafio concluído! Seus pontos foram adicionados ao seu perfil. Continue praticando para melhorar.";
+      }
+
       const { error } = await supabase.from("quiz_attempts").insert({
         user_id: currentUser.id,
         category: selectedCategory,
         topic: selectedTopic,
         difficulty: "beginner",
-        score: score,
+        score: awardedScore,
         correct_answers: correctCount,
         total_questions: questions.length
       });
