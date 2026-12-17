@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#183d32">
+  <title>Quiz - Wyoming School</title>
+  <link rel="icon" type="image/png" href="logo-transparent.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --forest: #183d32;
+      --pine: #315c48;
+      --sage: #a5b59a;
+      --cream: #f3f0e6;
+      --stone: #c9c8b9;
+      --ink: #252b27;
+      --orange: #c85b1b;
+      --orange-dark: #9c4212;
+      --surface: #fffefa;
+      --muted: #59675e;
+      --border: #dcded2;
+      --shadow: 0 12px 36px rgba(24, 61, 50, .07);
+      --heading: "Manrope", "DM Sans", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html, body { margin: 0; min-height: 100%; background: var(--cream); }
+    body {
+      color: var(--ink); font-family: "DM Sans", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+      background: radial-gradient(ellipse at 90% 0%, #e4e8db 0%, transparent 42%), var(--cream);
+    }
+    button, input { font: inherit; }
+    button { -webkit-tap-highlight-color: transparent; cursor: pointer; }
+    button:disabled { cursor: default; }
+    button:focus-visible, input:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+    button, input { transition: background .18s ease, border-color .18s ease, box-shadow .18s ease, transform .18s ease; }
+    h1, h2, strong { font-family: var(--heading); }
+    h1, h2 { color: var(--forest); }
+    .screen { display: none; width: 100%; min-height: 100svh; }
+    .screen.active { display: flex; flex-direction: column; }
+    .welcome-shell, .quiz-shell, .loading-shell, .result-shell, .auth-shell, .ranking-shell, .profile-shell {
+      width: min(100%, 860px); margin: 0 auto; min-height: 100svh;
+      padding: max(24px, env(safe-area-inset-top)) clamp(20px, 4vw, 48px) max(32px, env(safe-area-inset-bottom));
+      display: flex; flex-direction: column;
+    }
+    #welcome .welcome-shell { width: min(100%, 1180px); }
+    .brand-bar { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 4px 0 20px; border-bottom: 1px solid var(--border); margin-bottom: 34px; }
+    .brand-logo { display: block; width: 148px; height: auto; flex: 0 0 auto; object-fit: contain; }
+    #welcome .brand-logo { width: 190px; }
+    .brand-product { margin-left: auto; color: var(--pine); font-weight: 700; font-size: 12px; letter-spacing: .10em; text-transform: uppercase; white-space: nowrap; }
+    .account-bar { display: flex; align-items: center; justify-content: flex-end; gap: 8px; flex-wrap: wrap; }
+    .account-status { flex-basis: 100%; text-align: right; font-size: 12px; color: var(--muted); overflow-wrap: anywhere; }
+    .small-action, .auth-secondary, .back-button, .ranking-filter { border: 1px solid var(--border); background: var(--surface); color: var(--forest); font-weight: 700; }
+    .small-action { border-radius: 9px; padding: 10px 15px; font-size: 13px; }
+    #accountButton { background: var(--forest); color: var(--surface); border-color: var(--forest); }
+    #accountButton:hover, .auth-primary:hover, .restart-button:hover, .start-button:hover { background: var(--pine); border-color: var(--pine); }
+    .small-action:hover, .auth-secondary:hover, .back-button:hover, .ranking-filter:hover { border-color: var(--pine); background: #e9eee4; }
+    .welcome-main { width: 100%; }
+    #welcome .welcome-main { display: grid; grid-template-columns: 1.05fr 1fr; gap: 28px; align-items: stretch; margin-top: clamp(12px, 7vh, 90px); }
+    .welcome-intro { min-height: 390px; border-radius: 22px; background: radial-gradient(ellipse at 100% 100%, #416451 0%, transparent 68%), var(--forest); color: var(--cream); padding: clamp(30px, 4.3vw, 54px); display: flex; flex-direction: column; justify-content: center; position: relative; overflow: hidden; }
+    .welcome-intro::before { content: ""; width: 240px; height: 240px; position: absolute; border: 1px solid rgba(243,240,230,.14); border-radius: 50%; right: -130px; top: -120px; box-shadow: 0 0 0 28px rgba(243,240,230,.045), 0 0 0 56px rgba(243,240,230,.035); pointer-events: none; }
+    .eyebrow, .result-kicker { font-size: 12px; font-weight: 800; color: var(--orange-dark); letter-spacing: .12em; margin: 0 0 15px; text-transform: uppercase; }
+    .welcome-intro .eyebrow { color: #f5b47c; }
+    .welcome-title { font-size: clamp(32px, 4vw, 48px); font-weight: 800; line-height: 1.10; letter-spacing: -.045em; margin: 0 0 17px; }
+    .welcome-intro .welcome-title { color: var(--cream); font-size: clamp(39px, 4.6vw, 60px); }
+    .welcome-copy, .auth-copy { font-size: 16px; color: var(--muted); line-height: 1.6; margin: 0; max-width: 60ch; }
+    .welcome-intro .welcome-copy { color: #e0e8dc; font-size: 17px; }
+    .choice-list { display: grid; gap: 16px; align-content: center; }
+    .category-card { min-height: 145px; text-align: left; display: grid; grid-template-columns: 64px minmax(0, 1fr) 22px; gap: 16px; align-items: center; padding: 23px; width: 100%; background: var(--surface); border: 1px solid var(--border); border-radius: 18px; box-shadow: var(--shadow); color: var(--forest); }
+    .category-card:hover, .topic-card:hover { border-color: var(--pine); transform: translateY(-2px); box-shadow: 0 12px 26px rgba(24,61,50,.10); }
+    .category-card:active, .topic-card:active { transform: translateY(0); }
+    .category-symbol { width: 64px; height: 64px; display: grid; place-items: center; background: #e4ede1; border-radius: 14px; color: var(--forest); font-family: var(--heading); font-size: 17px; font-weight: 800; letter-spacing: -.06em; }
+    [data-category="grammar"] .category-symbol { background: #fae5d2; color: var(--orange-dark); font-size: 26px; }
+    .category-card strong { display: block; font-size: 22px; font-weight: 800; letter-spacing: -.035em; }
+    .category-card small { display: block; font-size: 14px; line-height: 1.4; color: var(--muted); margin-top: 6px; }
+    .category-arrow { font-size: 24px; color: var(--orange-dark); }
+    .text-back { align-self: flex-start; display: inline-flex; align-items: center; padding: 10px 0; background: transparent; color: var(--pine); border: 0; font-weight: 700; font-size: 14px; margin: 0 0 24px; }
+    .text-back:hover { color: var(--orange-dark); }
+    .topic-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; margin-top: 30px; }
+    .topic-card { position: relative; min-height: 102px; display: flex; align-items: center; gap: 14px; text-align: left; padding: 18px 37px 18px 18px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; color: var(--forest); box-shadow: 0 4px 16px rgba(24,61,50,.04); }
+    .topic-card::after { content: "→"; position: absolute; right: 16px; color: var(--orange-dark); font-size: 20px; }
+    .topic-card strong { font-size: 16px; font-weight: 800; line-height: 1.35; overflow-wrap: anywhere; }
+    .topic-icon { background: #e7ede2; border-radius: 12px; width: 48px; height: 48px; display: grid; place-items: center; flex: 0 0 48px; font-size: 23px; }
+    .auth-shell, .ranking-shell, .profile-shell { width: min(100%, 790px); }
+    .auth-shell h1, .ranking-shell h1, .profile-shell h1 { font-size: clamp(32px, 4vw, 46px); letter-spacing: -.045em; margin: 0 0 12px; line-height: 1.12; }
+    .auth-copy { margin-bottom: 26px; }
+    .auth-form, .profile-form { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 24px; display: grid; gap: 13px; box-shadow: var(--shadow); }
+    .auth-form input, .profile-form input { min-width: 0; width: 100%; min-height: 56px; border: 1px solid var(--border); border-radius: 10px; padding: 12px 15px; background: #fbfbf5; color: var(--ink); font-size: 16px; }
+    input::placeholder { color: #657267; opacity: 1; }
+    .auth-primary, .restart-button, .start-button { background: var(--forest); border: 1px solid var(--forest); color: var(--surface); font-weight: 800; border-radius: 11px; min-height: 56px; padding: 12px 18px; font-size: 16px; }
+    .auth-secondary, .back-button { min-height: 54px; border-radius: 11px; padding: 12px 18px; font-size: 15px; }
+    .auth-feedback, .profile-feedback { min-height: 22px; color: var(--muted); font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
+    .ranking-filters { display: grid; gap: 12px; margin: 0 0 24px; }
+    .ranking-filter-group { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+    .ranking-filter { min-height: 40px; padding: 0 15px; border-radius: 999px; font-size: 13px; }
+    .ranking-filter.active, .ranking-filter.active:hover { background: var(--forest); color: var(--surface); border-color: var(--forest); }
+    .ranking-list, .history-list { display: grid; gap: 10px; margin-top: 12px; }
+    .ranking-row, .history-row { display: grid; align-items: center; gap: 12px; padding: 17px; background: var(--surface); border: 1px solid var(--border); border-radius: 13px; }
+    .ranking-row { grid-template-columns: 45px minmax(0,1fr) auto; }
+    .ranking-position { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 10px; font-weight: 800; color: var(--pine); background: #e6ece1; }
+    .ranking-row:first-child { border-color: #d7aa76; background: #fffbf3; }
+    .ranking-row:first-child .ranking-position { color: #7d380e; background: #f6d7ad; }
+    .ranking-row:nth-child(2) .ranking-position { background: #e4e6e2; color: #37463e; }
+    .ranking-row:nth-child(3) .ranking-position { background: #f1ded0; color: #834924; }
+    .ranking-name, .history-title { color: var(--forest); font-weight: 800; overflow-wrap: anywhere; }
+    .ranking-detail, .history-meta { color: var(--muted); font-size: 12px; line-height: 1.5; margin-top: 4px; }
+    .ranking-points, .history-score { font-size: 14px; color: var(--forest); font-weight: 800; white-space: nowrap; }
+    .screen-nav { display: flex; gap: 10px; margin-top: 24px; }
+    .screen-nav button { flex: 1; }
+    .profile-form { grid-template-columns: minmax(0,1fr) auto; margin: 13px 0 0; }
+    .profile-stats { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin: 16px 0 28px; }
+    .profile-stat { background: var(--surface); border: 1px solid var(--border); border-radius: 13px; padding: 17px; min-width: 0; }
+    .profile-stat:first-child { background: var(--forest); color: var(--cream); border-color: var(--forest); }
+    .profile-stat span { display: block; color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+    .profile-stat:first-child span { color: #e1e8dc; }
+    .profile-stat strong { display: block; margin-top: 8px; font-size: clamp(20px,3vw,29px); font-weight: 800; letter-spacing: -.04em; overflow-wrap: anywhere; }
+    .history-row { grid-template-columns: minmax(0,1fr) auto; }
+    .progress-track, .timer-track, .result-meter, .loading-track { height: 8px; background: #dfe5d9; border-radius: 99px; overflow: hidden; }
+    .progress-fill, .timer-fill, .result-meter-fill, .loading-fill { width: 0; height: 100%; border-radius: inherit; background: var(--pine); transition: width .25s ease; }
+    .step-label { font-size: 13px; color: var(--muted); font-weight: 700; margin: 13px 0 0; }
+    .quiz-meta { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin-top: 18px; }
+    .quiz-meta-item { min-width: 0; display: flex; flex-direction: column; gap: 6px; padding: 15px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); }
+    .quiz-meta-item span { font-size: 12px; color: var(--muted); }
+    .quiz-meta-item strong { font-size: clamp(16px,2.5vw,23px); font-weight: 800; color: var(--forest); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+    .quiz-meta-item:nth-child(2) { background: var(--forest); border-color: var(--forest); }
+    .quiz-meta-item:nth-child(2) :is(span,strong) { color: var(--cream); }
+    .quiz-meta-item:nth-child(3) strong { color: var(--orange-dark); }
+    .timer-track { height: 5px; margin-top: 13px; }
+    .timer-fill { width: 100%; background: var(--orange); }
+    .question-content { margin-top: 24px; background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: clamp(22px,4vw,36px); box-shadow: var(--shadow); }
+    .question-title { font-size: clamp(27px,4vw,39px); line-height: 1.2; letter-spacing: -.035em; font-weight: 800; margin: 0 0 28px; overflow-wrap: anywhere; }
+    .options { display: grid; gap: 12px; counter-reset: option; }
+    .option { counter-increment: option; min-height: 68px; display: flex; align-items: center; text-align: left; gap: 15px; width: 100%; padding: 14px 17px; border: 1.5px solid var(--border); border-radius: 12px; color: var(--ink); background: #fbfbf7; font-size: clamp(17px,2.2vw,21px); font-weight: 650; line-height: 1.35; overflow-wrap: anywhere; }
+    .option::before { content: counter(option, upper-alpha); display: grid; place-items: center; flex: 0 0 36px; height: 36px; border-radius: 8px; background: #e7ede2; color: var(--forest); font-size: 14px; font-weight: 800; }
+    .option:hover:not(:disabled) { background: #eef3ea; border-color: var(--pine); }
+    .option.selected { border-color: #32784d; background: #e5f1e6; color: #175132; }
+    .option.selected::before { background: #32784d; color: #fff; }
+    .option[style*="border-color"]::before { background: #b42318; color: white; }
+    .quiz-feedback { min-height: 22px; font-size: 14px; font-weight: 700; line-height: 1.5; margin: 16px 0 0; }
+    .quiz-feedback:empty { min-height: 0; margin: 0; }
+    .bottom, .welcome-footer, .result-footer { margin-top: 24px; }
+    .loading-shell { justify-content: center; }
+    .loading-shell .brand-bar { justify-content: center; border: 0; margin: 0 0 20px; padding: 0; }
+    .loading-shell .brand-logo { width: 195px; }
+    .loading-shell .brand-product { display: none; }
+    .loading-shell main { padding: 34px; background: var(--surface); border: 1px solid var(--border); border-radius: 18px; box-shadow: var(--shadow); text-align: center; }
+    .loading-copy { color: var(--forest); font-family: var(--heading); font-size: clamp(20px,3vw,28px); font-weight: 800; margin: 0 0 28px; }
+    .loading-track { height: 12px; }
+    .loading-fill { background: var(--orange); transition: width .11s linear; }
+    .loading-number { color: var(--pine); margin-top: 18px; font-weight: 800; font-variant-numeric: tabular-nums; }
+    .result-main { text-align: center; border-radius: 20px; padding: clamp(25px,5vw,45px); background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow); }
+    .result-title { font-size: clamp(30px,4vw,44px); margin: 0; letter-spacing: -.04em; }
+    .result-score { display: block; margin: 24px 0 0; font-family: var(--heading); font-size: clamp(48px,8vw,82px); color: var(--forest); font-weight: 800; letter-spacing: -.055em; line-height: 1.1; overflow-wrap: anywhere; }
+    .result-percent { color: var(--muted); font-size: 16px; margin-top: 9px; }
+    .result-meter { margin-top: 26px; height: 10px; }
+    .result-meter-fill { background: var(--orange); }
+    .result-message { color: var(--muted); font-size: 16px; line-height: 1.6; max-width: 48ch; margin: 20px auto; }
+    .result-details { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin-top: 24px; color: var(--muted); font-weight: 600; font-size: 14px; }
+    .result-details > div { background: #edf2e8; border-radius: 13px; padding: 16px; }
+    .result-details > div:last-child { background: #f7eee3; }
+    .result-details strong { display: block; color: var(--forest); font-size: 30px; margin-top: 6px; font-weight: 800; }
+    .result-footer button, .welcome-footer button, .back-button { width: 100%; }
+    @media(max-width: 760px) {
+      .brand-bar { margin-bottom: 24px; }
+      #welcome .brand-bar { align-items: flex-start; flex-direction: column; gap: 12px; }
+      #welcome .brand-logo { width: 154px; }
+      .account-bar { width: 100%; justify-content: flex-start; }
+      .account-status { text-align: left; }
+      #welcome .welcome-main { grid-template-columns: 1fr; margin-top: 0; gap: 16px; }
+      .welcome-intro { min-height: 230px; padding: 30px 24px; }
+      .category-card { min-height: 102px; padding: 17px; grid-template-columns: 52px minmax(0,1fr) 21px; gap: 12px; }
+      .category-symbol { width: 52px; height: 52px; }
+      .category-card strong { font-size: 19px; }
+      .category-card small { font-size: 13px; }
+    }
+    @media(max-width: 500px) {
+      .brand-logo { width: 120px; }
+      .brand-product { font-size: 10px; }
+      .brand-bar { padding-bottom: 14px; margin-bottom: 20px; }
+      .welcome-title { font-size: 33px; }
+      .welcome-intro .welcome-title { font-size: 39px; }
+      .topic-grid { grid-template-columns: 1fr; gap: 10px; }
+      .topic-card { min-height: 78px; padding: 14px 36px 14px 14px; }
+      .auth-form, .profile-form { padding: 15px; }
+      .profile-form { grid-template-columns: 1fr; }
+      .profile-stats, .quiz-meta { gap: 7px; }
+      .profile-stat, .quiz-meta-item { padding: 11px 8px; }
+      .profile-stat span, .quiz-meta-item span { font-size: 11px; }
+      .question-content { padding: 21px 16px; margin-top: 18px; }
+      .question-title { margin-bottom: 22px; }
+      .option { min-height: 61px; gap: 10px; padding: 11px; }
+      .option::before { flex-basis: 30px; height: 30px; }
+      .ranking-row { gap: 9px; padding: 12px; grid-template-columns: 36px minmax(0,1fr) auto; }
+      .ranking-position { width: 34px; height: 34px; }
+      .ranking-points, .history-score { font-size: 12px; }
+      .screen-nav { flex-wrap: wrap; }
+      .screen-nav button { flex: 1 1 135px; }
+    }
+    @media(prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <section class="screen active" id="welcome">
+    <div class="welcome-shell">
+      <div class="brand-bar"><img class="brand-logo" src="logo-transparent.png" alt="Wyoming School" width="1735" height="907"><div class="account-bar">
+          <span class="account-status" id="accountStatus">Você não está conectado.</span>
+          <button class="small-action" id="accountButton" type="button">Entrar / Cadastrar</button>
+          <button class="small-action" id="profileButton" type="button" hidden>Meu progresso</button>
+          <button class="small-action" id="rankingButton" type="button">Ranking</button>
+          <button class="small-action" id="logoutButton" type="button" hidden>Sair</button>
+        </div></div>
+      <main class="welcome-main">
+        <div class="welcome-intro">
+        <div class="eyebrow">ENGLISH QUIZ</div>
+
+        <h1 class="welcome-title">O que você quer praticar?</h1>
+        <p class="welcome-copy">Escolha uma área para começar a aprender inglês.</p>
+        </div>
+        <div class="choice-list">
+          <button class="category-card" data-category="vocabulary"><span class="category-symbol">A B C</span><span><strong>Vocabulário</strong><small>Palavras e expressões em inglês</small></span><span class="category-arrow">→</span></button>
+          <button class="category-card" data-category="grammar"><span class="category-symbol">Aa</span><span><strong>Gramática</strong><small>Regras e estruturas do idioma</small></span><span class="category-arrow">→</span></button>
+        </div>
+      </main>
+    </div>
+  </section>
+
+  <section class="screen" id="topics">
+    <div class="welcome-shell">
+      <div class="brand-bar"><img class="brand-logo" src="logo-transparent.png" alt="Wyoming School" width="1735" height="907"><span class="brand-product">English Quiz</span></div>
+      <main class="welcome-main">
+        <button class="text-back" id="categoryBack">← Voltar</button>
+        <div class="eyebrow" id="topicEyebrow">VOCABULÁRIO</div>
+        <h1 class="welcome-title" id="topicTitle">Escolha um tema</h1>
+        <p class="welcome-copy" id="topicCopy">Selecione o assunto que deseja praticar.</p>
+        <div class="topic-grid" id="topicGrid"></div>
+      </main>
+    </div>
+  </section>
+
+  <section class="screen" id="auth">
+    <div class="auth-shell">
+      <div class="brand-bar"><img class="brand-logo" src="logo-transparent.png" alt="Wyoming School" width="1735" height="907"><span class="brand-product">English Quiz</span></div>
+      <button class="text-back" id="authBack" type="button">← Voltar</button>
+      <div class="eyebrow">SUA CONTA</div>
+      <h1 id="authTitle">Entre ou crie sua conta</h1>
+      <p class="auth-copy">Entre para salvar seus resultados e aparecer no ranking geral.</p>
+      <form class="auth-form" id="authForm">
+        <input id="displayName" type="text" placeholder="Seu nome (para cadastro)" autocomplete="name" maxlength="40">
+        <input id="authEmail" type="email" placeholder="Seu e-mail" autocomplete="email" required>
+        <input id="authPassword" type="password" placeholder="Senha (mínimo de 6 caracteres)" autocomplete="current-password" minlength="6" required>
+        <button class="auth-primary" id="signupButton" type="button">Criar conta</button>
+        <button class="auth-secondary" id="loginButton" type="submit">Entrar</button>
+      </form>
+      <p class="auth-feedback" id="authFeedback" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="screen" id="ranking">
+    <div class="ranking-shell">
+      <div class="brand-bar"><img class="brand-logo" src="logo-transparent.png" alt="Wyoming School" width="1735" height="907"><span class="brand-product">English Quiz</span></div>
+      <button class="text-back" id="rankingBack" type="button">← Voltar</button>
+      <div class="eyebrow">CLASSIFICAÇÃO</div>
+      <h1>Ranking geral</h1>
+      <p class="auth-copy" id="rankingDescription">Veja quem está no topo e acompanhe sua evolução.</p>
+      <div class="ranking-filters" aria-label="Filtros do ranking">
+        <div class="ranking-filter-group" aria-label="Período">
+          <button class="ranking-filter active" type="button" data-period="all">Geral</button>
+          <button class="ranking-filter" type="button" data-period="week">Últimos 7 dias</button>
+          <button class="ranking-filter" type="button" data-period="month">Este mês</button>
+        </div>
+        <div class="ranking-filter-group" aria-label="Categoria">
+          <button class="ranking-filter active" type="button" data-ranking-category="all">Todas</button>
+          <button class="ranking-filter" type="button" data-ranking-category="vocabulary">Vocabulary</button>
+          <button class="ranking-filter" type="button" data-ranking-category="grammar">Grammar</button>
+        </div>
+      </div>
+      <div class="ranking-list" id="rankingList">
+        <p class="auth-feedback">Carregando ranking...</p>
+      </div>
+      <div class="screen-nav">
+        <button class="auth-secondary" id="rankingRefresh" type="button">Atualizar ranking</button>
+        <button class="auth-primary" id="rankingLogin" type="button">Minha conta</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen" id="profile">
+    <div class="profile-shell">
+      <div class="brand-bar"><img class="brand-logo" src="logo-transparent.png" alt="Wyoming School" width="1735" height="907"><span class="brand-product">English Quiz</span></div>
+      <button class="text-back" id="profileBack" type="button">← Voltar</button>
+      <div class="eyebrow">ÁREA DO ALUNO</div>
+      <h1>Meu progresso</h1>
+      <p class="auth-copy" id="profileEmail">Acompanhe seu desempenho nos desafios.</p>
+      <h2 style="font-size:18px;margin:28px 0 0">Seu perfil</h2>
+      <form class="profile-form" id="profileForm">
+        <input id="profileName" type="text" maxlength="40" placeholder="Seu nome de exibição" required>
+        <button class="auth-primary" type="submit" style="padding:0 20px">Salvar nome</button>
+      </form>
+      <p class="profile-feedback" id="profileFeedback" aria-live="polite"></p>
+      <h2 style="font-size:18px;margin:25px 0 0">Resumo</h2>
+      <div class="profile-stats">
+        <div class="profile-stat"><span>Pontos totais</span><strong id="profilePoints">0</strong></div>
+        <div class="profile-stat"><span>Desafios</span><strong id="profileAttempts">0</strong></div>
+        <div class="profile-stat"><span>Aproveitamento</span><strong id="profileAccuracy">0%</strong></div>
+      </div>
+      <h2 style="font-size:18px;margin:0">Histórico de desafios</h2>
+      <div class="history-list" id="historyList"><p class="auth-feedback">Carregando histórico...</p></div>
+      <div class="screen-nav">
+        <button class="auth-secondary" id="profileRefresh" type="button">Atualizar</button>
+        <button class="auth-primary" id="profileRanking" type="button">Ver ranking</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen" id="quiz">
+    <div class="quiz-shell">
+      <div class="brand-bar"><img class="brand-logo" src="logo-transparent.png" alt="Wyoming School" width="1735" height="907"><span class="brand-product">English Quiz</span></div>
+      <header>
+        <div class="progress-track" role="progressbar" aria-label="Progresso do quiz" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="progress-fill" id="progress"></div>
+        </div>
+        <p class="step-label" id="step">Pergunta 1 de 5</p>
+        <div class="quiz-meta">
+          <div class="quiz-meta-item"><span>Tempo restante</span><strong id="timer">00:30</strong></div>
+          <div class="quiz-meta-item"><span>Pontuação</span><strong id="currentScore">0 pts</strong></div>
+          <div class="quiz-meta-item"><span>Esta pergunta</span><strong id="questionPoints">+100 pts</strong></div>
+        </div>
+        <div class="timer-track"><div class="timer-fill" id="timerFill"></div></div>
+      </header>
+      <main class="question-content">
+        <h1 class="question-title" id="question"></h1>
+        <div class="options" id="options"></div>
+        <p class="quiz-feedback" id="feedback" aria-live="polite"></p>
+      </main>
+    </div>
+  </section>
+
+  <section class="screen" id="loading">
+    <div class="loading-shell">
+      <div class="brand-bar"><img class="brand-logo" src="logo-transparent.png" alt="Wyoming School" width="1735" height="907"><span class="brand-product">English Quiz</span></div>
+      <main>
+        <p class="loading-copy">Preparando seu resultado...</p>
+        <div class="loading-track"><div class="loading-fill" id="loadingFill"></div></div>
+        <div class="loading-number" id="loadingNumber">0%</div>
+      </main>
+    </div>
+  </section>
+
+  <section class="screen" id="result">
+    <div class="result-shell">
+      <div class="brand-bar"><img class="brand-logo" src="logo-transparent.png" alt="Wyoming School" width="1735" height="907"><span class="brand-product">English Quiz</span></div>
+      <main class="result-main">
+        <div class="result-kicker" id="resultKicker">SEU RESULTADO</div>
+        <h1 class="result-title">Quiz concluído!</h1>
+        <div class="result-score" id="score">0/7</div>
+        <div class="result-percent" id="percent">0% de aproveitamento</div>
+        <div class="result-meter" role="progressbar" aria-label="Pontuação" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="result-meter-fill" id="resultMeter"></div>
+        </div>
+        <p class="result-message" id="message"></p>
+        <div class="result-details">
+          <div>Acertos<strong id="correct">0</strong></div>
+          <div>Erros<strong id="wrong">0</strong></div>
+        </div>
+      </main>
+      <footer class="result-footer">
+        <button class="restart-button" id="restart">Refazer quiz</button>
+      </footer>
+    </div>
+  </section>
+
+  <script type="module">
+    import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
+
+    const SUPABASE_URL = "https://nvbxrjkqrhkvtrlyfccr.supabase.co";
+    const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_sJdRxsE8vraRZ6__Gw12Xw_Y-UEV2Cc";
+    const supabase = createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+    let currentUser = null;
+
+    const topicTitles = {
+      "vocabulary": [
+            [
+                  "body",
+                  "🫀",
+                  "Partes do corpo"
+            ],
+            [
+                  "food",
+                  "🍎",
+                  "Alimentos"
+            ],
+            [
+                  "objects",
+                  "🪑",
+                  "Objetos do dia a dia"
+            ],
+            [
+                  "family",
+                  "👨‍👩‍👧‍👦",
+                  "Membros da família"
+            ],
+            [
+                  "places",
+                  "📍",
+                  "Lugares"
+            ],
+            [
+                  "verbs",
+                  "🏃",
+                  "Verbos"
+            ],
+            [
+                  "adjectives",
+                  "✨",
+                  "Adjetivos"
+            ],
+            [
+                  "general",
+                  "🌎",
+                  "Geral"
+            ]
+      ],
+      "grammar": [
+            [
+                  "verbs",
+                  "🔤",
+                  "Verbo to be"
+            ],
+            [
+                  "articles",
+                  "📝",
+                  "Artigos a, an e the"
+            ],
+            [
+                  "present",
+                  "⏳",
+                  "Simple Present"
+            ]
+      ]
+};
+    function getTopicTitle(category, topic) {
+      return topicTitles[category]?.find(item => item[0] === topic)?.[2] || topic;
+    }
+    let questions = [];
+    let selectedCategory = "";
+    let selectedTopic = "";
+    const ids = ["welcome", "topics", "auth", "ranking", "profile", "quiz", "loading", "result"];
+    let index = 0;
+    let answers = [];
+    let locked = false;
+    let loadingTimer = null;
+    let questionTimer = null;
+    let advanceTimer = null;
+    let restartTimer = null;
+    let timeLeft = 30;
+    let score = 0;
+    let correctCount = 0;
+    let wrongCount = 0;
+    const QUESTION_TIME = 30;
+    const DEFAULT_POINTS = 100;
+    const el = id => document.getElementById(id);
+
+    function show(id) {
+      ids.forEach(name => el(name).classList.toggle("active", name === id));
+    }
+
+    function clearQuestionTimer() {
+      if (questionTimer) window.clearInterval(questionTimer);
+      questionTimer = null;
+    }
+
+    function startQuestionTimer() {
+      clearQuestionTimer();
+      timeLeft = QUESTION_TIME;
+      updateTimerDisplay();
+      questionTimer = window.setInterval(() => {
+        timeLeft = Math.max(0, timeLeft - 1);
+        updateTimerDisplay();
+        if (timeLeft <= 0) failQuiz("Tempo esgotado! Você terá uma nova tentativa.");
+      }, 1000);
+    }
+
+    function updateTimerDisplay() {
+      el("timer").textContent = `00:${String(timeLeft).padStart(2, "0")}`;
+      el("timerFill").style.width = `${(timeLeft / QUESTION_TIME) * 100}%`;
+      el("timerFill").style.background = timeLeft <= 10 ? "#b42318" : "#c85b1b";
+    }
+
+    function renderQuestion() {
+      clearQuestionTimer();
+      locked = false;
+      const q = questions[index];
+      const points = q.points ?? DEFAULT_POINTS;
+      const percent = ((index + 1) / questions.length) * 100;
+      el("progress").style.width = percent + "%";
+      document.querySelector('#quiz [role="progressbar"]').setAttribute("aria-valuenow", Math.round(percent));
+      el("step").textContent = `Pergunta ${index + 1} de ${questions.length}`;
+      el("question").textContent = q.question;
+      el("currentScore").textContent = `${score} pts`;
+      el("questionPoints").textContent = `+${points} pts`;
+      el("feedback").textContent = "";
+      el("options").replaceChildren();
+
+      q.options.forEach((label, optionIndex) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "option";
+        button.textContent = label;
+        button.setAttribute("aria-pressed", "false");
+        button.addEventListener("click", () => choose(optionIndex));
+        el("options").appendChild(button);
+      });
+      startQuestionTimer();
+    }
+
+    function failQuiz(reason) {
+      if (locked) return;
+      locked = true;
+      clearQuestionTimer();
+      wrongCount++;
+      [...el("options").children].forEach(button => { button.disabled = true; });
+      el("feedback").textContent = `${reason} Reiniciando o tema...`;
+      el("feedback").style.color = "#b42318";
+      restartTimer = window.setTimeout(() => startTopic(selectedCategory, selectedTopic), 1200);
+    }
+
+    function choose(optionIndex) {
+      if (locked) return;
+      locked = true;
+      clearQuestionTimer();
+      const q = questions[index];
+      const points = q.points ?? DEFAULT_POINTS;
+      const buttons = [...el("options").children];
+      buttons.forEach((button, i) => {
+        button.disabled = true;
+        if (i === q.answer) button.classList.add("selected");
+      });
+
+      if (optionIndex !== q.answer) {
+        buttons[optionIndex].style.borderColor = "#b42318";
+        buttons[optionIndex].style.background = "#fff7f6";
+        locked = false;
+        failQuiz("Resposta incorreta!");
+        return;
+      }
+
+      answers[index] = optionIndex;
+      score += points;
+      correctCount++;
+      el("currentScore").textContent = `${score} pts`;
+      el("feedback").textContent = `Muito bem! +${points} pontos.`;
+      el("feedback").style.color = "#247443";
+      advanceTimer = window.setTimeout(() => {
+        if (index < questions.length - 1) {
+          index++;
+          renderQuestion();
+        } else {
+          beginLoading();
+        }
+      }, 550);
+    }
+
+    function beginLoading() {
+      clearQuestionTimer();
+      show("loading");
+      let progress = 0;
+      el("loadingFill").style.width = "0%";
+      el("loadingNumber").textContent = "0%";
+      loadingTimer = window.setInterval(() => {
+        progress = Math.min(100, progress + Math.ceil(Math.random() * 7));
+        el("loadingFill").style.width = progress + "%";
+        el("loadingNumber").textContent = progress + "%";
+        if (progress >= 100) {
+          window.clearInterval(loadingTimer);
+          window.setTimeout(showResult, 300);
+        }
+      }, 110);
+    }
+
+    function showResult() {
+      const correct = correctCount;
+      const total = questions.length;
+      const pct = Math.round(correct / total * 100);
+      const categoryLabel = selectedCategory === "vocabulary" ? "VOCABULÁRIO" : "GRAMÁTICA";
+      const topicLabel = getTopicTitle(selectedCategory, selectedTopic).toUpperCase();
+      el("resultKicker").textContent = `${categoryLabel} · ${topicLabel}`;
+      el("score").textContent = `${score} pts`;
+      el("percent").textContent = `${pct}% de aproveitamento`;
+      el("resultMeter").style.width = pct + "%";
+      document.querySelector('#result [role="progressbar"]').setAttribute("aria-valuenow", pct);
+      el("correct").textContent = correct;
+      el("wrong").textContent = wrongCount;
+      el("message").textContent =
+        pct === 100 ? "Excelente! Você acertou todas as perguntas e concluiu o desafio." :
+        pct >= 70 ? "Muito bem! Você teve um ótimo desempenho." :
+        pct >= 40 ? "Bom trabalho! Continue praticando." :
+        "Que tal tentar novamente? Você pode melhorar sua pontuação.";
+      show("result");
+      saveAttempt();
+    }
+
+    async function saveAttempt() {
+      if (!currentUser) return;
+      const { error } = await supabase.from("quiz_attempts").insert({
+        user_id: currentUser.id,
+        category: selectedCategory,
+        topic: selectedTopic,
+        difficulty: "beginner",
+        score: score,
+        correct_answers: correctCount,
+        total_questions: questions.length
+      });
+      if (error) {
+        console.error("Não foi possível salvar o resultado:", error.message);
+        el("message").textContent += " Seu resultado não foi salvo na nuvem. Tente novamente mais tarde.";
+      }
+    }
+
+    const topicOptions = {
+      vocabulary: [
+        ["body", "🫀", "Partes do corpo"],
+        ["food", "🍎", "Alimentos"],
+        ["objects", "🪑", "Objetos do dia a dia"],
+        ["family", "👨‍👩‍👧‍👦", "Membros da família"],
+        ["places", "📍", "Lugares"],
+        ["verbs", "🏃", "Verbos"],
+        ["adjectives", "✨", "Adjetivos"],
+        ["general", "🌎", "Geral"]
+      ],
+      grammar: [
+        ["verbs", "🔤", "Verbo to be"],
+        ["articles", "📝", "Artigos a, an e the"],
+        ["present", "⏳", "Simple Present"]
+      ]
+    };
+
+    function renderTopics(category) {
+      selectedCategory = category;
+      const isVocabulary = category === "vocabulary";
+      el("topicEyebrow").textContent = isVocabulary ? "VOCABULÁRIO" : "GRAMÁTICA";
+      el("topicTitle").textContent = "Escolha um tema";
+      el("topicCopy").textContent = isVocabulary
+        ? "Qual assunto você quer aprender?"
+        : "Qual conteúdo você quer praticar?";
+      el("topicGrid").replaceChildren();
+      topicOptions[category].forEach(([key, icon, title]) => {
+        const button = document.createElement("button");
+        button.className = "topic-card";
+        button.innerHTML = `<span class="topic-icon">${icon}</span><strong>${title}</strong>`;
+        button.addEventListener("click", () => startTopic(category, key));
+        el("topicGrid").appendChild(button);
+      });
+      show("topics");
+    }
+
+    function shuffleArray(items) {
+      const shuffled = [...items];
+      for (let i = shuffled.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+      }
+      return shuffled;
+    }
+
+    async function startTopic(category, topic) {
+      clearQuestionTimer();
+      if (advanceTimer) window.clearTimeout(advanceTimer);
+      if (restartTimer) window.clearTimeout(restartTimer);
+      selectedCategory = category;
+      selectedTopic = topic;
+      if (loadingTimer) window.clearInterval(loadingTimer);
+
+      // As perguntas agora são carregadas diretamente do Supabase.
+      show("loading");
+      el("loadingFill").style.width = "35%";
+      el("loadingNumber").textContent = "35%";
+      const { data, error } = await supabase
+        .from("quiz_questions")
+        .select("question, options, answer, points")
+        .eq("category", category)
+        .eq("topic", topic)
+        .eq("active", true);
+
+      if (error) {
+        console.error("Erro ao carregar perguntas:", error.message);
+        show("topics");
+        alert("Não foi possível carregar as perguntas. Verifique a conexão e tente novamente.");
+        return;
+      }
+      if (!data || data.length === 0) {
+        show("topics");
+        alert("Ainda não há perguntas cadastradas para este tema.");
+        return;
+      }
+
+      questions = shuffleArray(data.map(item => ({
+        question: item.question,
+        options: item.options,
+        answer: Number(item.answer),
+        points: Number(item.points ?? DEFAULT_POINTS)
+      })));
+      index = 0;
+      answers = Array(questions.length).fill(null);
+      score = 0;
+      correctCount = 0;
+      wrongCount = 0;
+      el("feedback").style.color = "#555";
+      show("quiz");
+      renderQuestion();
+    }
+
+    document.querySelectorAll("[data-category]").forEach(button => {
+      button.addEventListener("click", () => renderTopics(button.dataset.category));
+    });
+    el("categoryBack").addEventListener("click", () => show("welcome"));
+
+    el("restart").addEventListener("click", () => {
+      clearQuestionTimer();
+      if (loadingTimer) window.clearInterval(loadingTimer);
+      if (advanceTimer) window.clearTimeout(advanceTimer);
+      if (restartTimer) window.clearTimeout(restartTimer);
+      index = 0;
+      answers = [];
+      score = 0;
+      correctCount = 0;
+      wrongCount = 0;
+      show("welcome");
+    });
+
+    async function refreshSession() {
+      const { data: { session } } = await supabase.auth.getSession();
+      currentUser = session?.user ?? null;
+      updateAccountUI();
+    }
+
+    function updateAccountUI() {
+      const status = el("accountStatus");
+      const accountButton = el("accountButton");
+      const logoutButton = el("logoutButton");
+      const profileButton = el("profileButton");
+      if (currentUser) {
+        const label = currentUser.user_metadata?.display_name || currentUser.email || "Aluno conectado";
+        status.textContent = `Conectado como ${label}`;
+        accountButton.textContent = "Minha conta";
+        logoutButton.hidden = false;
+        profileButton.hidden = false;
+      } else {
+        status.textContent = "Você não está conectado.";
+        accountButton.textContent = "Entrar / Cadastrar";
+        logoutButton.hidden = true;
+        profileButton.hidden = true;
+      }
+    }
+
+    async function signUp() {
+      const displayName = el("displayName").value.trim();
+      const email = el("authEmail").value.trim();
+      const password = el("authPassword").value;
+      const feedback = el("authFeedback");
+      if (!displayName) {
+        feedback.textContent = "Digite seu nome para criar a conta.";
+        return;
+      }
+      if (password.length < 6) {
+        feedback.textContent = "A senha precisa ter pelo menos 6 caracteres.";
+        return;
+      }
+      feedback.textContent = "Criando sua conta...";
+      const { data, error } = await supabase.auth.signUp({
+        email,
+        password,
+        options: { data: { display_name: displayName } }
+      });
+      if (error) {
+        feedback.textContent = error.message;
+        return;
+      }
+      currentUser = data.session?.user ?? null;
+      if (data.session) {
+        feedback.textContent = "Conta criada! Você já está conectado.";
+      } else {
+        feedback.textContent = "Cadastro iniciado! Verifique seu e-mail para confirmar a conta e depois entre.";
+      }
+      updateAccountUI();
+    }
+
+    async function signIn(event) {
+      event.preventDefault();
+      const email = el("authEmail").value.trim();
+      const password = el("authPassword").value;
+      const feedback = el("authFeedback");
+      feedback.textContent = "Entrando...";
+      const { data, error } = await supabase.auth.signInWithPassword({ email, password });
+      if (error) {
+        feedback.textContent = error.message;
+        return;
+      }
+      currentUser = data.user;
+      updateAccountUI();
+      feedback.textContent = "Login realizado com sucesso!";
+      window.setTimeout(() => show("welcome"), 700);
+    }
+
+    async function signOut() {
+      const { error } = await supabase.auth.signOut();
+      if (error) {
+        el("accountStatus").textContent = "Não foi possível sair da conta.";
+        return;
+      }
+      currentUser = null;
+      updateAccountUI();
+    }
+
+    let rankingPeriod = "all";
+    let rankingCategory = "all";
+
+    async function loadLeaderboard() {
+      const list = el("rankingList");
+      const description = el("rankingDescription");
+      list.innerHTML = '<p class="auth-feedback">Carregando ranking...</p>';
+      const now = new Date();
+      let query = supabase.from("quiz_attempts")
+        .select("user_id,category,score,completed_at")
+        .order("completed_at", { ascending: false })
+        .limit(10000);
+      if (rankingPeriod === "week") {
+        const since = new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000);
+        query = query.gte("completed_at", since.toISOString());
+      } else if (rankingPeriod === "month") {
+        const monthStart = new Date(now.getFullYear(), now.getMonth(), 1);
+        query = query.gte("completed_at", monthStart.toISOString());
+      }
+      if (rankingCategory !== "all") query = query.eq("category", rankingCategory);
+
+      const [{ data: attempts, error: attemptsError }, { data: profiles, error: profilesError }] = await Promise.all([
+        query,
+        supabase.from("profiles").select("id,display_name").limit(10000)
+      ]);
+      if (attemptsError || profilesError) {
+        list.innerHTML = '<p class="auth-feedback">Não foi possível carregar este ranking. Verifique as permissões de leitura de quiz_attempts e profiles no Supabase.</p>';
+        console.error("Erro no ranking:", attemptsError?.message || profilesError?.message);
+        return;
+      }
+      const names = new Map((profiles || []).map(profile => [profile.id, profile.display_name || "Jogador"]));
+      const totals = new Map();
+      (attempts || []).forEach(attempt => {
+        if (!attempt.user_id) return;
+        const current = totals.get(attempt.user_id) || { user_id: attempt.user_id, points: 0, challenges: 0 };
+        current.points += Number(attempt.score) || 0;
+        current.challenges += 1;
+        totals.set(attempt.user_id, current);
+      });
+      const data = [...totals.values()].sort((a, b) => b.points - a.points || b.challenges - a.challenges).slice(0, 50);
+      const periodLabels = { all: "no ranking geral", week: "nos últimos 7 dias", month: "neste mês" };
+      const categoryLabels = { all: "todas as categorias", vocabulary: "em Vocabulary", grammar: "em Grammar" };
+      description.textContent = `Pontuação ${periodLabels[rankingPeriod]} ${categoryLabels[rankingCategory]}.`;
+      if (!data.length) {
+        list.innerHTML = '<p class="auth-feedback">Ainda não há resultados para este filtro. Seja o primeiro a jogar!</p>';
+        return;
+      }
+      list.replaceChildren();
+      data.forEach((player, index) => {
+        const row = document.createElement("div");
+        row.className = "ranking-row";
+        const position = document.createElement("span");
+        position.className = "ranking-position";
+        position.textContent = `#${index + 1}`;
+        const identity = document.createElement("div");
+        const name = document.createElement("div");
+        name.className = "ranking-name";
+        name.textContent = names.get(player.user_id) || "Jogador";
+        const detail = document.createElement("div");
+        detail.className = "ranking-detail";
+        detail.textContent = `${player.challenges} desafio(s) concluído(s)`;
+        identity.append(name, detail);
+        const points = document.createElement("strong");
+        points.className = "ranking-points";
+        points.textContent = `${player.points.toLocaleString("pt-BR")} pts`;
+        row.append(position, identity, points);
+        list.appendChild(row);
+      });
+    }
+
+    document.querySelectorAll("[data-period]").forEach(button => {
+      button.addEventListener("click", () => {
+        rankingPeriod = button.dataset.period;
+        document.querySelectorAll("[data-period]").forEach(item => item.classList.toggle("active", item === button));
+        loadLeaderboard();
+      });
+    });
+    document.querySelectorAll("[data-ranking-category]").forEach(button => {
+      button.addEventListener("click", () => {
+        rankingCategory = button.dataset.rankingCategory;
+        document.querySelectorAll("[data-ranking-category]").forEach(item => item.classList.toggle("active", item === button));
+        loadLeaderboard();
+      });
+    });
+
+    function formatDate(value) {
+      if (!value) return "Data não informada";
+      const date = new Date(value);
+      return Number.isNaN(date.getTime()) ? "Data não informada" : date.toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" });
+    }
+
+    async function loadProfile() {
+      if (!currentUser) { show("auth"); return; }
+      el("profileFeedback").textContent = "Carregando seus dados...";
+      el("historyList").replaceChildren();
+      el("profileEmail").textContent = currentUser.email || "Aluno conectado";
+      const [profileResult, attemptsResult] = await Promise.all([
+        supabase.from("profiles").select("display_name").eq("id", currentUser.id).maybeSingle(),
+        supabase.from("quiz_attempts").select("category,topic,score,correct_answers,total_questions,completed_at").eq("user_id", currentUser.id).order("completed_at", { ascending: false })
+      ]);
+      if (profileResult.error) {
+        el("profileFeedback").textContent = "Não foi possível carregar seu perfil: " + profileResult.error.message;
+      } else {
+        const savedName = profileResult.data?.display_name || currentUser.user_metadata?.display_name || "";
+        el("profileName").value = savedName;
+        el("profileFeedback").textContent = "";
+      }
+      if (attemptsResult.error) {
+        el("historyList").textContent = "Não foi possível carregar seu histórico. Verifique as permissões de leitura de quiz_attempts.";
+        console.error("Erro no histórico:", attemptsResult.error.message);
+        return;
+      }
+      const attempts = attemptsResult.data || [];
+      const totalPoints = attempts.reduce((sum, item) => sum + Number(item.score || 0), 0);
+      const totalCorrect = attempts.reduce((sum, item) => sum + Number(item.correct_answers || 0), 0);
+      const totalQuestions = attempts.reduce((sum, item) => sum + Number(item.total_questions || 0), 0);
+      el("profilePoints").textContent = totalPoints.toLocaleString("pt-BR");
+      el("profileAttempts").textContent = attempts.length.toLocaleString("pt-BR");
+      el("profileAccuracy").textContent = (totalQuestions ? Math.round(totalCorrect / totalQuestions * 100) : 0) + "%";
+      if (!attempts.length) {
+        el("historyList").innerHTML = '<p class="auth-feedback">Você ainda não concluiu nenhum desafio. Seu histórico aparecerá aqui.</p>';
+        return;
+      }
+      attempts.slice(0, 30).forEach(attempt => {
+        const row = document.createElement("div");
+        row.className = "history-row";
+        const info = document.createElement("div");
+        const title = document.createElement("div");
+        title.className = "history-title";
+        const category = attempt.category === "vocabulary" ? "Vocabulário" : "Gramática";
+        const topic = getTopicTitle(attempt.category, attempt.topic) || attempt.topic || "Tema";
+        title.textContent = `${category} · ${topic}`;
+        const meta = document.createElement("div");
+        meta.className = "history-meta";
+        meta.textContent = `${formatDate(attempt.completed_at)} · ${attempt.correct_answers}/${attempt.total_questions} acertos`;
+        info.append(title, meta);
+        const scoreLabel = document.createElement("strong");
+        scoreLabel.className = "history-score";
+        scoreLabel.textContent = `${Number(attempt.score || 0).toLocaleString("pt-BR")} pts`;
+        row.append(info, scoreLabel);
+        el("historyList").appendChild(row);
+      });
+    }
+
+    async function saveProfileName(event) {
+      event.preventDefault();
+      if (!currentUser) return;
+      const name = el("profileName").value.trim();
+      if (!name) { el("profileFeedback").textContent = "Digite um nome válido."; return; }
+      el("profileFeedback").textContent = "Salvando...";
+      const { error } = await supabase.from("profiles").update({ display_name: name }).eq("id", currentUser.id);
+      if (error) {
+        el("profileFeedback").textContent = "Não foi possível salvar: " + error.message;
+        return;
+      }
+      await supabase.auth.updateUser({ data: { display_name: name } });
+      currentUser = { ...currentUser, user_metadata: { ...currentUser.user_metadata, display_name: name } };
+      updateAccountUI();
+      el("profileFeedback").textContent = "Nome atualizado com sucesso!";
+    }
+
+    el("accountButton").addEventListener("click", () => {
+      if (currentUser) { show("profile"); loadProfile(); return; }
+      el("authFeedback").textContent = "";
+      show("auth");
+    });
+    el("profileButton").addEventListener("click", () => { show("profile"); loadProfile(); });
+    el("profileBack").addEventListener("click", () => show("welcome"));
+    el("profileForm").addEventListener("submit", saveProfileName);
+    el("profileRefresh").addEventListener("click", loadProfile);
+    el("profileRanking").addEventListener("click", () => { show("ranking"); loadLeaderboard(); });
+    el("authBack").addEventListener("click", () => show("welcome"));
+    el("signupButton").addEventListener("click", signUp);
+    el("authForm").addEventListener("submit", signIn);
+    el("logoutButton").addEventListener("click", signOut);
+    el("rankingButton").addEventListener("click", () => {
+      show("ranking");
+      loadLeaderboard();
+    });
+    el("rankingBack").addEventListener("click", () => show("welcome"));
+    el("rankingRefresh").addEventListener("click", loadLeaderboard);
+    el("rankingLogin").addEventListener("click", () => show("auth"));
+
+    supabase.auth.onAuthStateChange((_event, session) => {
+      currentUser = session?.user ?? null;
+      updateAccountUI();
+    });
+    refreshSession();
+  </script>
+</body>
+</html>
