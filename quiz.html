@@ -608,12 +608,16 @@
 
       // Confere no banco se este aluno já recebeu a recompensa deste tema.
       // A consulta é feita novamente ao concluir para evitar premiar uma repetição.
+      // A nova versão ampliada vale uma recompensa única por tema.
+      // Gramática continua na versão 1; Vocabulário passa para a versão 2.
+      const challengeVersion = selectedCategory === "vocabulary" ? 2 : 1;
       const { data: previousAttempt, error: checkError } = await supabase
         .from("quiz_attempts")
         .select("id")
         .eq("user_id", currentUser.id)
         .eq("category", selectedCategory)
         .eq("topic", selectedTopic)
+        .eq("challenge_version", challengeVersion)
         .limit(1)
         .maybeSingle();
 
@@ -646,7 +650,8 @@
         difficulty: "beginner",
         score: awardedScore,
         correct_answers: correctCount,
-        total_questions: questions.length
+        total_questions: questions.length,
+        challenge_version: selectedCategory === "vocabulary" ? 2 : 1
       });
       if (error) {
         console.error("Não foi possível salvar o resultado:", error.message);
