@@ -119,6 +119,15 @@
     .profile-stat:first-child span { color: #e1e8dc; }
     .profile-stat strong { display: block; margin-top: 8px; font-size: clamp(20px,3vw,29px); font-weight: 800; letter-spacing: -.04em; overflow-wrap: anywhere; }
     .history-row { grid-template-columns: minmax(0,1fr) auto; }
+    .quiz-top-actions { display: flex; justify-content: flex-start; margin: -12px 0 14px; }
+    .quiz-back-button { border: 0; background: transparent; color: var(--pine); font-weight: 800; font-size: 14px; padding: 8px 0; }
+    .quiz-back-button:hover { color: var(--orange-dark); }
+    .fail-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+    .fail-actions button { flex: 1 1 180px; min-height: 48px; border-radius: 10px; padding: 11px 16px; font-weight: 800; }
+    .fail-retry { color: var(--surface); background: var(--forest); border: 1px solid var(--forest); }
+    .fail-retry:hover { background: var(--pine); border-color: var(--pine); }
+    .fail-back { color: var(--forest); background: var(--surface); border: 1px solid var(--border); }
+    .fail-back:hover { background: #e9eee4; border-color: var(--pine); }
     .progress-track, .timer-track, .result-meter, .loading-track { height: 8px; background: #dfe5d9; border-radius: 99px; overflow: hidden; }
     .progress-fill, .timer-fill, .result-meter-fill, .loading-fill { width: 0; height: 100%; border-radius: inherit; background: var(--pine); transition: width .25s ease; }
     .step-label { font-size: 13px; color: var(--muted); font-weight: 700; margin: 13px 0 0; }
@@ -319,6 +328,9 @@
   <section class="screen" id="quiz">
     <div class="quiz-shell">
       <div class="brand-bar"><img class="brand-logo" src="logo-transparent.png" alt="Wyoming School" width="1735" height="907"><span class="brand-product">English Quiz</span></div>
+      <div class="quiz-top-actions">
+        <button class="quiz-back-button" id="quizBack" type="button">← Voltar aos desafios</button>
+      </div>
       <header>
         <div class="progress-track" role="progressbar" aria-label="Progresso do quiz" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
           <div class="progress-fill" id="progress"></div>
@@ -335,6 +347,10 @@
         <h1 class="question-title" id="question"></h1>
         <div class="options" id="options"></div>
         <p class="quiz-feedback" id="feedback" aria-live="polite"></p>
+        <div class="fail-actions" id="failActions" hidden>
+          <button class="fail-retry" id="failRetry" type="button">Tentar novamente</button>
+          <button class="fail-back" id="failBack" type="button">Voltar aos desafios</button>
+        </div>
       </main>
     </div>
   </section>
@@ -521,11 +537,30 @@
       if (locked) return;
       locked = true;
       clearQuestionTimer();
+      if (advanceTimer) window.clearTimeout(advanceTimer);
+      if (restartTimer) window.clearTimeout(restartTimer);
       wrongCount++;
       [...el("options").children].forEach(button => { button.disabled = true; });
-      el("feedback").textContent = `${reason} Reiniciando o tema...`;
+      el("feedback").textContent = `${reason} Não desanime! Você pode tentar o desafio novamente ou voltar para escolher outro tema.`;
       el("feedback").style.color = "#b42318";
-      restartTimer = window.setTimeout(() => startTopic(selectedCategory, selectedTopic), 1200);
+      el("failActions").hidden = false;
+    }
+
+    function backToTopics() {
+      clearQuestionTimer();
+      if (advanceTimer) window.clearTimeout(advanceTimer);
+      if (restartTimer) window.clearTimeout(restartTimer);
+      if (loadingTimer) window.clearInterval(loadingTimer);
+      el("failActions").hidden = true;
+      renderTopics(selectedCategory);
+    }
+
+    function backFromQuiz() {
+      const hasProgress = index > 0 || score > 0 || wrongCount > 0;
+      if (hasProgress && !window.confirm("Se você sair agora, o progresso deste desafio será perdido. Deseja voltar aos desafios?")) {
+        return;
+      }
+      backToTopics();
     }
 
     function choose(optionIndex) {
@@ -747,6 +782,7 @@
       score = 0;
       correctCount = 0;
       wrongCount = 0;
+      el("failActions").hidden = true;
       el("feedback").style.color = "#555";
       show("quiz");
       renderQuestion();
@@ -756,6 +792,9 @@
       button.addEventListener("click", () => renderTopics(button.dataset.category));
     });
     el("categoryBack").addEventListener("click", () => show("welcome"));
+    el("quizBack").addEventListener("click", backFromQuiz);
+    el("failRetry").addEventListener("click", () => startTopic(selectedCategory, selectedTopic));
+    el("failBack").addEventListener("click", backToTopics);
 
     el("restart").addEventListener("click", () => {
       clearQuestionTimer();
