@@ -1,10 +1,9 @@
-/* Wyoming School Global — pré-lançamento.
-   Ativar e preencher somente após confirmação do titular e canal de pagamentos.
-   A ativação comercial no Supabase é independente deste controle de interface. */
+/* Wyoming School Global — dados de pagamento confirmados pelo titular.
+   As matrículas dependem da ativação comercial no Supabase V2. */
 window.WyomingPayment = Object.freeze({
-  "enabled": false,
-  "pixKey": "",
-  "recipient": "",
-  "bank": "",
-  "whatsapp": ""
+  "enabled": true,
+  "pixKey": "thisislucasgusmao@gmail.com",
+  "recipient": "Lucas Mateus Cabral Gusmão",
+  "bank": "Caixa",
+  "whatsapp": "5591920121088"
 });
