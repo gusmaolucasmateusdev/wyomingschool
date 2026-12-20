@@ -1,0 +1,71 @@
+/* Wyoming School Global — Administração, etapa 19 */
+.admin-global .content{max-width:1360px}
+.admin-hero{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;padding:26px 30px;border-radius:12px;background:var(--forest);color:#fffefa}
+.admin-hero h2{font-size:clamp(26px,3vw,38px);margin:5px 0 10px}
+.admin-hero .eyebrow{color:#b9c9b2}
+.admin-hero p:not(.eyebrow){color:#dce8d7;max-width:590px}
+.admin-hero .outline{border-color:#b4c5ae;color:#fffefa}
+.admin-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0 28px}
+.admin-stat{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:17px;min-width:0}
+.admin-stat small{color:var(--muted);font-size:12px;display:block;line-height:1.35}
+.admin-stat strong{font:800 clamp(23px,2.4vw,33px)/1.2 var(--display);letter-spacing:-.045em;display:block;margin:9px 0 3px;color:var(--forest);overflow-wrap:anywhere}
+.admin-stat p{font-size:12px;color:var(--muted)}
+.admin-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin:22px 0 14px}
+.admin-heading h2{font-size:25px;color:var(--forest)}
+.admin-heading p{font-size:13px;color:var(--muted);margin-top:4px}
+.admin-panel{border:1px solid var(--line);border-radius:11px;background:var(--paper);padding:20px;margin-bottom:16px;min-width:0}
+.admin-panel h3,.admin-record h3{font-size:18px;color:var(--forest);overflow-wrap:anywhere}
+.admin-panel h4{color:var(--forest);margin:8px 0;font-size:15px}
+.admin-panel p,.admin-record p{line-height:1.5;overflow-wrap:anywhere}
+.admin-record{border:1px solid var(--line);background:var(--paper);padding:18px;border-radius:10px;min-width:0;display:flex;flex-direction:column;gap:9px}
+.admin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.admin-record-head,.admin-actions,.admin-filters{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.admin-record-head{justify-content:space-between}
+.admin-record-head h3{flex:1}
+.admin-actions{margin-top:8px}
+.admin-record .admin-actions{margin-top:auto;padding-top:12px}
+.admin-actions button,.admin-filters button,.admin-record button{min-height:40px}
+.admin-filters{margin-bottom:14px}
+.admin-field{display:grid;gap:6px;color:var(--forest);font-weight:600;font-size:13px;min-width:0}
+.admin-field input,.admin-field textarea,.admin-field select,.admin-filters input,.admin-filters select{display:block;min-height:43px;border:1px solid #c9d1c4;border-radius:7px;background:#fffefa;color:var(--ink);font:inherit;padding:10px 12px;width:100%;min-width:0}
+.admin-filters input{flex:1 1 210px;width:auto}
+.admin-filters select{width:auto;flex:0 1 210px}
+.admin-field textarea{min-height:93px;resize:vertical;line-height:1.5}
+.admin-field :disabled{background:#eeeee7;color:#6b7068}
+.admin-form{display:grid;gap:15px}
+.admin-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.admin-field.wide{grid-column:1/-1}
+.admin-check{display:flex;align-items:center;gap:9px;color:var(--forest);font-size:14px;padding:9px 0}
+.admin-check input{height:18px;width:18px;accent-color:var(--pine)}
+.admin-table-wrap{overflow:auto;border:1px solid var(--line);border-radius:9px}
+.admin-table{border-collapse:collapse;width:100%;min-width:620px;background:var(--paper)}
+.admin-table th,.admin-table td{text-align:left;padding:14px 15px;border-bottom:1px solid var(--line);vertical-align:top;font-size:13px}
+.admin-table th{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--pine);background:#e9eee3;white-space:nowrap}
+.admin-table tr:last-child td{border-bottom:0}
+.admin-table td strong{color:var(--forest)}
+.admin-table .muted{display:block;font-size:12px}
+.admin-pill-row{display:flex;gap:6px;flex-wrap:wrap}
+.admin-status{display:inline-block;border-radius:30px;padding:6px 9px;font-size:11px;font-weight:700;background:#e8e9e1;color:#526051;white-space:normal}
+.admin-status.good{background:#dfeddf;color:#2d5d36}
+.admin-status.wait{background:#f0ead8;color:#896a2a}
+.admin-status.bad{background:#f5e4dc;color:#8b4c38}
+.admin-danger{border-color:#c9a69a!important;color:#8f4938!important}
+.admin-danger:hover{background:#f8e9e2!important}
+.admin-list{display:grid;gap:10px}
+.admin-line{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid var(--line)}
+.admin-line:last-child{border-bottom:0}
+.admin-line strong{font-weight:700;color:var(--forest)}
+.admin-line .muted{font-size:12px}
+.admin-money{font:800 28px/1.2 var(--display);color:var(--forest);letter-spacing:-.04em}
+.admin-note{padding:13px 15px;border-radius:8px;background:#f0f2e9;border:1px solid #d6dece;color:var(--forest);font-size:13px;line-height:1.5}
+.admin-note.warn{background:#f7f0dd;border-color:#e6d7af;color:#715825}
+.admin-inline{font-size:12px;overflow-wrap:anywhere}
+.admin-section{background:#f7f8f1;padding:16px;border:1px solid #dce2d3;border-radius:9px;display:grid;gap:12px}
+.admin-form .admin-section .admin-section{background:#fffefa}
+.admin-section code{font-size:11px}
+.admin-json{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;padding:12px;border-radius:7px;background:#f0f2e9;max-height:280px;overflow:auto}
+.admin-paging{display:flex;justify-content:space-between;gap:10px;align-items:center;margin:15px 0;flex-wrap:wrap}
+.admin-paging strong{font-size:13px;color:var(--muted)}
+.admin-spacer{margin-top:18px}
+@media(max-width:1160px){.admin-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.admin-grid,.admin-fields{grid-template-columns:1fr}.admin-panel,.admin-record{padding:15px}.admin-hero{padding:22px;flex-direction:column}.admin-filters select{flex:1 1 150px}.admin-stat{padding:14px}.admin-stat strong{font-size:23px}.admin-actions{gap:6px}}
