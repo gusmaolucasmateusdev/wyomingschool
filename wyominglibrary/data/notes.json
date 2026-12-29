@@ -1,0 +1,365 @@
+[
+  {
+    "number": 1,
+    "title": "Actually vs. Currently",
+    "level": "A2",
+    "description": "Dois falsos amigos que podem confundir.",
+    "body": "Actually significa “na verdade”, “de fato”. Currently significa “atualmente”, “no momento”. Actually não significa atualmente; o sentido muda completamente.",
+    "examples": [
+      [
+        "Actually, I live in Brazil.",
+        "Na verdade, eu moro no Brasil."
+      ],
+      [
+        "I am currently studying English.",
+        "Atualmente, estou estudando inglês."
+      ]
+    ],
+    "series": "wyoming-notes",
+    "publishedConfirmed": true
+  },
+  {
+    "number": 2,
+    "title": "It's up to you",
+    "level": "A2",
+    "description": "Como dizer “você decide” em inglês de forma natural.",
+    "body": "Use it’s up to you quando a decisão ou escolha depende de outra pessoa. Também podemos usar it’s up to me, it’s up to us ou it’s up to them, conforme quem deve decidir.",
+    "examples": [
+      [
+        "Where should we go? It's up to you.",
+        "Aonde devemos ir? Você decide."
+      ],
+      [
+        "It's up to us to choose.",
+        "Cabe a nós escolher."
+      ],
+      [
+        "It's up to me.",
+        "Cabe a mim decidir."
+      ]
+    ],
+    "series": "wyoming-notes",
+    "publishedConfirmed": true
+  },
+  {
+    "number": 3,
+    "title": "For vs. Since",
+    "level": "B1",
+    "description": "Entenda a diferença entre duração e ponto de partida.",
+    "body": "For indica duração (por quanto tempo). Since indica o momento em que algo começou (desde quando). São comuns com o present perfect para situações que continuam no presente.",
+    "examples": [
+      [
+        "I have been waiting for two hours.",
+        "Estou esperando há duas horas."
+      ],
+      [
+        "She has lived here for three years.",
+        "Ela mora aqui há três anos."
+      ],
+      [
+        "I have been here since Monday.",
+        "Estou aqui desde segunda-feira."
+      ],
+      [
+        "We have known each other since 2020.",
+        "Nós nos conhecemos desde 2020."
+      ]
+    ],
+    "series": "wyoming-notes",
+    "publishedConfirmed": true
+  },
+  {
+    "number": 4,
+    "title": "Fun vs. Funny",
+    "level": "A2",
+    "description": "Divertido e engraçado não são necessariamente a mesma coisa.",
+    "body": "Fun significa diversão ou divertido. Funny costuma significar engraçado, mas também pode significar estranho ou suspeito dependendo do contexto.",
+    "examples": [
+      [
+        "The party was fun.",
+        "A festa foi divertida."
+      ],
+      [
+        "The joke was funny.",
+        "A piada foi engraçada."
+      ],
+      [
+        "There's something funny about this.",
+        "Há algo estranho nisso."
+      ]
+    ],
+    "series": "wyoming-notes",
+    "publishedConfirmed": false
+  },
+  {
+    "number": 5,
+    "title": "Silent Letters",
+    "level": "A2",
+    "description": "Letras que aparecem na escrita, mas não no som.",
+    "body": "Algumas letras são silenciosas em determinadas palavras. Não pronuncie o k em know e knee, o b em debt e doubt, nem o w em write e wrist. Ouça os exemplos com atenção.",
+    "examples": [
+      [
+        "Know",
+        "Saber (k silencioso)"
+      ],
+      [
+        "Knee",
+        "Joelho (k silencioso)"
+      ],
+      [
+        "Debt",
+        "Dívida (b silencioso)"
+      ],
+      [
+        "Doubt",
+        "Dúvida (b silencioso)"
+      ],
+      [
+        "Write",
+        "Escrever (w silencioso)"
+      ],
+      [
+        "Wrist",
+        "Pulso (w silencioso)"
+      ]
+    ],
+    "series": "wyoming-notes",
+    "publishedConfirmed": true
+  },
+  {
+    "number": 6,
+    "title": "I'm down",
+    "level": "B1",
+    "description": "Uma expressão informal para aceitar um convite.",
+    "body": "Quando alguém propõe uma atividade, I’m down pode significar “eu topo”, “tô dentro”. Use em conversas informais. Em outro contexto, feel down significa sentir-se triste ou desanimado.",
+    "examples": [
+      [
+        "Want to go hiking this weekend? I'm down!",
+        "Quer fazer uma trilha neste fim de semana? Eu topo!"
+      ],
+      [
+        "I'm down for some pizza.",
+        "Eu topo comer uma pizza."
+      ],
+      [
+        "I've been feeling down lately.",
+        "Tenho me sentido desanimado ultimamente."
+      ]
+    ],
+    "series": "wyoming-notes",
+    "publishedConfirmed": true
+  },
+  {
+    "number": 7,
+    "title": "Heteronyms",
+    "level": "B2",
+    "description": "Mesma escrita, mas pronúncias e significados diferentes.",
+    "body": "Heteronyms são palavras com grafia idêntica, mas pronúncia e sentido diferentes. O contexto indica qual som usar. Read no presente tem som “riid”; no passado, “red”. Em wind, o vento tem som “uind”, enquanto enrolar tem som “uaind”. Ouça frases completas.",
+    "examples": [
+      [
+        "I read every day.",
+        "Eu leio todos os dias."
+      ],
+      [
+        "I read that book yesterday.",
+        "Eu li aquele livro ontem."
+      ],
+      [
+        "The wind is strong.",
+        "O vento está forte."
+      ],
+      [
+        "Wind the clock.",
+        "Dê corda no relógio."
+      ],
+      [
+        "A tear ran down her cheek.",
+        "Uma lágrima escorreu pelo rosto dela."
+      ],
+      [
+        "Do not tear the paper.",
+        "Não rasgue o papel."
+      ],
+      [
+        "She will lead the team.",
+        "Ela vai liderar a equipe."
+      ],
+      [
+        "Lead is a metal.",
+        "Chumbo é um metal."
+      ],
+      [
+        "Please close the door.",
+        "Por favor, feche a porta."
+      ],
+      [
+        "We are close friends.",
+        "Somos amigos próximos."
+      ]
+    ],
+    "series": "wyoming-notes",
+    "publishedConfirmed": false
+  },
+  {
+    "number": 8,
+    "title": "Talking About Age",
+    "level": "A1",
+    "description": "Em inglês, idade é expressa com o verbo to be.",
+    "body": "Ao contrário do português, use to be, e não have, para dizer a idade: I am 25 years old. Para perguntar, use How old are you? To be também é usado em expressões como I am hungry, thirsty, afraid, cold e sleepy.",
+    "examples": [
+      [
+        "I am 25 years old.",
+        "Eu tenho 25 anos."
+      ],
+      [
+        "How old are you?",
+        "Quantos anos você tem?"
+      ],
+      [
+        "She is ten years old.",
+        "Ela tem dez anos."
+      ],
+      [
+        "I am hungry.",
+        "Estou com fome."
+      ],
+      [
+        "I am thirsty.",
+        "Estou com sede."
+      ],
+      [
+        "I am afraid.",
+        "Estou com medo."
+      ],
+      [
+        "I am cold.",
+        "Estou com frio."
+      ],
+      [
+        "I am sleepy.",
+        "Estou com sono."
+      ]
+    ],
+    "series": "wyoming-notes",
+    "publishedConfirmed": false
+  },
+  {
+    "title": "Make vs. Do",
+    "level": "A2",
+    "description": "Dois verbos para diferentes tipos de ação.",
+    "body": "Use make, em geral, para criar, produzir ou causar algo. Use do para ações, atividades e tarefas. Algumas combinações são fixas e precisam ser aprendidas em contexto.",
+    "examples": [
+      [
+        "I make coffee every morning.",
+        "Eu preparo café todas as manhãs."
+      ],
+      [
+        "I do my homework after school.",
+        "Eu faço minha lição de casa depois da escola."
+      ]
+    ],
+    "series": "extra"
+  },
+  {
+    "title": "Much vs. Many",
+    "level": "A2",
+    "description": "Aprenda a falar de quantidades.",
+    "body": "Many acompanha substantivos contáveis no plural. Much acompanha substantivos incontáveis. Em frases afirmativas informais, a lot of é comum com ambos.",
+    "examples": [
+      [
+        "How many books do you have?",
+        "Quantos livros você tem?"
+      ],
+      [
+        "How much water do you need?",
+        "De quanta água você precisa?"
+      ]
+    ],
+    "series": "extra"
+  },
+  {
+    "title": "There is vs. There are",
+    "level": "A1",
+    "description": "Como dizer que algo existe ou está em algum lugar.",
+    "body": "There is acompanha um substantivo singular ou incontável. There are acompanha substantivos contáveis no plural.",
+    "examples": [
+      [
+        "There is a park near my house.",
+        "Há um parque perto da minha casa."
+      ],
+      [
+        "There are two books on the table.",
+        "Há dois livros sobre a mesa."
+      ]
+    ],
+    "series": "extra"
+  },
+  {
+    "title": "Say vs. Tell",
+    "level": "A2",
+    "description": "Duas maneiras de falar sobre o que alguém disse.",
+    "body": "Say enfatiza as palavras ditas. Tell geralmente envolve a pessoa que recebe a informação: tell me, tell her, tell us. Use say something to someone, mas tell someone something.",
+    "examples": [
+      [
+        "She said hello.",
+        "Ela disse olá."
+      ],
+      [
+        "She told me the truth.",
+        "Ela me contou a verdade."
+      ]
+    ],
+    "series": "extra"
+  },
+  {
+    "title": "Borrow vs. Lend",
+    "level": "B1",
+    "description": "A diferença entre pegar e dar algo emprestado.",
+    "body": "Borrow significa pegar emprestado. Lend significa emprestar algo a alguém. A direção da ação é a diferença principal.",
+    "examples": [
+      [
+        "Can I borrow your pen?",
+        "Posso pegar sua caneta emprestada?"
+      ],
+      [
+        "I can lend you my pen.",
+        "Posso emprestar minha caneta a você."
+      ]
+    ],
+    "series": "extra"
+  },
+  {
+    "title": "Although vs. Despite",
+    "level": "B2",
+    "description": "Como expressar contraste com estruturas diferentes.",
+    "body": "Although introduz uma oração com sujeito e verbo. Despite geralmente acompanha um substantivo ou verbo em -ing. Para uma oração completa, use despite the fact that.",
+    "examples": [
+      [
+        "Although it was raining, we went out.",
+        "Embora estivesse chovendo, saímos."
+      ],
+      [
+        "Despite the rain, we went out.",
+        "Apesar da chuva, saímos."
+      ]
+    ],
+    "series": "extra"
+  },
+  {
+    "title": "In, On or At?",
+    "level": "A2",
+    "description": "Preposições de tempo em situações reais.",
+    "body": "Use in com meses, anos e períodos mais amplos; on com dias e datas específicas; at com horários e algumas expressões fixas.",
+    "examples": [
+      [
+        "I was born in July.",
+        "Nasci em julho."
+      ],
+      [
+        "We meet on Monday at 8 a.m.",
+        "Nós nos encontramos na segunda-feira às 8h."
+      ]
+    ],
+    "series": "extra"
+  }
+]

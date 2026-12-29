@@ -1,0 +1,8002 @@
+[
+  {
+    "id": 1,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "House",
+    "pt": "Casa",
+    "pron": "háus"
+  },
+  {
+    "id": 2,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Window",
+    "pt": "Janela",
+    "pron": "UÍN-dou"
+  },
+  {
+    "id": 3,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Door",
+    "pt": "Porta",
+    "pron": "dór"
+  },
+  {
+    "id": 4,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Chair",
+    "pt": "Cadeira",
+    "pron": "tchér"
+  },
+  {
+    "id": 5,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Table",
+    "pt": "Mesa",
+    "pron": "TÊI-bol"
+  },
+  {
+    "id": 6,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Bed",
+    "pt": "Cama",
+    "pron": "béd"
+  },
+  {
+    "id": 7,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Key",
+    "pt": "Chave",
+    "pron": "kíi"
+  },
+  {
+    "id": 8,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Mirror",
+    "pt": "Espelho",
+    "pron": "MÍ-rer"
+  },
+  {
+    "id": 9,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Drawer",
+    "pt": "Gaveta",
+    "pron": "DRÓ-er"
+  },
+  {
+    "id": 10,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Shelf",
+    "pt": "Prateleira",
+    "pron": "shélf"
+  },
+  {
+    "id": 11,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Curtain",
+    "pt": "Cortina",
+    "pron": "KÂR-tan"
+  },
+  {
+    "id": 12,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Blanket",
+    "pt": "Cobertor",
+    "pron": "BLÉN-kit"
+  },
+  {
+    "id": 13,
+    "category": "Natureza",
+    "level": "A1",
+    "en": "Mountain",
+    "pt": "Montanha",
+    "pron": "MÁUN-tan"
+  },
+  {
+    "id": 14,
+    "category": "Natureza",
+    "level": "A1",
+    "en": "Forest",
+    "pt": "Floresta",
+    "pron": "FÓR-ist"
+  },
+  {
+    "id": 15,
+    "category": "Natureza",
+    "level": "A1",
+    "en": "River",
+    "pt": "Rio",
+    "pron": "RÍ-ver"
+  },
+  {
+    "id": 16,
+    "category": "Natureza",
+    "level": "A1",
+    "en": "Lake",
+    "pt": "Lago",
+    "pron": "lêik"
+  },
+  {
+    "id": 17,
+    "category": "Natureza",
+    "level": "A1",
+    "en": "Tree",
+    "pt": "Árvore",
+    "pron": "tríi"
+  },
+  {
+    "id": 18,
+    "category": "Natureza",
+    "level": "A1",
+    "en": "Sky",
+    "pt": "Céu",
+    "pron": "skái"
+  },
+  {
+    "id": 19,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Waterfall",
+    "pt": "Cachoeira",
+    "pron": "UÓ-ter-fól"
+  },
+  {
+    "id": 20,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Trail",
+    "pt": "Trilha",
+    "pron": "trêil"
+  },
+  {
+    "id": 21,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Valley",
+    "pt": "Vale",
+    "pron": "VÉ-li"
+  },
+  {
+    "id": 22,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Stream",
+    "pt": "Riacho",
+    "pron": "stríim"
+  },
+  {
+    "id": 23,
+    "category": "Natureza",
+    "level": "B1",
+    "en": "Wilderness",
+    "pt": "Região selvagem",
+    "pron": "UÍL-der-nes"
+  },
+  {
+    "id": 24,
+    "category": "Natureza",
+    "level": "B2",
+    "en": "Landscape",
+    "pt": "Paisagem",
+    "pron": "LÉND-skêip"
+  },
+  {
+    "id": 25,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Coffee",
+    "pt": "Café",
+    "pron": "KÓ-fi"
+  },
+  {
+    "id": 26,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Water",
+    "pt": "Água",
+    "pron": "UÓ-ter"
+  },
+  {
+    "id": 27,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Bread",
+    "pt": "Pão",
+    "pron": "bréd"
+  },
+  {
+    "id": 28,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Egg",
+    "pt": "Ovo",
+    "pron": "ég"
+  },
+  {
+    "id": 29,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Rice",
+    "pt": "Arroz",
+    "pron": "ráis"
+  },
+  {
+    "id": 30,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Breakfast",
+    "pt": "Café da manhã",
+    "pron": "BRÉK-fast"
+  },
+  {
+    "id": 31,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Lunch",
+    "pt": "Almoço",
+    "pron": "lântch"
+  },
+  {
+    "id": 32,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Dinner",
+    "pt": "Jantar",
+    "pron": "DÍ-ner"
+  },
+  {
+    "id": 33,
+    "category": "Alimentação",
+    "level": "A2",
+    "en": "Recipe",
+    "pt": "Receita",
+    "pron": "RÉ-sa-pi"
+  },
+  {
+    "id": 34,
+    "category": "Alimentação",
+    "level": "A2",
+    "en": "Ingredients",
+    "pt": "Ingredientes",
+    "pron": "in-GRÍI-di-ents"
+  },
+  {
+    "id": 35,
+    "category": "Alimentação",
+    "level": "B1",
+    "en": "Seasoning",
+    "pt": "Tempero",
+    "pron": "SÍI-za-ning"
+  },
+  {
+    "id": 36,
+    "category": "Alimentação",
+    "level": "B2",
+    "en": "Appetizer",
+    "pt": "Entrada (refeição)",
+    "pron": "É-pa-tái-zer"
+  },
+  {
+    "id": 37,
+    "category": "Viagem",
+    "level": "A1",
+    "en": "Airport",
+    "pt": "Aeroporto",
+    "pron": "ÉR-port"
+  },
+  {
+    "id": 38,
+    "category": "Viagem",
+    "level": "A1",
+    "en": "Ticket",
+    "pt": "Passagem, bilhete",
+    "pron": "TÍ-kit"
+  },
+  {
+    "id": 39,
+    "category": "Viagem",
+    "level": "A1",
+    "en": "Hotel",
+    "pt": "Hotel",
+    "pron": "hou-TÉL"
+  },
+  {
+    "id": 40,
+    "category": "Viagem",
+    "level": "A1",
+    "en": "Bus",
+    "pt": "Ônibus",
+    "pron": "bâs"
+  },
+  {
+    "id": 41,
+    "category": "Viagem",
+    "level": "A1",
+    "en": "Train",
+    "pt": "Trem",
+    "pron": "trêin"
+  },
+  {
+    "id": 42,
+    "category": "Viagem",
+    "level": "A2",
+    "en": "Luggage",
+    "pt": "Bagagem",
+    "pron": "LÂ-gidj"
+  },
+  {
+    "id": 43,
+    "category": "Viagem",
+    "level": "A2",
+    "en": "Passport",
+    "pt": "Passaporte",
+    "pron": "PÉS-port"
+  },
+  {
+    "id": 44,
+    "category": "Viagem",
+    "level": "A2",
+    "en": "Boarding pass",
+    "pt": "Cartão de embarque",
+    "pron": "BÓR-ding pés"
+  },
+  {
+    "id": 45,
+    "category": "Viagem",
+    "level": "A2",
+    "en": "Departure",
+    "pt": "Partida",
+    "pron": "di-PÁR-tcher"
+  },
+  {
+    "id": 46,
+    "category": "Viagem",
+    "level": "B1",
+    "en": "Destination",
+    "pt": "Destino",
+    "pron": "des-ti-NÊI-shan"
+  },
+  {
+    "id": 47,
+    "category": "Viagem",
+    "level": "B1",
+    "en": "Layover",
+    "pt": "Escala (viagem)",
+    "pron": "LÊI-ou-ver"
+  },
+  {
+    "id": 48,
+    "category": "Viagem",
+    "level": "B2",
+    "en": "Itinerary",
+    "pt": "Itinerário",
+    "pron": "ai-TÍ-na-ré-ri"
+  },
+  {
+    "id": 49,
+    "category": "Ferramentas",
+    "level": "A2",
+    "en": "Hammer",
+    "pt": "Martelo",
+    "pron": "HÉ-mer"
+  },
+  {
+    "id": 50,
+    "category": "Ferramentas",
+    "level": "A2",
+    "en": "Nail",
+    "pt": "Prego",
+    "pron": "nêil"
+  },
+  {
+    "id": 51,
+    "category": "Ferramentas",
+    "level": "A2",
+    "en": "Screw",
+    "pt": "Parafuso",
+    "pron": "skrúu"
+  },
+  {
+    "id": 52,
+    "category": "Ferramentas",
+    "level": "A2",
+    "en": "Saw",
+    "pt": "Serrote",
+    "pron": "só"
+  },
+  {
+    "id": 53,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Screwdriver",
+    "pt": "Chave de fenda",
+    "pron": "SKRÚU-drái-ver"
+  },
+  {
+    "id": 54,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Wrench",
+    "pt": "Chave de boca",
+    "pron": "rêntch"
+  },
+  {
+    "id": 55,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Pliers",
+    "pt": "Alicate",
+    "pron": "PLÁI-erz"
+  },
+  {
+    "id": 56,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Drill",
+    "pt": "Furadeira",
+    "pron": "dríl"
+  },
+  {
+    "id": 57,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Tape measure",
+    "pt": "Trena",
+    "pron": "têip MÉ-jer"
+  },
+  {
+    "id": 58,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Toolbox",
+    "pt": "Caixa de ferramentas",
+    "pron": "TÚUL-boks"
+  },
+  {
+    "id": 59,
+    "category": "Ferramentas",
+    "level": "B2",
+    "en": "Workbench",
+    "pt": "Bancada de trabalho",
+    "pron": "UÂRK-bêntch"
+  },
+  {
+    "id": 60,
+    "category": "Ferramentas",
+    "level": "B2",
+    "en": "Sandpaper",
+    "pt": "Lixa",
+    "pron": "SÉND-pêi-per"
+  },
+  {
+    "id": 61,
+    "category": "Trabalho",
+    "level": "A1",
+    "en": "Job",
+    "pt": "Emprego",
+    "pron": "djób"
+  },
+  {
+    "id": 62,
+    "category": "Trabalho",
+    "level": "A1",
+    "en": "Office",
+    "pt": "Escritório",
+    "pron": "Ó-fis"
+  },
+  {
+    "id": 63,
+    "category": "Trabalho",
+    "level": "A1",
+    "en": "Meeting",
+    "pt": "Reunião",
+    "pron": "MÍI-ting"
+  },
+  {
+    "id": 64,
+    "category": "Trabalho",
+    "level": "A1",
+    "en": "Computer",
+    "pt": "Computador",
+    "pron": "kam-PIÚ-ter"
+  },
+  {
+    "id": 65,
+    "category": "Trabalho",
+    "level": "A2",
+    "en": "Schedule",
+    "pt": "Agenda, cronograma",
+    "pron": "SKÉ-djul"
+  },
+  {
+    "id": 66,
+    "category": "Trabalho",
+    "level": "A2",
+    "en": "Task",
+    "pt": "Tarefa",
+    "pron": "tésk"
+  },
+  {
+    "id": 67,
+    "category": "Trabalho",
+    "level": "A2",
+    "en": "Salary",
+    "pt": "Salário",
+    "pron": "SÉ-la-ri"
+  },
+  {
+    "id": 68,
+    "category": "Trabalho",
+    "level": "B1",
+    "en": "Deadline",
+    "pt": "Prazo final",
+    "pron": "DÉD-lain"
+  },
+  {
+    "id": 69,
+    "category": "Trabalho",
+    "level": "B1",
+    "en": "Colleague",
+    "pt": "Colega de trabalho",
+    "pron": "KÓ-liig"
+  },
+  {
+    "id": 70,
+    "category": "Trabalho",
+    "level": "B2",
+    "en": "Workload",
+    "pt": "Carga de trabalho",
+    "pron": "UÂRK-loud"
+  },
+  {
+    "id": 71,
+    "category": "Trabalho",
+    "level": "B2",
+    "en": "Achievement",
+    "pt": "Conquista",
+    "pron": "a-TCHÍIV-mant"
+  },
+  {
+    "id": 72,
+    "category": "Trabalho",
+    "level": "B2",
+    "en": "Accountability",
+    "pt": "Responsabilização",
+    "pron": "a-kaun-ta-BÍ-la-ti"
+  },
+  {
+    "id": 73,
+    "category": "Sentimentos",
+    "level": "A1",
+    "en": "Happy",
+    "pt": "Feliz",
+    "pron": "HÉ-pi"
+  },
+  {
+    "id": 74,
+    "category": "Sentimentos",
+    "level": "A1",
+    "en": "Sad",
+    "pt": "Triste",
+    "pron": "séd"
+  },
+  {
+    "id": 75,
+    "category": "Sentimentos",
+    "level": "A1",
+    "en": "Angry",
+    "pt": "Bravo, irritado",
+    "pron": "ÉN-gri"
+  },
+  {
+    "id": 76,
+    "category": "Sentimentos",
+    "level": "A1",
+    "en": "Tired",
+    "pt": "Cansado",
+    "pron": "TÁI-erd"
+  },
+  {
+    "id": 77,
+    "category": "Sentimentos",
+    "level": "A1",
+    "en": "Afraid",
+    "pt": "Com medo",
+    "pron": "a-FRÊID"
+  },
+  {
+    "id": 78,
+    "category": "Sentimentos",
+    "level": "A2",
+    "en": "Excited",
+    "pt": "Animado",
+    "pron": "ik-SÁI-tid"
+  },
+  {
+    "id": 79,
+    "category": "Sentimentos",
+    "level": "A2",
+    "en": "Worried",
+    "pt": "Preocupado",
+    "pron": "UÂR-id"
+  },
+  {
+    "id": 80,
+    "category": "Sentimentos",
+    "level": "A2",
+    "en": "Proud",
+    "pt": "Orgulhoso",
+    "pron": "práud"
+  },
+  {
+    "id": 81,
+    "category": "Sentimentos",
+    "level": "B1",
+    "en": "Relieved",
+    "pt": "Aliviado",
+    "pron": "ri-LÍIVD"
+  },
+  {
+    "id": 82,
+    "category": "Sentimentos",
+    "level": "B1",
+    "en": "Grateful",
+    "pt": "Grato",
+    "pron": "GRÊIT-fol"
+  },
+  {
+    "id": 83,
+    "category": "Sentimentos",
+    "level": "B2",
+    "en": "Overwhelmed",
+    "pt": "Sobrecarregado",
+    "pron": "ou-ver-UÉLMD"
+  },
+  {
+    "id": 84,
+    "category": "Sentimentos",
+    "level": "B2",
+    "en": "Resilient",
+    "pt": "Resiliente",
+    "pron": "ri-ZÍ-li-ant"
+  },
+  {
+    "id": 85,
+    "category": "Cidade",
+    "level": "A1",
+    "en": "Street",
+    "pt": "Rua",
+    "pron": "stríit"
+  },
+  {
+    "id": 86,
+    "category": "Cidade",
+    "level": "A1",
+    "en": "Park",
+    "pt": "Parque",
+    "pron": "párk"
+  },
+  {
+    "id": 87,
+    "category": "Cidade",
+    "level": "A1",
+    "en": "School",
+    "pt": "Escola",
+    "pron": "skúul"
+  },
+  {
+    "id": 88,
+    "category": "Cidade",
+    "level": "A1",
+    "en": "Store",
+    "pt": "Loja",
+    "pron": "stór"
+  },
+  {
+    "id": 89,
+    "category": "Cidade",
+    "level": "A1",
+    "en": "Hospital",
+    "pt": "Hospital",
+    "pron": "HÓS-pi-tal"
+  },
+  {
+    "id": 90,
+    "category": "Cidade",
+    "level": "A2",
+    "en": "Sidewalk",
+    "pt": "Calçada",
+    "pron": "SÁID-uók"
+  },
+  {
+    "id": 91,
+    "category": "Cidade",
+    "level": "A2",
+    "en": "Crosswalk",
+    "pt": "Faixa de pedestres",
+    "pron": "KRÓS-uók"
+  },
+  {
+    "id": 92,
+    "category": "Cidade",
+    "level": "A2",
+    "en": "Intersection",
+    "pt": "Cruzamento",
+    "pron": "in-ter-SÉK-shan"
+  },
+  {
+    "id": 93,
+    "category": "Cidade",
+    "level": "A2",
+    "en": "Neighborhood",
+    "pt": "Bairro",
+    "pron": "NÊI-ber-hud"
+  },
+  {
+    "id": 94,
+    "category": "Cidade",
+    "level": "B1",
+    "en": "Landmark",
+    "pt": "Ponto de referência",
+    "pron": "LÉND-mark"
+  },
+  {
+    "id": 95,
+    "category": "Cidade",
+    "level": "B1",
+    "en": "Downtown",
+    "pt": "Centro da cidade",
+    "pron": "DÁUN-táun"
+  },
+  {
+    "id": 96,
+    "category": "Cidade",
+    "level": "B2",
+    "en": "Infrastructure",
+    "pt": "Infraestrutura",
+    "pron": "ÍN-fra-strâk-tcher"
+  },
+  {
+    "id": 97,
+    "category": "Esportes",
+    "level": "A1",
+    "en": "Run",
+    "pt": "Correr",
+    "pron": "rân"
+  },
+  {
+    "id": 98,
+    "category": "Esportes",
+    "level": "A1",
+    "en": "Walk",
+    "pt": "Caminhar",
+    "pron": "uók"
+  },
+  {
+    "id": 99,
+    "category": "Esportes",
+    "level": "A1",
+    "en": "Swim",
+    "pt": "Nadar",
+    "pron": "suím"
+  },
+  {
+    "id": 100,
+    "category": "Esportes",
+    "level": "A1",
+    "en": "Shoes",
+    "pt": "Sapatos, tênis",
+    "pron": "shúuz"
+  },
+  {
+    "id": 101,
+    "category": "Esportes",
+    "level": "A2",
+    "en": "Runner",
+    "pt": "Corredor",
+    "pron": "RÂ-ner"
+  },
+  {
+    "id": 102,
+    "category": "Esportes",
+    "level": "A2",
+    "en": "Race",
+    "pt": "Corrida, prova",
+    "pron": "rêis"
+  },
+  {
+    "id": 103,
+    "category": "Esportes",
+    "level": "A2",
+    "en": "Workout",
+    "pt": "Treino",
+    "pron": "UÂRK-áut"
+  },
+  {
+    "id": 104,
+    "category": "Esportes",
+    "level": "A2",
+    "en": "Finish line",
+    "pt": "Linha de chegada",
+    "pron": "FÍ-nish láin"
+  },
+  {
+    "id": 105,
+    "category": "Esportes",
+    "level": "B1",
+    "en": "Pace",
+    "pt": "Ritmo",
+    "pron": "pêis"
+  },
+  {
+    "id": 106,
+    "category": "Esportes",
+    "level": "B1",
+    "en": "Warm-up",
+    "pt": "Aquecimento",
+    "pron": "UÓRM-âp"
+  },
+  {
+    "id": 107,
+    "category": "Esportes",
+    "level": "B2",
+    "en": "Endurance",
+    "pt": "Resistência",
+    "pron": "en-DÚR-ans"
+  },
+  {
+    "id": 108,
+    "category": "Esportes",
+    "level": "B2",
+    "en": "Recovery",
+    "pt": "Recuperação",
+    "pron": "ri-KÂ-va-ri"
+  },
+  {
+    "id": 109,
+    "category": "Tecnologia",
+    "level": "A1",
+    "en": "Phone",
+    "pt": "Telefone",
+    "pron": "foun"
+  },
+  {
+    "id": 110,
+    "category": "Tecnologia",
+    "level": "A1",
+    "en": "Screen",
+    "pt": "Tela",
+    "pron": "skríin"
+  },
+  {
+    "id": 111,
+    "category": "Tecnologia",
+    "level": "A1",
+    "en": "Keyboard",
+    "pt": "Teclado",
+    "pron": "KÍI-bórd"
+  },
+  {
+    "id": 112,
+    "category": "Tecnologia",
+    "level": "A1",
+    "en": "Mouse",
+    "pt": "Mouse",
+    "pron": "máus"
+  },
+  {
+    "id": 113,
+    "category": "Tecnologia",
+    "level": "A2",
+    "en": "Password",
+    "pt": "Senha",
+    "pron": "PÉS-uârd"
+  },
+  {
+    "id": 114,
+    "category": "Tecnologia",
+    "level": "A2",
+    "en": "Website",
+    "pt": "Site",
+    "pron": "UÉB-sáit"
+  },
+  {
+    "id": 115,
+    "category": "Tecnologia",
+    "level": "A2",
+    "en": "Download",
+    "pt": "Baixar, download",
+    "pron": "DÁUN-loud"
+  },
+  {
+    "id": 116,
+    "category": "Tecnologia",
+    "level": "A2",
+    "en": "Upload",
+    "pt": "Enviar arquivo, upload",
+    "pron": "ÂP-loud"
+  },
+  {
+    "id": 117,
+    "category": "Tecnologia",
+    "level": "B1",
+    "en": "Settings",
+    "pt": "Configurações",
+    "pron": "SÉ-tingz"
+  },
+  {
+    "id": 118,
+    "category": "Tecnologia",
+    "level": "B1",
+    "en": "Device",
+    "pt": "Dispositivo",
+    "pron": "di-VÁIS"
+  },
+  {
+    "id": 119,
+    "category": "Tecnologia",
+    "level": "B2",
+    "en": "Troubleshooting",
+    "pt": "Diagnóstico e resolução de problemas",
+    "pron": "TRÂ-bol-shúu-ting"
+  },
+  {
+    "id": 120,
+    "category": "Tecnologia",
+    "level": "B2",
+    "en": "Encryption",
+    "pt": "Criptografia",
+    "pron": "en-KRÍP-shan"
+  },
+  {
+    "id": 121,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Roof",
+    "pt": "Telhado",
+    "pron": "rúuf"
+  },
+  {
+    "id": 122,
+    "category": "Cotidiano",
+    "level": "B1",
+    "en": "Chimney",
+    "pt": "Chaminé",
+    "pron": "TCHÍM-ni"
+  },
+  {
+    "id": 123,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Lawn",
+    "pt": "Gramado",
+    "pron": "lón"
+  },
+  {
+    "id": 124,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Front yard",
+    "pt": "Jardim da frente",
+    "pron": "frânt iárd"
+  },
+  {
+    "id": 125,
+    "category": "Cotidiano",
+    "level": "B1",
+    "en": "Walkway",
+    "pt": "Caminho de pedestres",
+    "pron": "UÓK-uêi"
+  },
+  {
+    "id": 126,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Front door",
+    "pt": "Porta da frente",
+    "pron": "frânt dór"
+  },
+  {
+    "id": 127,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Front steps",
+    "pt": "Degraus da entrada",
+    "pron": "frânt stéps"
+  },
+  {
+    "id": 128,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Mailbox",
+    "pt": "Caixa de correio",
+    "pron": "MÊIL-boks"
+  },
+  {
+    "id": 129,
+    "category": "Cotidiano",
+    "level": "B1",
+    "en": "Shrub",
+    "pt": "Arbusto",
+    "pron": "shrâb"
+  },
+  {
+    "id": 130,
+    "category": "Cotidiano",
+    "level": "B1",
+    "en": "Window frame",
+    "pt": "Moldura da janela",
+    "pron": "UÍN-dou frêim"
+  },
+  {
+    "id": 131,
+    "category": "Cotidiano",
+    "level": "B1",
+    "en": "Gutter",
+    "pt": "Calha",
+    "pron": "GÂ-ter"
+  },
+  {
+    "id": 132,
+    "category": "Cotidiano",
+    "level": "B2",
+    "en": "Siding",
+    "pt": "Revestimento externo",
+    "pron": "SÁI-ding"
+  },
+  {
+    "id": 133,
+    "category": "Cotidiano",
+    "level": "B2",
+    "en": "Dormer window",
+    "pt": "Janela de sótão saliente",
+    "pron": "DÓR-mer UÍN-dou"
+  },
+  {
+    "id": 134,
+    "category": "Cotidiano",
+    "level": "B2",
+    "en": "Asphalt shingles",
+    "pt": "Telhas asfálticas",
+    "pron": "ÉS-falt SHÍN-golz"
+  },
+  {
+    "id": 135,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Tree branches",
+    "pt": "Galhos de árvore",
+    "pron": "tríi BRÉN-tchiz"
+  },
+  {
+    "id": 136,
+    "category": "Cotidiano",
+    "level": "B2",
+    "en": "Pitched roof",
+    "pt": "Telhado inclinado",
+    "pron": "pítcht rúuf"
+  },
+  {
+    "id": 137,
+    "category": "Cotidiano",
+    "level": "B2",
+    "en": "Downspout",
+    "pt": "Tubo de descida da calha",
+    "pron": "DÁUN-spáut"
+  },
+  {
+    "id": 138,
+    "category": "Cotidiano",
+    "level": "B2",
+    "en": "Eaves",
+    "pt": "Beiral do telhado",
+    "pron": "íivz"
+  },
+  {
+    "id": 139,
+    "category": "Cotidiano",
+    "level": "B1",
+    "en": "Garden bed",
+    "pt": "Canteiro de jardim",
+    "pron": "GÁR-den béd"
+  },
+  {
+    "id": 140,
+    "category": "Cotidiano",
+    "level": "B2",
+    "en": "Dappled sunlight",
+    "pt": "Luz do sol filtrada pelas folhas",
+    "pron": "DÉ-pold SÂN-láit"
+  },
+  {
+    "id": 141,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Woodworker",
+    "pt": "Marceneiro",
+    "pron": "UÚD-uâr-ker"
+  },
+  {
+    "id": 142,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Woodworking",
+    "pt": "Marcenaria",
+    "pron": "UÚD-uâr-king"
+  },
+  {
+    "id": 143,
+    "category": "Ferramentas",
+    "level": "A2",
+    "en": "Workshop",
+    "pt": "Oficina",
+    "pron": "UÂRK-shop"
+  },
+  {
+    "id": 144,
+    "category": "Ferramentas",
+    "level": "B2",
+    "en": "Jointer",
+    "pt": "Desempenadeira de madeira",
+    "pron": "DJÓIN-ter"
+  },
+  {
+    "id": 145,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Table saw",
+    "pt": "Serra de bancada",
+    "pron": "TÊI-bol só"
+  },
+  {
+    "id": 146,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Sawdust",
+    "pt": "Serragem",
+    "pron": "SÓ-dâst"
+  },
+  {
+    "id": 147,
+    "category": "Ferramentas",
+    "level": "A2",
+    "en": "Piece of wood",
+    "pt": "Pedaço de madeira",
+    "pron": "píis av uúd"
+  },
+  {
+    "id": 148,
+    "category": "Ferramentas",
+    "level": "B2",
+    "en": "Safety guard",
+    "pt": "Proteção de segurança",
+    "pron": "SÊIF-ti gárd"
+  },
+  {
+    "id": 149,
+    "category": "Ferramentas",
+    "level": "A2",
+    "en": "Door handle",
+    "pt": "Maçaneta",
+    "pron": "dór HÉN-dol"
+  },
+  {
+    "id": 150,
+    "category": "Ferramentas",
+    "level": "A2",
+    "en": "Work jacket",
+    "pt": "Jaqueta de trabalho",
+    "pron": "uârk DJÉ-ket"
+  },
+  {
+    "id": 151,
+    "category": "Ferramentas",
+    "level": "A2",
+    "en": "Work boots",
+    "pt": "Botas de trabalho",
+    "pron": "uârk búuts"
+  },
+  {
+    "id": 152,
+    "category": "Ferramentas",
+    "level": "A2",
+    "en": "Shoelaces",
+    "pt": "Cadarços",
+    "pron": "SHÚU-lêi-siz"
+  },
+  {
+    "id": 153,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Cargo pants",
+    "pt": "Calça cargo",
+    "pron": "KÁR-gou pénts"
+  },
+  {
+    "id": 154,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Metal surface",
+    "pt": "Superfície metálica",
+    "pron": "MÉ-tal SÂR-fis"
+  },
+  {
+    "id": 155,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "To be kneeling",
+    "pt": "Estar ajoelhado",
+    "pron": "tu bí NÍI-ling"
+  },
+  {
+    "id": 156,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Furniture making",
+    "pt": "Fabricação de móveis",
+    "pron": "FÂR-ni-tcher MÊI-king"
+  },
+  {
+    "id": 157,
+    "category": "Ferramentas",
+    "level": "B2",
+    "en": "Craftsmanship",
+    "pt": "Habilidade artesanal",
+    "pron": "KRÉFTS-man-ship"
+  },
+  {
+    "id": 158,
+    "category": "Ferramentas",
+    "level": "B2",
+    "en": "Wood grain",
+    "pt": "Veios da madeira",
+    "pron": "uúd grêin"
+  },
+  {
+    "id": 159,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "To adjust a machine",
+    "pt": "Ajustar uma máquina",
+    "pron": "tu a-DJÂST a ma-SHÍIN"
+  },
+  {
+    "id": 160,
+    "category": "Ferramentas",
+    "level": "B2",
+    "en": "Attention to detail",
+    "pt": "Atenção aos detalhes",
+    "pron": "a-TÉN-shan tu di-TÊIL"
+  },
+  {
+    "id": 161,
+    "category": "Natureza",
+    "level": "B1",
+    "en": "Camping tarp",
+    "pt": "Lona de camping",
+    "pron": "KÉM-ping tárp"
+  },
+  {
+    "id": 162,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Backpack",
+    "pt": "Mochila",
+    "pron": "BÉK-pék"
+  },
+  {
+    "id": 163,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Tree trunk",
+    "pt": "Tronco de árvore",
+    "pron": "tríi trânk"
+  },
+  {
+    "id": 164,
+    "category": "Natureza",
+    "level": "B2",
+    "en": "Foliage",
+    "pt": "Folhagem",
+    "pron": "FÔU-li-idj"
+  },
+  {
+    "id": 165,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Hiking boots",
+    "pt": "Botas de caminhada",
+    "pron": "HÁI-king búuts"
+  },
+  {
+    "id": 166,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Cord",
+    "pt": "Cordão",
+    "pron": "kórd"
+  },
+  {
+    "id": 167,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Knot",
+    "pt": "Nó",
+    "pron": "nát"
+  },
+  {
+    "id": 168,
+    "category": "Natureza",
+    "level": "B1",
+    "en": "Loop",
+    "pt": "Laçada",
+    "pron": "lúup"
+  },
+  {
+    "id": 169,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Palm",
+    "pt": "Palma da mão",
+    "pron": "pám"
+  },
+  {
+    "id": 170,
+    "category": "Natureza",
+    "level": "B1",
+    "en": "Twigs",
+    "pt": "Gravetos",
+    "pron": "tuígz"
+  },
+  {
+    "id": 171,
+    "category": "Viagem",
+    "level": "B1",
+    "en": "Convenience store",
+    "pt": "Loja de conveniência",
+    "pron": "kan-VÍI-ni-ans stór"
+  },
+  {
+    "id": 172,
+    "category": "Viagem",
+    "level": "A2",
+    "en": "Parking lot",
+    "pt": "Estacionamento",
+    "pron": "PÁR-king lát"
+  },
+  {
+    "id": 173,
+    "category": "Viagem",
+    "level": "A2",
+    "en": "Sunglasses",
+    "pt": "Óculos de sol",
+    "pron": "SÂN-glé-siz"
+  },
+  {
+    "id": 174,
+    "category": "Viagem",
+    "level": "A2",
+    "en": "Tattoo",
+    "pt": "Tatuagem",
+    "pron": "ta-TÚU"
+  },
+  {
+    "id": 175,
+    "category": "Viagem",
+    "level": "A1",
+    "en": "Shorts",
+    "pt": "Bermuda",
+    "pron": "shórts"
+  },
+  {
+    "id": 176,
+    "category": "Viagem",
+    "level": "A2",
+    "en": "Sneakers",
+    "pt": "Tênis",
+    "pron": "SNÍI-kerz"
+  },
+  {
+    "id": 177,
+    "category": "Viagem",
+    "level": "B1",
+    "en": "Taillight",
+    "pt": "Lanterna traseira",
+    "pron": "TÊIL-láit"
+  },
+  {
+    "id": 178,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Horizon",
+    "pt": "Horizonte",
+    "pron": "ha-RÁI-zan"
+  },
+  {
+    "id": 179,
+    "category": "Natureza",
+    "level": "B1",
+    "en": "City skyline",
+    "pt": "Silhueta urbana",
+    "pron": "SÍ-ti SKÁI-lain"
+  },
+  {
+    "id": 180,
+    "category": "Natureza",
+    "level": "B2",
+    "en": "Suspension bridge",
+    "pt": "Ponte suspensa",
+    "pron": "sas-PÉN-shan bridj"
+  },
+  {
+    "id": 181,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Bay",
+    "pt": "Baía",
+    "pron": "bêi"
+  },
+  {
+    "id": 182,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Hill",
+    "pt": "Colina",
+    "pron": "híl"
+  },
+  {
+    "id": 183,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Dry grass",
+    "pt": "Grama seca",
+    "pron": "drái grés"
+  },
+  {
+    "id": 184,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Room",
+    "pt": "Quarto ou cômodo",
+    "pron": "rúum"
+  },
+  {
+    "id": 185,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Kitchen",
+    "pt": "Cozinha",
+    "pron": "KÍ-tchan"
+  },
+  {
+    "id": 186,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Bathroom",
+    "pt": "Banheiro",
+    "pron": "BÉTH-rúum"
+  },
+  {
+    "id": 187,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Living room",
+    "pt": "Sala de estar",
+    "pron": "LÍ-ving rúum"
+  },
+  {
+    "id": 188,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Bedroom",
+    "pt": "Quarto",
+    "pron": "BÉD-rúum"
+  },
+  {
+    "id": 189,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Floor",
+    "pt": "Piso ou andar",
+    "pron": "flór"
+  },
+  {
+    "id": 190,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Wall",
+    "pt": "Parede",
+    "pron": "uól"
+  },
+  {
+    "id": 191,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Ceiling",
+    "pt": "Teto",
+    "pron": "SÍI-ling"
+  },
+  {
+    "id": 192,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Lamp",
+    "pt": "Luminária",
+    "pron": "lémp"
+  },
+  {
+    "id": 193,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Light",
+    "pt": "Luz",
+    "pron": "láit"
+  },
+  {
+    "id": 194,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Sofa",
+    "pt": "Sofá",
+    "pron": "SÔU-fa"
+  },
+  {
+    "id": 195,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Pillow",
+    "pt": "Travesseiro",
+    "pron": "PÍ-lou"
+  },
+  {
+    "id": 196,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Towel",
+    "pt": "Toalha",
+    "pron": "TÁU-al"
+  },
+  {
+    "id": 197,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Soap",
+    "pt": "Sabonete",
+    "pron": "sôup"
+  },
+  {
+    "id": 198,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Toothbrush",
+    "pt": "Escova de dentes",
+    "pron": "TÚUTH-brâsh"
+  },
+  {
+    "id": 199,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Toothpaste",
+    "pt": "Pasta de dente",
+    "pron": "TÚUTH-pêist"
+  },
+  {
+    "id": 200,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Clock",
+    "pt": "Relógio de parede",
+    "pron": "klák"
+  },
+  {
+    "id": 201,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Bag",
+    "pt": "Bolsa",
+    "pron": "bég"
+  },
+  {
+    "id": 202,
+    "category": "Cotidiano",
+    "level": "A1",
+    "en": "Bottle",
+    "pt": "Garrafa",
+    "pron": "BÁ-tol"
+  },
+  {
+    "id": 203,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Sink",
+    "pt": "Pia",
+    "pron": "sínk"
+  },
+  {
+    "id": 204,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Shower",
+    "pt": "Chuveiro",
+    "pron": "SHÁU-er"
+  },
+  {
+    "id": 205,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Stove",
+    "pt": "Fogão",
+    "pron": "stôuv"
+  },
+  {
+    "id": 206,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Oven",
+    "pt": "Forno",
+    "pron": "Â-van"
+  },
+  {
+    "id": 207,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Refrigerator",
+    "pt": "Geladeira",
+    "pron": "ri-FRÍ-dja-rêi-ter"
+  },
+  {
+    "id": 208,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Freezer",
+    "pt": "Congelador",
+    "pron": "FRÍI-zer"
+  },
+  {
+    "id": 209,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Dishwasher",
+    "pt": "Lava-louças",
+    "pron": "DÍSH-uó-sher"
+  },
+  {
+    "id": 210,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Washing machine",
+    "pt": "Máquina de lavar",
+    "pron": "UÓ-shing ma-SHÍIN"
+  },
+  {
+    "id": 211,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Vacuum cleaner",
+    "pt": "Aspirador de pó",
+    "pron": "VÉ-kiuum KLÍI-ner"
+  },
+  {
+    "id": 212,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Broom",
+    "pt": "Vassoura",
+    "pron": "brúum"
+  },
+  {
+    "id": 213,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Laundry",
+    "pt": "Roupa para lavar",
+    "pron": "LÓN-dri"
+  },
+  {
+    "id": 214,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Closet",
+    "pt": "Armário embutido",
+    "pron": "KLÁ-zit"
+  },
+  {
+    "id": 215,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Rug",
+    "pt": "Tapete",
+    "pron": "râg"
+  },
+  {
+    "id": 216,
+    "category": "Cotidiano",
+    "level": "A2",
+    "en": "Sheet",
+    "pt": "Lençol",
+    "pron": "shíit"
+  },
+  {
+    "id": 217,
+    "category": "Cotidiano",
+    "level": "B1",
+    "en": "Chore",
+    "pt": "Tarefa doméstica",
+    "pron": "tchór"
+  },
+  {
+    "id": 218,
+    "category": "Cotidiano",
+    "level": "B1",
+    "en": "Pantry",
+    "pt": "Despensa",
+    "pron": "PÉN-tri"
+  },
+  {
+    "id": 219,
+    "category": "Cotidiano",
+    "level": "B1",
+    "en": "Countertop",
+    "pt": "Bancada de cozinha",
+    "pron": "KÁUN-ter-táp"
+  },
+  {
+    "id": 220,
+    "category": "Cotidiano",
+    "level": "B1",
+    "en": "Faucet",
+    "pt": "Torneira",
+    "pron": "FÓ-sit"
+  },
+  {
+    "id": 221,
+    "category": "Cotidiano",
+    "level": "B1",
+    "en": "Outlet",
+    "pt": "Tomada",
+    "pron": "ÁUT-let"
+  },
+  {
+    "id": 222,
+    "category": "Cotidiano",
+    "level": "B1",
+    "en": "Doormat",
+    "pt": "Capacho",
+    "pron": "DÓR-mét"
+  },
+  {
+    "id": 223,
+    "category": "Cotidiano",
+    "level": "B2",
+    "en": "Household",
+    "pt": "Domicílio ou família",
+    "pron": "HÁUS-hould"
+  },
+  {
+    "id": 224,
+    "category": "Cotidiano",
+    "level": "B2",
+    "en": "Clutter",
+    "pt": "Bagunça acumulada",
+    "pron": "KLÂ-ter"
+  },
+  {
+    "id": 225,
+    "category": "Cotidiano",
+    "level": "B2",
+    "en": "Appliance",
+    "pt": "Eletrodoméstico",
+    "pron": "a-PLÁI-ans"
+  },
+  {
+    "id": 226,
+    "category": "Natureza",
+    "level": "A1",
+    "en": "Sun",
+    "pt": "Sol",
+    "pron": "sân"
+  },
+  {
+    "id": 227,
+    "category": "Natureza",
+    "level": "A1",
+    "en": "Moon",
+    "pt": "Lua",
+    "pron": "múun"
+  },
+  {
+    "id": 228,
+    "category": "Natureza",
+    "level": "A1",
+    "en": "Star",
+    "pt": "Estrela",
+    "pron": "stár"
+  },
+  {
+    "id": 229,
+    "category": "Natureza",
+    "level": "A1",
+    "en": "Cloud",
+    "pt": "Nuvem",
+    "pron": "kláud"
+  },
+  {
+    "id": 230,
+    "category": "Natureza",
+    "level": "A1",
+    "en": "Rain",
+    "pt": "Chuva",
+    "pron": "rêin"
+  },
+  {
+    "id": 231,
+    "category": "Natureza",
+    "level": "A1",
+    "en": "Snow",
+    "pt": "Neve",
+    "pron": "snôu"
+  },
+  {
+    "id": 232,
+    "category": "Natureza",
+    "level": "A1",
+    "en": "Wind",
+    "pt": "Vento",
+    "pron": "uind"
+  },
+  {
+    "id": 233,
+    "category": "Natureza",
+    "level": "A1",
+    "en": "Flower",
+    "pt": "Flor",
+    "pron": "FLÁU-er"
+  },
+  {
+    "id": 234,
+    "category": "Natureza",
+    "level": "A1",
+    "en": "Leaf",
+    "pt": "Folha",
+    "pron": "líif"
+  },
+  {
+    "id": 235,
+    "category": "Natureza",
+    "level": "A1",
+    "en": "Grass",
+    "pt": "Grama",
+    "pron": "grés"
+  },
+  {
+    "id": 236,
+    "category": "Natureza",
+    "level": "A1",
+    "en": "Rock",
+    "pt": "Rocha",
+    "pron": "rák"
+  },
+  {
+    "id": 237,
+    "category": "Natureza",
+    "level": "A1",
+    "en": "Beach",
+    "pt": "Praia",
+    "pron": "bíitch"
+  },
+  {
+    "id": 238,
+    "category": "Natureza",
+    "level": "A1",
+    "en": "Ocean",
+    "pt": "Oceano",
+    "pron": "ÔU-shan"
+  },
+  {
+    "id": 239,
+    "category": "Natureza",
+    "level": "A1",
+    "en": "Island",
+    "pt": "Ilha",
+    "pron": "ÁI-land"
+  },
+  {
+    "id": 240,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Sand",
+    "pt": "Areia",
+    "pron": "sénd"
+  },
+  {
+    "id": 241,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Soil",
+    "pt": "Solo",
+    "pron": "sóil"
+  },
+  {
+    "id": 242,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Desert",
+    "pt": "Deserto",
+    "pron": "DÉ-zert"
+  },
+  {
+    "id": 243,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Pond",
+    "pt": "Lagoa",
+    "pron": "pánd"
+  },
+  {
+    "id": 244,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Field",
+    "pt": "Campo",
+    "pron": "fíild"
+  },
+  {
+    "id": 245,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Meadow",
+    "pt": "Prado",
+    "pron": "MÉ-dou"
+  },
+  {
+    "id": 246,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Bush",
+    "pt": "Moita",
+    "pron": "bush"
+  },
+  {
+    "id": 247,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Branch",
+    "pt": "Galho",
+    "pron": "bréntch"
+  },
+  {
+    "id": 248,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Root",
+    "pt": "Raiz",
+    "pron": "rúut"
+  },
+  {
+    "id": 249,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Seed",
+    "pt": "Semente",
+    "pron": "síid"
+  },
+  {
+    "id": 250,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Cave",
+    "pt": "Caverna",
+    "pron": "kêiv"
+  },
+  {
+    "id": 251,
+    "category": "Natureza",
+    "level": "A2",
+    "en": "Cliff",
+    "pt": "Penhasco",
+    "pron": "klif"
+  },
+  {
+    "id": 252,
+    "category": "Natureza",
+    "level": "B1",
+    "en": "Coast",
+    "pt": "Litoral",
+    "pron": "kôust"
+  },
+  {
+    "id": 253,
+    "category": "Natureza",
+    "level": "B1",
+    "en": "Shore",
+    "pt": "Margem ou orla",
+    "pron": "shór"
+  },
+  {
+    "id": 254,
+    "category": "Natureza",
+    "level": "B1",
+    "en": "Tide",
+    "pt": "Maré",
+    "pron": "táid"
+  },
+  {
+    "id": 255,
+    "category": "Natureza",
+    "level": "B1",
+    "en": "Peak",
+    "pt": "Pico",
+    "pron": "píik"
+  },
+  {
+    "id": 256,
+    "category": "Natureza",
+    "level": "B1",
+    "en": "Canyon",
+    "pt": "Cânion",
+    "pron": "KÉN-ian"
+  },
+  {
+    "id": 257,
+    "category": "Natureza",
+    "level": "B1",
+    "en": "Glacier",
+    "pt": "Geleira",
+    "pron": "GLÊI-sher"
+  },
+  {
+    "id": 258,
+    "category": "Natureza",
+    "level": "B1",
+    "en": "Habitat",
+    "pt": "Habitat",
+    "pron": "HÉ-bi-tét"
+  },
+  {
+    "id": 259,
+    "category": "Natureza",
+    "level": "B1",
+    "en": "Ecosystem",
+    "pt": "Ecossistema",
+    "pron": "ÍI-kou-sis-tam"
+  },
+  {
+    "id": 260,
+    "category": "Natureza",
+    "level": "B1",
+    "en": "Drought",
+    "pt": "Seca",
+    "pron": "dráut"
+  },
+  {
+    "id": 261,
+    "category": "Natureza",
+    "level": "B1",
+    "en": "Flood",
+    "pt": "Inundação",
+    "pron": "flâd"
+  },
+  {
+    "id": 262,
+    "category": "Natureza",
+    "level": "B2",
+    "en": "Biodiversity",
+    "pt": "Biodiversidade",
+    "pron": "bái-ou-dai-VÂR-si-ti"
+  },
+  {
+    "id": 263,
+    "category": "Natureza",
+    "level": "B2",
+    "en": "Conservation",
+    "pt": "Conservação",
+    "pron": "kan-ser-VÊI-shan"
+  },
+  {
+    "id": 264,
+    "category": "Natureza",
+    "level": "B2",
+    "en": "Deforestation",
+    "pt": "Desmatamento",
+    "pron": "dii-fó-res-TÊI-shan"
+  },
+  {
+    "id": 265,
+    "category": "Natureza",
+    "level": "B2",
+    "en": "Canopy",
+    "pt": "Copa das árvores",
+    "pron": "KÉ-na-pi"
+  },
+  {
+    "id": 266,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Apple",
+    "pt": "Maçã",
+    "pron": "É-pol"
+  },
+  {
+    "id": 267,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Banana",
+    "pt": "Banana",
+    "pron": "ba-NÉ-na"
+  },
+  {
+    "id": 268,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Orange",
+    "pt": "Laranja",
+    "pron": "ÓR-indj"
+  },
+  {
+    "id": 269,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Milk",
+    "pt": "Leite",
+    "pron": "milk"
+  },
+  {
+    "id": 270,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Cheese",
+    "pt": "Queijo",
+    "pron": "tchíiz"
+  },
+  {
+    "id": 271,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Chicken",
+    "pt": "Frango",
+    "pron": "TCHÍ-ken"
+  },
+  {
+    "id": 272,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Fish",
+    "pt": "Peixe",
+    "pron": "fish"
+  },
+  {
+    "id": 273,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Meat",
+    "pt": "Carne",
+    "pron": "míit"
+  },
+  {
+    "id": 274,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Soup",
+    "pt": "Sopa",
+    "pron": "súup"
+  },
+  {
+    "id": 275,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Salad",
+    "pt": "Salada",
+    "pron": "SÉ-lad"
+  },
+  {
+    "id": 276,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Sugar",
+    "pt": "Açúcar",
+    "pron": "SHÚ-ger"
+  },
+  {
+    "id": 277,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Salt",
+    "pt": "Sal",
+    "pron": "sólt"
+  },
+  {
+    "id": 278,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Butter",
+    "pt": "Manteiga",
+    "pron": "BÂ-ter"
+  },
+  {
+    "id": 279,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Juice",
+    "pt": "Suco",
+    "pron": "djúus"
+  },
+  {
+    "id": 280,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Fruit",
+    "pt": "Fruta",
+    "pron": "frúut"
+  },
+  {
+    "id": 281,
+    "category": "Alimentação",
+    "level": "A1",
+    "en": "Vegetable",
+    "pt": "Legume ou verdura",
+    "pron": "VÉD-ja-ta-bol"
+  },
+  {
+    "id": 282,
+    "category": "Alimentação",
+    "level": "A2",
+    "en": "Flour",
+    "pt": "Farinha",
+    "pron": "FLÁU-er"
+  },
+  {
+    "id": 283,
+    "category": "Alimentação",
+    "level": "A2",
+    "en": "Yeast",
+    "pt": "Fermento biológico",
+    "pron": "yíist"
+  },
+  {
+    "id": 284,
+    "category": "Alimentação",
+    "level": "A2",
+    "en": "Dough",
+    "pt": "Massa",
+    "pron": "dôu"
+  },
+  {
+    "id": 285,
+    "category": "Alimentação",
+    "level": "A2",
+    "en": "Noodles",
+    "pt": "Macarrão",
+    "pron": "NÚU-dolz"
+  },
+  {
+    "id": 286,
+    "category": "Alimentação",
+    "level": "A2",
+    "en": "Beans",
+    "pt": "Feijão",
+    "pron": "bíinz"
+  },
+  {
+    "id": 287,
+    "category": "Alimentação",
+    "level": "A2",
+    "en": "Oatmeal",
+    "pt": "Mingau de aveia",
+    "pron": "ÔUT-míil"
+  },
+  {
+    "id": 288,
+    "category": "Alimentação",
+    "level": "A2",
+    "en": "Peanut butter",
+    "pt": "Pasta de amendoim",
+    "pron": "PÍI-nât BÂ-ter"
+  },
+  {
+    "id": 289,
+    "category": "Alimentação",
+    "level": "A2",
+    "en": "Yogurt",
+    "pt": "Iogurte",
+    "pron": "YÔU-gert"
+  },
+  {
+    "id": 290,
+    "category": "Alimentação",
+    "level": "A2",
+    "en": "Honey",
+    "pt": "Mel",
+    "pron": "HÂ-ni"
+  },
+  {
+    "id": 291,
+    "category": "Alimentação",
+    "level": "A2",
+    "en": "Pepper",
+    "pt": "Pimenta",
+    "pron": "PÉ-per"
+  },
+  {
+    "id": 292,
+    "category": "Alimentação",
+    "level": "A2",
+    "en": "Garlic",
+    "pt": "Alho",
+    "pron": "GÁR-lik"
+  },
+  {
+    "id": 293,
+    "category": "Alimentação",
+    "level": "A2",
+    "en": "Onion",
+    "pt": "Cebola",
+    "pron": "ÂN-ian"
+  },
+  {
+    "id": 294,
+    "category": "Alimentação",
+    "level": "A2",
+    "en": "Potato",
+    "pt": "Batata",
+    "pron": "pa-TÊI-tou"
+  },
+  {
+    "id": 295,
+    "category": "Alimentação",
+    "level": "A2",
+    "en": "Tomato",
+    "pt": "Tomate",
+    "pron": "ta-MÊI-tou"
+  },
+  {
+    "id": 296,
+    "category": "Alimentação",
+    "level": "B1",
+    "en": "Leftovers",
+    "pt": "Sobras de comida",
+    "pron": "LÉFT-ou-verz"
+  },
+  {
+    "id": 297,
+    "category": "Alimentação",
+    "level": "B1",
+    "en": "Spice",
+    "pt": "Especiaria",
+    "pron": "spáis"
+  },
+  {
+    "id": 298,
+    "category": "Alimentação",
+    "level": "B1",
+    "en": "Broth",
+    "pt": "Caldo",
+    "pron": "bróth"
+  },
+  {
+    "id": 299,
+    "category": "Alimentação",
+    "level": "B1",
+    "en": "Dressing",
+    "pt": "Molho para salada",
+    "pron": "DRÉ-sing"
+  },
+  {
+    "id": 300,
+    "category": "Alimentação",
+    "level": "B1",
+    "en": "Portion",
+    "pt": "Porção",
+    "pron": "PÓR-shan"
+  },
+  {
+    "id": 301,
+    "category": "Alimentação",
+    "level": "B1",
+    "en": "Takeout",
+    "pt": "Comida para viagem",
+    "pron": "TÊIK-áut"
+  },
+  {
+    "id": 302,
+    "category": "Alimentação",
+    "level": "B1",
+    "en": "Simmer",
+    "pt": "Cozinhar em fogo baixo",
+    "pron": "SÍ-mer"
+  },
+  {
+    "id": 303,
+    "category": "Alimentação",
+    "level": "B1",
+    "en": "Whisk",
+    "pt": "Batedor ou bater com fouet",
+    "pron": "uisk"
+  },
+  {
+    "id": 304,
+    "category": "Alimentação",
+    "level": "B2",
+    "en": "Savory",
+    "pt": "Salgado ou saboroso",
+    "pron": "SÊI-va-ri"
+  },
+  {
+    "id": 305,
+    "category": "Alimentação",
+    "level": "B2",
+    "en": "Tangy",
+    "pt": "De sabor ácido",
+    "pron": "TÉN-gui"
+  },
+  {
+    "id": 306,
+    "category": "Alimentação",
+    "level": "B2",
+    "en": "Bland",
+    "pt": "Sem graça ou sem tempero",
+    "pron": "blénd"
+  },
+  {
+    "id": 307,
+    "category": "Alimentação",
+    "level": "B2",
+    "en": "Marinade",
+    "pt": "Marinada",
+    "pron": "mé-ra-NÊID"
+  },
+  {
+    "id": 308,
+    "category": "Viagem",
+    "level": "A1",
+    "en": "Car",
+    "pt": "Carro",
+    "pron": "kár"
+  },
+  {
+    "id": 309,
+    "category": "Viagem",
+    "level": "A1",
+    "en": "Taxi",
+    "pt": "Táxi",
+    "pron": "TÉK-si"
+  },
+  {
+    "id": 310,
+    "category": "Viagem",
+    "level": "A1",
+    "en": "Plane",
+    "pt": "Avião",
+    "pron": "plêin"
+  },
+  {
+    "id": 311,
+    "category": "Viagem",
+    "level": "A1",
+    "en": "Boat",
+    "pt": "Barco",
+    "pron": "bôut"
+  },
+  {
+    "id": 312,
+    "category": "Viagem",
+    "level": "A1",
+    "en": "Map",
+    "pt": "Mapa",
+    "pron": "mép"
+  },
+  {
+    "id": 313,
+    "category": "Viagem",
+    "level": "A1",
+    "en": "Tourist",
+    "pt": "Turista",
+    "pron": "TÚR-ist"
+  },
+  {
+    "id": 314,
+    "category": "Viagem",
+    "level": "A1",
+    "en": "Trip",
+    "pt": "Viagem",
+    "pron": "trip"
+  },
+  {
+    "id": 315,
+    "category": "Viagem",
+    "level": "A1",
+    "en": "Vacation",
+    "pt": "Férias",
+    "pron": "vêi-KÊI-shan"
+  },
+  {
+    "id": 316,
+    "category": "Viagem",
+    "level": "A1",
+    "en": "Beach towel",
+    "pt": "Toalha de praia",
+    "pron": "bíitch TÁU-al"
+  },
+  {
+    "id": 317,
+    "category": "Viagem",
+    "level": "A1",
+    "en": "Suitcase",
+    "pt": "Mala",
+    "pron": "SÚUT-kêis"
+  },
+  {
+    "id": 318,
+    "category": "Viagem",
+    "level": "A1",
+    "en": "Road",
+    "pt": "Estrada",
+    "pron": "rôud"
+  },
+  {
+    "id": 319,
+    "category": "Viagem",
+    "level": "A1",
+    "en": "Driver",
+    "pt": "Motorista",
+    "pron": "DRÁI-ver"
+  },
+  {
+    "id": 320,
+    "category": "Viagem",
+    "level": "A2",
+    "en": "Reservation",
+    "pt": "Reserva",
+    "pron": "re-zer-VÊI-shan"
+  },
+  {
+    "id": 321,
+    "category": "Viagem",
+    "level": "A2",
+    "en": "Arrival",
+    "pt": "Chegada",
+    "pron": "a-RÁI-val"
+  },
+  {
+    "id": 322,
+    "category": "Viagem",
+    "level": "A2",
+    "en": "Gate",
+    "pt": "Portão de embarque",
+    "pron": "gêit"
+  },
+  {
+    "id": 323,
+    "category": "Viagem",
+    "level": "A2",
+    "en": "Flight",
+    "pt": "Voo",
+    "pron": "fláit"
+  },
+  {
+    "id": 324,
+    "category": "Viagem",
+    "level": "A2",
+    "en": "Seat",
+    "pt": "Assento",
+    "pron": "síit"
+  },
+  {
+    "id": 325,
+    "category": "Viagem",
+    "level": "A2",
+    "en": "Aisle",
+    "pt": "Corredor entre assentos",
+    "pron": "áil"
+  },
+  {
+    "id": 326,
+    "category": "Viagem",
+    "level": "A2",
+    "en": "Window seat",
+    "pt": "Assento da janela",
+    "pron": "UÍN-dou síit"
+  },
+  {
+    "id": 327,
+    "category": "Viagem",
+    "level": "A2",
+    "en": "Carry-on",
+    "pt": "Bagagem de mão",
+    "pron": "KÉ-ri ón"
+  },
+  {
+    "id": 328,
+    "category": "Viagem",
+    "level": "A2",
+    "en": "Baggage claim",
+    "pt": "Retirada de bagagem",
+    "pron": "BÉ-gidj klêim"
+  },
+  {
+    "id": 329,
+    "category": "Viagem",
+    "level": "A2",
+    "en": "Customs",
+    "pt": "Alfândega",
+    "pron": "KÂS-tamz"
+  },
+  {
+    "id": 330,
+    "category": "Viagem",
+    "level": "A2",
+    "en": "Terminal",
+    "pt": "Terminal",
+    "pron": "TÂR-mi-nal"
+  },
+  {
+    "id": 331,
+    "category": "Viagem",
+    "level": "A2",
+    "en": "Check-in",
+    "pt": "Registro de entrada",
+    "pron": "TCHÉK in"
+  },
+  {
+    "id": 332,
+    "category": "Viagem",
+    "level": "A2",
+    "en": "Rental car",
+    "pt": "Carro alugado",
+    "pron": "RÉN-tal kár"
+  },
+  {
+    "id": 333,
+    "category": "Viagem",
+    "level": "A2",
+    "en": "Round trip",
+    "pt": "Viagem de ida e volta",
+    "pron": "ráund trip"
+  },
+  {
+    "id": 334,
+    "category": "Viagem",
+    "level": "B1",
+    "en": "Accommodation",
+    "pt": "Acomodação",
+    "pron": "a-ka-ma-DÊI-shan"
+  },
+  {
+    "id": 335,
+    "category": "Viagem",
+    "level": "B1",
+    "en": "Hostel",
+    "pt": "Albergue",
+    "pron": "HÁS-tal"
+  },
+  {
+    "id": 336,
+    "category": "Viagem",
+    "level": "B1",
+    "en": "Sightseeing",
+    "pt": "Passeio turístico",
+    "pron": "SÁIT-síi-ing"
+  },
+  {
+    "id": 337,
+    "category": "Viagem",
+    "level": "B1",
+    "en": "Travel insurance",
+    "pt": "Seguro viagem",
+    "pron": "TRÉ-val in-SHÚR-ans"
+  },
+  {
+    "id": 338,
+    "category": "Viagem",
+    "level": "B1",
+    "en": "Overbooked",
+    "pt": "Com reservas acima da capacidade",
+    "pron": "ou-ver-BUKT"
+  },
+  {
+    "id": 339,
+    "category": "Viagem",
+    "level": "B1",
+    "en": "Delayed",
+    "pt": "Atrasado",
+    "pron": "di-LÊID"
+  },
+  {
+    "id": 340,
+    "category": "Viagem",
+    "level": "B1",
+    "en": "Connecting flight",
+    "pt": "Voo com conexão",
+    "pron": "ka-NÉK-ting fláit"
+  },
+  {
+    "id": 341,
+    "category": "Viagem",
+    "level": "B1",
+    "en": "Currency exchange",
+    "pt": "Câmbio de moeda",
+    "pron": "KÂR-an-si eks-TCHÊINDJ"
+  },
+  {
+    "id": 342,
+    "category": "Viagem",
+    "level": "B2",
+    "en": "Jet lag",
+    "pt": "Descompasso de fuso horário",
+    "pron": "djét lég"
+  },
+  {
+    "id": 343,
+    "category": "Viagem",
+    "level": "B2",
+    "en": "Detour",
+    "pt": "Desvio de rota",
+    "pron": "DÍI-tur"
+  },
+  {
+    "id": 344,
+    "category": "Viagem",
+    "level": "B2",
+    "en": "Scenic route",
+    "pt": "Rota panorâmica",
+    "pron": "SÍI-nik rúut"
+  },
+  {
+    "id": 345,
+    "category": "Viagem",
+    "level": "B2",
+    "en": "Immigration",
+    "pt": "Imigração",
+    "pron": "i-mi-GRÊI-shan"
+  },
+  {
+    "id": 346,
+    "category": "Ferramentas",
+    "level": "A2",
+    "en": "Brush",
+    "pt": "Pincel ou escova",
+    "pron": "brâsh"
+  },
+  {
+    "id": 347,
+    "category": "Ferramentas",
+    "level": "A2",
+    "en": "Scissors",
+    "pt": "Tesoura",
+    "pron": "SÍ-zerz"
+  },
+  {
+    "id": 348,
+    "category": "Ferramentas",
+    "level": "A2",
+    "en": "Glue",
+    "pt": "Cola",
+    "pron": "glúu"
+  },
+  {
+    "id": 349,
+    "category": "Ferramentas",
+    "level": "A2",
+    "en": "Ruler",
+    "pt": "Régua",
+    "pron": "RÚU-ler"
+  },
+  {
+    "id": 350,
+    "category": "Ferramentas",
+    "level": "A2",
+    "en": "Paint",
+    "pt": "Tinta",
+    "pron": "pêint"
+  },
+  {
+    "id": 351,
+    "category": "Ferramentas",
+    "level": "A2",
+    "en": "Bucket",
+    "pt": "Balde",
+    "pron": "BÂ-kit"
+  },
+  {
+    "id": 352,
+    "category": "Ferramentas",
+    "level": "A2",
+    "en": "Ladder",
+    "pt": "Escada portátil",
+    "pron": "LÉ-der"
+  },
+  {
+    "id": 353,
+    "category": "Ferramentas",
+    "level": "A2",
+    "en": "Rope",
+    "pt": "Corda",
+    "pron": "rôup"
+  },
+  {
+    "id": 354,
+    "category": "Ferramentas",
+    "level": "A2",
+    "en": "Flashlight",
+    "pt": "Lanterna de mão",
+    "pron": "FLÉSH-láit"
+  },
+  {
+    "id": 355,
+    "category": "Ferramentas",
+    "level": "A2",
+    "en": "Battery",
+    "pt": "Bateria ou pilha",
+    "pron": "BÉ-ta-ri"
+  },
+  {
+    "id": 356,
+    "category": "Ferramentas",
+    "level": "A2",
+    "en": "Pipe",
+    "pt": "Cano",
+    "pron": "páip"
+  },
+  {
+    "id": 357,
+    "category": "Ferramentas",
+    "level": "A2",
+    "en": "Wire",
+    "pt": "Fio",
+    "pron": "UÁI-er"
+  },
+  {
+    "id": 358,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Bolt",
+    "pt": "Parafuso com porca",
+    "pron": "bôult"
+  },
+  {
+    "id": 359,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Nut",
+    "pt": "Porca",
+    "pron": "nât"
+  },
+  {
+    "id": 360,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Washer",
+    "pt": "Arruela",
+    "pron": "UÓ-sher"
+  },
+  {
+    "id": 361,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Level",
+    "pt": "Nível de bolha",
+    "pron": "LÉ-val"
+  },
+  {
+    "id": 362,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Clamp",
+    "pt": "Grampo de fixação",
+    "pron": "klémp"
+  },
+  {
+    "id": 363,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Chisel",
+    "pt": "Cinzel",
+    "pron": "TCHÍ-zal"
+  },
+  {
+    "id": 364,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "File",
+    "pt": "Lima",
+    "pron": "fáil"
+  },
+  {
+    "id": 365,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Sander",
+    "pt": "Lixadeira",
+    "pron": "SÉN-der"
+  },
+  {
+    "id": 366,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Socket wrench",
+    "pt": "Chave de soquete",
+    "pron": "SÁ-kit rêntch"
+  },
+  {
+    "id": 367,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Allen wrench",
+    "pt": "Chave Allen",
+    "pron": "É-lan rêntch"
+  },
+  {
+    "id": 368,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Utility knife",
+    "pt": "Estilete",
+    "pron": "yú-TÍ-la-ti náif"
+  },
+  {
+    "id": 369,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Hose",
+    "pt": "Mangueira",
+    "pron": "hôuz"
+  },
+  {
+    "id": 370,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Shovel",
+    "pt": "Pá",
+    "pron": "SHÂ-val"
+  },
+  {
+    "id": 371,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Rake",
+    "pt": "Ancinho",
+    "pron": "rêik"
+  },
+  {
+    "id": 372,
+    "category": "Ferramentas",
+    "level": "B1",
+    "en": "Wheelbarrow",
+    "pt": "Carrinho de mão",
+    "pron": "UÍIL-bé-rou"
+  },
+  {
+    "id": 373,
+    "category": "Ferramentas",
+    "level": "B2",
+    "en": "Vise",
+    "pt": "Morsa",
+    "pron": "váis"
+  },
+  {
+    "id": 374,
+    "category": "Ferramentas",
+    "level": "B2",
+    "en": "Torque wrench",
+    "pt": "Torquímetro",
+    "pron": "tórk rêntch"
+  },
+  {
+    "id": 375,
+    "category": "Ferramentas",
+    "level": "B2",
+    "en": "Caliper",
+    "pt": "Paquímetro",
+    "pron": "KÉ-li-per"
+  },
+  {
+    "id": 376,
+    "category": "Ferramentas",
+    "level": "B2",
+    "en": "Lathe",
+    "pt": "Torno mecânico",
+    "pron": "lêidh"
+  },
+  {
+    "id": 377,
+    "category": "Ferramentas",
+    "level": "B2",
+    "en": "Router",
+    "pt": "Tupia (marcenaria)",
+    "pron": "RÁU-ter"
+  },
+  {
+    "id": 378,
+    "category": "Ferramentas",
+    "level": "B2",
+    "en": "Hacksaw",
+    "pt": "Serra para metal",
+    "pron": "HÉK-só"
+  },
+  {
+    "id": 379,
+    "category": "Ferramentas",
+    "level": "B2",
+    "en": "Soldering iron",
+    "pt": "Ferro de solda",
+    "pron": "SÁ-der-ing ÁI-ern"
+  },
+  {
+    "id": 380,
+    "category": "Ferramentas",
+    "level": "B2",
+    "en": "Fastener",
+    "pt": "Elemento de fixação",
+    "pron": "FÉ-sa-ner"
+  },
+  {
+    "id": 381,
+    "category": "Ferramentas",
+    "level": "B2",
+    "en": "Fixture",
+    "pt": "Dispositivo de fixação",
+    "pron": "FÍKS-tcher"
+  },
+  {
+    "id": 382,
+    "category": "Ferramentas",
+    "level": "B2",
+    "en": "Bearing",
+    "pt": "Rolamento",
+    "pron": "BÉR-ing"
+  },
+  {
+    "id": 383,
+    "category": "Ferramentas",
+    "level": "B2",
+    "en": "Gasket",
+    "pt": "Junta de vedação",
+    "pron": "GÉS-kit"
+  },
+  {
+    "id": 384,
+    "category": "Ferramentas",
+    "level": "B2",
+    "en": "Welding",
+    "pt": "Soldagem",
+    "pron": "UÉL-ding"
+  },
+  {
+    "id": 385,
+    "category": "Trabalho",
+    "level": "A1",
+    "en": "Worker",
+    "pt": "Trabalhador",
+    "pron": "UÂR-ker"
+  },
+  {
+    "id": 386,
+    "category": "Trabalho",
+    "level": "A1",
+    "en": "Boss",
+    "pt": "Chefe",
+    "pron": "bós"
+  },
+  {
+    "id": 387,
+    "category": "Trabalho",
+    "level": "A1",
+    "en": "Team",
+    "pt": "Equipe",
+    "pron": "tíim"
+  },
+  {
+    "id": 388,
+    "category": "Trabalho",
+    "level": "A1",
+    "en": "Desk",
+    "pt": "Mesa de escritório",
+    "pron": "désk"
+  },
+  {
+    "id": 389,
+    "category": "Trabalho",
+    "level": "A1",
+    "en": "Pen",
+    "pt": "Caneta",
+    "pron": "pén"
+  },
+  {
+    "id": 390,
+    "category": "Trabalho",
+    "level": "A1",
+    "en": "Paper",
+    "pt": "Papel",
+    "pron": "PÊI-per"
+  },
+  {
+    "id": 391,
+    "category": "Trabalho",
+    "level": "A1",
+    "en": "Name tag",
+    "pt": "Crachá",
+    "pron": "nêim tég"
+  },
+  {
+    "id": 392,
+    "category": "Trabalho",
+    "level": "A1",
+    "en": "Customer",
+    "pt": "Cliente",
+    "pron": "KÂS-ta-mer"
+  },
+  {
+    "id": 393,
+    "category": "Trabalho",
+    "level": "A2",
+    "en": "Company",
+    "pt": "Empresa",
+    "pron": "KÂM-pa-ni"
+  },
+  {
+    "id": 394,
+    "category": "Trabalho",
+    "level": "A2",
+    "en": "Employee",
+    "pt": "Funcionário",
+    "pron": "em-PLÓI-íi"
+  },
+  {
+    "id": 395,
+    "category": "Trabalho",
+    "level": "A2",
+    "en": "Manager",
+    "pt": "Gerente",
+    "pron": "MÉ-ni-djer"
+  },
+  {
+    "id": 396,
+    "category": "Trabalho",
+    "level": "A2",
+    "en": "Interview",
+    "pt": "Entrevista",
+    "pron": "ÍN-ter-viúu"
+  },
+  {
+    "id": 397,
+    "category": "Trabalho",
+    "level": "A2",
+    "en": "Résumé",
+    "pt": "Currículo",
+    "pron": "RÉ-za-mêi"
+  },
+  {
+    "id": 398,
+    "category": "Trabalho",
+    "level": "A2",
+    "en": "Project",
+    "pt": "Projeto",
+    "pron": "PRÁ-djekt"
+  },
+  {
+    "id": 399,
+    "category": "Trabalho",
+    "level": "A2",
+    "en": "Report",
+    "pt": "Relatório",
+    "pron": "ri-PÓRT"
+  },
+  {
+    "id": 400,
+    "category": "Trabalho",
+    "level": "A2",
+    "en": "Email",
+    "pt": "E-mail",
+    "pron": "ÍI-mêil"
+  },
+  {
+    "id": 401,
+    "category": "Trabalho",
+    "level": "A2",
+    "en": "Training",
+    "pt": "Treinamento",
+    "pron": "TRÊI-ning"
+  },
+  {
+    "id": 402,
+    "category": "Trabalho",
+    "level": "A2",
+    "en": "Shift",
+    "pt": "Turno de trabalho",
+    "pron": "shift"
+  },
+  {
+    "id": 403,
+    "category": "Trabalho",
+    "level": "A2",
+    "en": "Break",
+    "pt": "Pausa",
+    "pron": "brêik"
+  },
+  {
+    "id": 404,
+    "category": "Trabalho",
+    "level": "A2",
+    "en": "Contract",
+    "pt": "Contrato",
+    "pron": "KÁN-trékt"
+  },
+  {
+    "id": 405,
+    "category": "Trabalho",
+    "level": "A2",
+    "en": "Meeting room",
+    "pt": "Sala de reunião",
+    "pron": "MÍI-ting rúum"
+  },
+  {
+    "id": 406,
+    "category": "Trabalho",
+    "level": "A2",
+    "en": "Client",
+    "pt": "Cliente",
+    "pron": "KLÁI-ant"
+  },
+  {
+    "id": 407,
+    "category": "Trabalho",
+    "level": "B1",
+    "en": "Internship",
+    "pt": "Estágio",
+    "pron": "ÍN-tern-ship"
+  },
+  {
+    "id": 408,
+    "category": "Trabalho",
+    "level": "B1",
+    "en": "Promotion",
+    "pt": "Promoção",
+    "pron": "pra-MÔU-shan"
+  },
+  {
+    "id": 409,
+    "category": "Trabalho",
+    "level": "B1",
+    "en": "Career",
+    "pt": "Carreira",
+    "pron": "ka-RÍR"
+  },
+  {
+    "id": 410,
+    "category": "Trabalho",
+    "level": "B1",
+    "en": "Experience",
+    "pt": "Experiência",
+    "pron": "ek-SPÍ-ri-ans"
+  },
+  {
+    "id": 411,
+    "category": "Trabalho",
+    "level": "B1",
+    "en": "Responsibility",
+    "pt": "Responsabilidade",
+    "pron": "ri-span-sa-BÍ-la-ti"
+  },
+  {
+    "id": 412,
+    "category": "Trabalho",
+    "level": "B1",
+    "en": "Performance",
+    "pt": "Desempenho",
+    "pron": "per-FÓR-mans"
+  },
+  {
+    "id": 413,
+    "category": "Trabalho",
+    "level": "B1",
+    "en": "Feedback",
+    "pt": "Retorno ou avaliação",
+    "pron": "FÍID-bék"
+  },
+  {
+    "id": 414,
+    "category": "Trabalho",
+    "level": "B1",
+    "en": "Remote work",
+    "pt": "Trabalho remoto",
+    "pron": "ri-MÔUT uârk"
+  },
+  {
+    "id": 415,
+    "category": "Trabalho",
+    "level": "B1",
+    "en": "Overtime",
+    "pt": "Hora extra",
+    "pron": "ÔU-ver-táim"
+  },
+  {
+    "id": 416,
+    "category": "Trabalho",
+    "level": "B1",
+    "en": "Payroll",
+    "pt": "Folha de pagamento",
+    "pron": "PÊI-rôul"
+  },
+  {
+    "id": 417,
+    "category": "Trabalho",
+    "level": "B1",
+    "en": "Employment",
+    "pt": "Emprego ou vínculo",
+    "pron": "em-PLÓI-mant"
+  },
+  {
+    "id": 418,
+    "category": "Trabalho",
+    "level": "B2",
+    "en": "Leadership",
+    "pt": "Liderança",
+    "pron": "LÍI-der-ship"
+  },
+  {
+    "id": 419,
+    "category": "Trabalho",
+    "level": "B2",
+    "en": "Stakeholder",
+    "pt": "Parte interessada",
+    "pron": "STÊIK-houl-der"
+  },
+  {
+    "id": 420,
+    "category": "Trabalho",
+    "level": "B2",
+    "en": "Recruitment",
+    "pt": "Recrutamento",
+    "pron": "ri-KRÚUT-mant"
+  },
+  {
+    "id": 421,
+    "category": "Trabalho",
+    "level": "B2",
+    "en": "Negotiation",
+    "pt": "Negociação",
+    "pron": "ni-gou-shi-ÊI-shan"
+  },
+  {
+    "id": 422,
+    "category": "Trabalho",
+    "level": "B2",
+    "en": "Productivity",
+    "pt": "Produtividade",
+    "pron": "prou-dâk-TÍ-va-ti"
+  },
+  {
+    "id": 423,
+    "category": "Trabalho",
+    "level": "B2",
+    "en": "Delegation",
+    "pt": "Delegação",
+    "pron": "de-la-GÊI-shan"
+  },
+  {
+    "id": 424,
+    "category": "Trabalho",
+    "level": "B2",
+    "en": "Entrepreneur",
+    "pt": "Empreendedor",
+    "pron": "án-tra-pra-NÂR"
+  },
+  {
+    "id": 425,
+    "category": "Sentimentos",
+    "level": "A1",
+    "en": "Good",
+    "pt": "Bem ou bom",
+    "pron": "gud"
+  },
+  {
+    "id": 426,
+    "category": "Sentimentos",
+    "level": "A1",
+    "en": "Bad",
+    "pt": "Mal ou ruim",
+    "pron": "béd"
+  },
+  {
+    "id": 427,
+    "category": "Sentimentos",
+    "level": "A1",
+    "en": "Hungry",
+    "pt": "Com fome",
+    "pron": "HÂN-gri"
+  },
+  {
+    "id": 428,
+    "category": "Sentimentos",
+    "level": "A1",
+    "en": "Thirsty",
+    "pt": "Com sede",
+    "pron": "THÂRS-ti"
+  },
+  {
+    "id": 429,
+    "category": "Sentimentos",
+    "level": "A1",
+    "en": "Sleepy",
+    "pt": "Com sono",
+    "pron": "SLÍI-pi"
+  },
+  {
+    "id": 430,
+    "category": "Sentimentos",
+    "level": "A1",
+    "en": "Cold",
+    "pt": "Com frio ou frio",
+    "pron": "kôuld"
+  },
+  {
+    "id": 431,
+    "category": "Sentimentos",
+    "level": "A1",
+    "en": "Hot",
+    "pt": "Com calor ou quente",
+    "pron": "hát"
+  },
+  {
+    "id": 432,
+    "category": "Sentimentos",
+    "level": "A1",
+    "en": "Scared",
+    "pt": "Assustado",
+    "pron": "skérd"
+  },
+  {
+    "id": 433,
+    "category": "Sentimentos",
+    "level": "A1",
+    "en": "Fine",
+    "pt": "Bem",
+    "pron": "fáin"
+  },
+  {
+    "id": 434,
+    "category": "Sentimentos",
+    "level": "A2",
+    "en": "Bored",
+    "pt": "Entediado",
+    "pron": "bórd"
+  },
+  {
+    "id": 435,
+    "category": "Sentimentos",
+    "level": "A2",
+    "en": "Surprised",
+    "pt": "Surpreso",
+    "pron": "ser-PRÁIZD"
+  },
+  {
+    "id": 436,
+    "category": "Sentimentos",
+    "level": "A2",
+    "en": "Confused",
+    "pt": "Confuso",
+    "pron": "kan-FIÚUZD"
+  },
+  {
+    "id": 437,
+    "category": "Sentimentos",
+    "level": "A2",
+    "en": "Nervous",
+    "pt": "Nervoso",
+    "pron": "NÂR-vas"
+  },
+  {
+    "id": 438,
+    "category": "Sentimentos",
+    "level": "A2",
+    "en": "Lonely",
+    "pt": "Solitário",
+    "pron": "LÔUN-li"
+  },
+  {
+    "id": 439,
+    "category": "Sentimentos",
+    "level": "A2",
+    "en": "Calm",
+    "pt": "Calmo",
+    "pron": "kám"
+  },
+  {
+    "id": 440,
+    "category": "Sentimentos",
+    "level": "A2",
+    "en": "Relaxed",
+    "pt": "Relaxado",
+    "pron": "ri-LÉKST"
+  },
+  {
+    "id": 441,
+    "category": "Sentimentos",
+    "level": "A2",
+    "en": "Jealous",
+    "pt": "Com ciúmes",
+    "pron": "DJÉ-las"
+  },
+  {
+    "id": 442,
+    "category": "Sentimentos",
+    "level": "A2",
+    "en": "Shy",
+    "pt": "Tímido",
+    "pron": "shái"
+  },
+  {
+    "id": 443,
+    "category": "Sentimentos",
+    "level": "A2",
+    "en": "Upset",
+    "pt": "Chateado",
+    "pron": "âp-SÉT"
+  },
+  {
+    "id": 444,
+    "category": "Sentimentos",
+    "level": "A2",
+    "en": "Embarrassed",
+    "pt": "Envergonhado",
+    "pron": "im-BÉ-rast"
+  },
+  {
+    "id": 445,
+    "category": "Sentimentos",
+    "level": "A2",
+    "en": "Disappointed",
+    "pt": "Decepcionado",
+    "pron": "dis-a-PÓIN-tid"
+  },
+  {
+    "id": 446,
+    "category": "Sentimentos",
+    "level": "B1",
+    "en": "Curious",
+    "pt": "Curioso",
+    "pron": "KIÚR-i-as"
+  },
+  {
+    "id": 447,
+    "category": "Sentimentos",
+    "level": "B1",
+    "en": "Hopeful",
+    "pt": "Esperançoso",
+    "pron": "HÔUP-fol"
+  },
+  {
+    "id": 448,
+    "category": "Sentimentos",
+    "level": "B1",
+    "en": "Guilty",
+    "pt": "Culpado",
+    "pron": "GÍL-ti"
+  },
+  {
+    "id": 449,
+    "category": "Sentimentos",
+    "level": "B1",
+    "en": "Frustrated",
+    "pt": "Frustrado",
+    "pron": "FRÂS-trêi-tid"
+  },
+  {
+    "id": 450,
+    "category": "Sentimentos",
+    "level": "B1",
+    "en": "Annoyed",
+    "pt": "Incomodado",
+    "pron": "a-NÓID"
+  },
+  {
+    "id": 451,
+    "category": "Sentimentos",
+    "level": "B1",
+    "en": "Anxious",
+    "pt": "Ansioso",
+    "pron": "ÉNK-shas"
+  },
+  {
+    "id": 452,
+    "category": "Sentimentos",
+    "level": "B1",
+    "en": "Confident",
+    "pt": "Confiante",
+    "pron": "KÁN-fi-dant"
+  },
+  {
+    "id": 453,
+    "category": "Sentimentos",
+    "level": "B1",
+    "en": "Satisfied",
+    "pt": "Satisfeito",
+    "pron": "SÉ-tis-fáid"
+  },
+  {
+    "id": 454,
+    "category": "Sentimentos",
+    "level": "B1",
+    "en": "Determined",
+    "pt": "Determinado",
+    "pron": "di-TÂR-mind"
+  },
+  {
+    "id": 455,
+    "category": "Sentimentos",
+    "level": "B1",
+    "en": "Homesick",
+    "pt": "Com saudade de casa",
+    "pron": "HÔUM-sik"
+  },
+  {
+    "id": 456,
+    "category": "Sentimentos",
+    "level": "B2",
+    "en": "Devastated",
+    "pt": "Devastado",
+    "pron": "DÉ-va-stêi-tid"
+  },
+  {
+    "id": 457,
+    "category": "Sentimentos",
+    "level": "B2",
+    "en": "Thrilled",
+    "pt": "Muito empolgado",
+    "pron": "thrild"
+  },
+  {
+    "id": 458,
+    "category": "Sentimentos",
+    "level": "B2",
+    "en": "Content",
+    "pt": "Contente",
+    "pron": "kan-TÉNT"
+  },
+  {
+    "id": 459,
+    "category": "Sentimentos",
+    "level": "B2",
+    "en": "Apprehensive",
+    "pt": "Apreensivo",
+    "pron": "é-pri-HÉN-siv"
+  },
+  {
+    "id": 460,
+    "category": "Sentimentos",
+    "level": "B2",
+    "en": "Nostalgic",
+    "pt": "Nostálgico",
+    "pron": "nás-TÉL-djik"
+  },
+  {
+    "id": 461,
+    "category": "Sentimentos",
+    "level": "B2",
+    "en": "Compassionate",
+    "pt": "Compassivo",
+    "pron": "kam-PÉ-sha-nat"
+  },
+  {
+    "id": 462,
+    "category": "Sentimentos",
+    "level": "B2",
+    "en": "Vulnerable",
+    "pt": "Vulnerável",
+    "pron": "VÂL-na-ra-bol"
+  },
+  {
+    "id": 463,
+    "category": "Cidade",
+    "level": "A1",
+    "en": "Bank",
+    "pt": "Banco",
+    "pron": "bénk"
+  },
+  {
+    "id": 464,
+    "category": "Cidade",
+    "level": "A1",
+    "en": "Library",
+    "pt": "Biblioteca",
+    "pron": "LÁI-bré-ri"
+  },
+  {
+    "id": 465,
+    "category": "Cidade",
+    "level": "A1",
+    "en": "Restaurant",
+    "pt": "Restaurante",
+    "pron": "RÉS-ta-rant"
+  },
+  {
+    "id": 466,
+    "category": "Cidade",
+    "level": "A1",
+    "en": "Museum",
+    "pt": "Museu",
+    "pron": "miu-ZÍI-am"
+  },
+  {
+    "id": 467,
+    "category": "Cidade",
+    "level": "A1",
+    "en": "Cinema",
+    "pt": "Cinema",
+    "pron": "SÍ-na-ma"
+  },
+  {
+    "id": 468,
+    "category": "Cidade",
+    "level": "A1",
+    "en": "Supermarket",
+    "pt": "Supermercado",
+    "pron": "SÚU-per-már-ket"
+  },
+  {
+    "id": 469,
+    "category": "Cidade",
+    "level": "A1",
+    "en": "Pharmacy",
+    "pt": "Farmácia",
+    "pron": "FÁR-ma-si"
+  },
+  {
+    "id": 470,
+    "category": "Cidade",
+    "level": "A1",
+    "en": "Church",
+    "pt": "Igreja",
+    "pron": "tchârtch"
+  },
+  {
+    "id": 471,
+    "category": "Cidade",
+    "level": "A1",
+    "en": "Bridge",
+    "pt": "Ponte",
+    "pron": "bridj"
+  },
+  {
+    "id": 472,
+    "category": "Cidade",
+    "level": "A1",
+    "en": "Bus stop",
+    "pt": "Ponto de ônibus",
+    "pron": "bâs stáp"
+  },
+  {
+    "id": 473,
+    "category": "Cidade",
+    "level": "A1",
+    "en": "Station",
+    "pt": "Estação",
+    "pron": "STÊI-shan"
+  },
+  {
+    "id": 474,
+    "category": "Cidade",
+    "level": "A2",
+    "en": "Traffic light",
+    "pt": "Semáforo",
+    "pron": "TRÉ-fik láit"
+  },
+  {
+    "id": 475,
+    "category": "Cidade",
+    "level": "A2",
+    "en": "Sign",
+    "pt": "Placa",
+    "pron": "sáin"
+  },
+  {
+    "id": 476,
+    "category": "Cidade",
+    "level": "A2",
+    "en": "Square",
+    "pt": "Praça",
+    "pron": "skuér"
+  },
+  {
+    "id": 477,
+    "category": "Cidade",
+    "level": "A2",
+    "en": "Market",
+    "pt": "Mercado",
+    "pron": "MÁR-kit"
+  },
+  {
+    "id": 478,
+    "category": "Cidade",
+    "level": "A2",
+    "en": "Bakery",
+    "pt": "Padaria",
+    "pron": "BÊI-ke-ri"
+  },
+  {
+    "id": 479,
+    "category": "Cidade",
+    "level": "A2",
+    "en": "Post office",
+    "pt": "Correios",
+    "pron": "pôust Ó-fis"
+  },
+  {
+    "id": 480,
+    "category": "Cidade",
+    "level": "A2",
+    "en": "Town hall",
+    "pt": "Prefeitura",
+    "pron": "táun hól"
+  },
+  {
+    "id": 481,
+    "category": "Cidade",
+    "level": "A2",
+    "en": "Police station",
+    "pt": "Delegacia",
+    "pron": "pa-LÍIS STÊI-shan"
+  },
+  {
+    "id": 482,
+    "category": "Cidade",
+    "level": "A2",
+    "en": "Fire station",
+    "pt": "Quartel dos bombeiros",
+    "pron": "FÁI-er STÊI-shan"
+  },
+  {
+    "id": 483,
+    "category": "Cidade",
+    "level": "A2",
+    "en": "Subway",
+    "pt": "Metrô",
+    "pron": "SÂB-uêi"
+  },
+  {
+    "id": 484,
+    "category": "Cidade",
+    "level": "A2",
+    "en": "Apartment building",
+    "pt": "Prédio residencial",
+    "pron": "a-PÁRT-mant BÍL-ding"
+  },
+  {
+    "id": 485,
+    "category": "Cidade",
+    "level": "A2",
+    "en": "Parking garage",
+    "pt": "Estacionamento coberto",
+    "pron": "PÁR-king ga-RÁJ"
+  },
+  {
+    "id": 486,
+    "category": "Cidade",
+    "level": "B1",
+    "en": "District",
+    "pt": "Distrito",
+    "pron": "DÍS-trikt"
+  },
+  {
+    "id": 487,
+    "category": "Cidade",
+    "level": "B1",
+    "en": "Suburb",
+    "pt": "Subúrbio",
+    "pron": "SÂ-berb"
+  },
+  {
+    "id": 488,
+    "category": "Cidade",
+    "level": "B1",
+    "en": "Skyscraper",
+    "pt": "Arranha-céu",
+    "pron": "SKÁI-skrêi-per"
+  },
+  {
+    "id": 489,
+    "category": "Cidade",
+    "level": "B1",
+    "en": "Pedestrian",
+    "pt": "Pedestre",
+    "pron": "pa-DÉS-tri-an"
+  },
+  {
+    "id": 490,
+    "category": "Cidade",
+    "level": "B1",
+    "en": "Roundabout",
+    "pt": "Rotatória",
+    "pron": "RÁUND-a-báut"
+  },
+  {
+    "id": 491,
+    "category": "Cidade",
+    "level": "B1",
+    "en": "Alley",
+    "pt": "Beco",
+    "pron": "É-li"
+  },
+  {
+    "id": 492,
+    "category": "Cidade",
+    "level": "B1",
+    "en": "Pavement",
+    "pt": "Pavimento",
+    "pron": "PÊIV-mant"
+  },
+  {
+    "id": 493,
+    "category": "Cidade",
+    "level": "B1",
+    "en": "Construction site",
+    "pt": "Canteiro de obras",
+    "pron": "kan-STRÂK-shan sáit"
+  },
+  {
+    "id": 494,
+    "category": "Cidade",
+    "level": "B1",
+    "en": "Public transportation",
+    "pt": "Transporte público",
+    "pron": "PÂB-lik trans-per-TÊI-shan"
+  },
+  {
+    "id": 495,
+    "category": "Cidade",
+    "level": "B2",
+    "en": "Zoning",
+    "pt": "Zoneamento",
+    "pron": "ZÔU-ning"
+  },
+  {
+    "id": 496,
+    "category": "Cidade",
+    "level": "B2",
+    "en": "Municipality",
+    "pt": "Município",
+    "pron": "míu-ni-si-PÉ-la-ti"
+  },
+  {
+    "id": 497,
+    "category": "Cidade",
+    "level": "B2",
+    "en": "Urban planning",
+    "pt": "Planejamento urbano",
+    "pron": "ÂR-ban PLÉ-ning"
+  },
+  {
+    "id": 498,
+    "category": "Cidade",
+    "level": "B2",
+    "en": "Congestion",
+    "pt": "Congestionamento",
+    "pron": "kan-DJÉS-tchan"
+  },
+  {
+    "id": 499,
+    "category": "Cidade",
+    "level": "B2",
+    "en": "Accessibility",
+    "pt": "Acessibilidade",
+    "pron": "ak-se-sa-BÍ-la-ti"
+  },
+  {
+    "id": 500,
+    "category": "Esportes",
+    "level": "A1",
+    "en": "Ball",
+    "pt": "Bola",
+    "pron": "ból"
+  },
+  {
+    "id": 501,
+    "category": "Esportes",
+    "level": "A1",
+    "en": "Game",
+    "pt": "Jogo",
+    "pron": "gêim"
+  },
+  {
+    "id": 502,
+    "category": "Esportes",
+    "level": "A1",
+    "en": "Player",
+    "pt": "Jogador",
+    "pron": "PLÊI-er"
+  },
+  {
+    "id": 503,
+    "category": "Esportes",
+    "level": "A1",
+    "en": "Soccer",
+    "pt": "Futebol",
+    "pron": "SÁ-ker"
+  },
+  {
+    "id": 504,
+    "category": "Esportes",
+    "level": "A1",
+    "en": "Basketball",
+    "pt": "Basquete",
+    "pron": "BÉS-kit-ból"
+  },
+  {
+    "id": 505,
+    "category": "Esportes",
+    "level": "A1",
+    "en": "Tennis",
+    "pt": "Tênis (esporte)",
+    "pron": "TÉ-nis"
+  },
+  {
+    "id": 506,
+    "category": "Esportes",
+    "level": "A1",
+    "en": "Bike",
+    "pt": "Bicicleta",
+    "pron": "báik"
+  },
+  {
+    "id": 507,
+    "category": "Esportes",
+    "level": "A1",
+    "en": "Swimming",
+    "pt": "Natação",
+    "pron": "SUÍ-ming"
+  },
+  {
+    "id": 508,
+    "category": "Esportes",
+    "level": "A1",
+    "en": "Gym",
+    "pt": "Academia",
+    "pron": "djim"
+  },
+  {
+    "id": 509,
+    "category": "Esportes",
+    "level": "A2",
+    "en": "Coach",
+    "pt": "Treinador",
+    "pron": "kôutch"
+  },
+  {
+    "id": 510,
+    "category": "Esportes",
+    "level": "A2",
+    "en": "Match",
+    "pt": "Partida",
+    "pron": "métch"
+  },
+  {
+    "id": 511,
+    "category": "Esportes",
+    "level": "A2",
+    "en": "Score",
+    "pt": "Placar ou pontuação",
+    "pron": "skór"
+  },
+  {
+    "id": 512,
+    "category": "Esportes",
+    "level": "A2",
+    "en": "Goal",
+    "pt": "Gol ou meta",
+    "pron": "gôul"
+  },
+  {
+    "id": 513,
+    "category": "Esportes",
+    "level": "A2",
+    "en": "Winner",
+    "pt": "Vencedor",
+    "pron": "UÍ-ner"
+  },
+  {
+    "id": 514,
+    "category": "Esportes",
+    "level": "A2",
+    "en": "Loser",
+    "pt": "Perdedor",
+    "pron": "LÚU-zer"
+  },
+  {
+    "id": 515,
+    "category": "Esportes",
+    "level": "A2",
+    "en": "Referee",
+    "pt": "Árbitro",
+    "pron": "ré-fa-RÍI"
+  },
+  {
+    "id": 516,
+    "category": "Esportes",
+    "level": "A2",
+    "en": "Medal",
+    "pt": "Medalha",
+    "pron": "MÉ-dal"
+  },
+  {
+    "id": 517,
+    "category": "Esportes",
+    "level": "A2",
+    "en": "Track",
+    "pt": "Pista",
+    "pron": "trék"
+  },
+  {
+    "id": 518,
+    "category": "Esportes",
+    "level": "A2",
+    "en": "Starting line",
+    "pt": "Linha de largada",
+    "pron": "STÁR-ting láin"
+  },
+  {
+    "id": 519,
+    "category": "Esportes",
+    "level": "A2",
+    "en": "Marathon",
+    "pt": "Maratona",
+    "pron": "MÉ-ra-thán"
+  },
+  {
+    "id": 520,
+    "category": "Esportes",
+    "level": "A2",
+    "en": "Helmet",
+    "pt": "Capacete",
+    "pron": "HÉL-mit"
+  },
+  {
+    "id": 521,
+    "category": "Esportes",
+    "level": "B1",
+    "en": "Stamina",
+    "pt": "Fôlego ou resistência",
+    "pron": "STÉ-mi-na"
+  },
+  {
+    "id": 522,
+    "category": "Esportes",
+    "level": "B1",
+    "en": "Sprint",
+    "pt": "Corrida de velocidade",
+    "pron": "sprint"
+  },
+  {
+    "id": 523,
+    "category": "Esportes",
+    "level": "B1",
+    "en": "Stretch",
+    "pt": "Alongar",
+    "pron": "strétch"
+  },
+  {
+    "id": 524,
+    "category": "Esportes",
+    "level": "B1",
+    "en": "Tournament",
+    "pt": "Torneio",
+    "pron": "TÂR-na-mant"
+  },
+  {
+    "id": 525,
+    "category": "Esportes",
+    "level": "B1",
+    "en": "Championship",
+    "pt": "Campeonato",
+    "pron": "TCHÉM-pi-an-ship"
+  },
+  {
+    "id": 526,
+    "category": "Esportes",
+    "level": "B1",
+    "en": "Teammate",
+    "pt": "Colega de equipe",
+    "pron": "TÍIM-mêit"
+  },
+  {
+    "id": 527,
+    "category": "Esportes",
+    "level": "B1",
+    "en": "Opponent",
+    "pt": "Adversário",
+    "pron": "a-PÔU-nant"
+  },
+  {
+    "id": 528,
+    "category": "Esportes",
+    "level": "B1",
+    "en": "Injury",
+    "pt": "Lesão",
+    "pron": "ÍN-dja-ri"
+  },
+  {
+    "id": 529,
+    "category": "Esportes",
+    "level": "B1",
+    "en": "Fitness",
+    "pt": "Condicionamento físico",
+    "pron": "FÍT-nis"
+  },
+  {
+    "id": 530,
+    "category": "Esportes",
+    "level": "B1",
+    "en": "Strength training",
+    "pt": "Treino de força",
+    "pron": "stréngth TRÊI-ning"
+  },
+  {
+    "id": 531,
+    "category": "Esportes",
+    "level": "B2",
+    "en": "Pacing",
+    "pt": "Controle de ritmo",
+    "pron": "PÊI-sing"
+  },
+  {
+    "id": 532,
+    "category": "Esportes",
+    "level": "B2",
+    "en": "Personal best",
+    "pt": "Melhor marca pessoal",
+    "pron": "PÂR-sa-nal bést"
+  },
+  {
+    "id": 533,
+    "category": "Esportes",
+    "level": "B2",
+    "en": "Agility",
+    "pt": "Agilidade",
+    "pron": "a-DJÍ-la-ti"
+  },
+  {
+    "id": 534,
+    "category": "Esportes",
+    "level": "B2",
+    "en": "Sportsmanship",
+    "pt": "Espírito esportivo",
+    "pron": "SPÓRTS-man-ship"
+  },
+  {
+    "id": 535,
+    "category": "Esportes",
+    "level": "B2",
+    "en": "Disqualification",
+    "pt": "Desclassificação",
+    "pron": "dis-kua-la-fi-KÊI-shan"
+  },
+  {
+    "id": 536,
+    "category": "Esportes",
+    "level": "B2",
+    "en": "Strain",
+    "pt": "Distensão",
+    "pron": "strêin"
+  },
+  {
+    "id": 537,
+    "category": "Esportes",
+    "level": "B2",
+    "en": "Taper",
+    "pt": "Redução gradual do treino",
+    "pron": "TÊI-per"
+  },
+  {
+    "id": 538,
+    "category": "Tecnologia",
+    "level": "A1",
+    "en": "Laptop",
+    "pt": "Notebook",
+    "pron": "LÉP-táp"
+  },
+  {
+    "id": 539,
+    "category": "Tecnologia",
+    "level": "A1",
+    "en": "Tablet",
+    "pt": "Tablet",
+    "pron": "TÉ-blet"
+  },
+  {
+    "id": 540,
+    "category": "Tecnologia",
+    "level": "A1",
+    "en": "Printer",
+    "pt": "Impressora",
+    "pron": "PRÍN-ter"
+  },
+  {
+    "id": 541,
+    "category": "Tecnologia",
+    "level": "A1",
+    "en": "Camera",
+    "pt": "Câmera",
+    "pron": "KÉ-ma-ra"
+  },
+  {
+    "id": 542,
+    "category": "Tecnologia",
+    "level": "A1",
+    "en": "Charger",
+    "pt": "Carregador",
+    "pron": "TCHÁR-djer"
+  },
+  {
+    "id": 543,
+    "category": "Tecnologia",
+    "level": "A1",
+    "en": "Internet",
+    "pt": "Internet",
+    "pron": "ÍN-ter-net"
+  },
+  {
+    "id": 544,
+    "category": "Tecnologia",
+    "level": "A1",
+    "en": "App",
+    "pt": "Aplicativo",
+    "pron": "ép"
+  },
+  {
+    "id": 545,
+    "category": "Tecnologia",
+    "level": "A1",
+    "en": "Video",
+    "pt": "Vídeo",
+    "pron": "VÍ-di-ou"
+  },
+  {
+    "id": 546,
+    "category": "Tecnologia",
+    "level": "A1",
+    "en": "Photo",
+    "pt": "Fotografia",
+    "pron": "FÔU-tou"
+  },
+  {
+    "id": 547,
+    "category": "Tecnologia",
+    "level": "A2",
+    "en": "Folder",
+    "pt": "Pasta",
+    "pron": "FÔUL-der"
+  },
+  {
+    "id": 548,
+    "category": "Tecnologia",
+    "level": "A2",
+    "en": "Link",
+    "pt": "Link ou ligação",
+    "pron": "link"
+  },
+  {
+    "id": 549,
+    "category": "Tecnologia",
+    "level": "A2",
+    "en": "Browser",
+    "pt": "Navegador",
+    "pron": "BRÁU-zer"
+  },
+  {
+    "id": 550,
+    "category": "Tecnologia",
+    "level": "A2",
+    "en": "Account",
+    "pt": "Conta",
+    "pron": "a-KÁUNT"
+  },
+  {
+    "id": 551,
+    "category": "Tecnologia",
+    "level": "A2",
+    "en": "Username",
+    "pt": "Nome de usuário",
+    "pron": "YÚU-zer-nêim"
+  },
+  {
+    "id": 552,
+    "category": "Tecnologia",
+    "level": "A2",
+    "en": "Notification",
+    "pt": "Notificação",
+    "pron": "nou-ta-fi-KÊI-shan"
+  },
+  {
+    "id": 553,
+    "category": "Tecnologia",
+    "level": "A2",
+    "en": "Update",
+    "pt": "Atualização",
+    "pron": "ÂP-dêit"
+  },
+  {
+    "id": 554,
+    "category": "Tecnologia",
+    "level": "A2",
+    "en": "Software",
+    "pt": "Programa ou software",
+    "pron": "SÓFT-uér"
+  },
+  {
+    "id": 555,
+    "category": "Tecnologia",
+    "level": "A2",
+    "en": "Hardware",
+    "pt": "Componentes físicos",
+    "pron": "HÁRD-uér"
+  },
+  {
+    "id": 556,
+    "category": "Tecnologia",
+    "level": "A2",
+    "en": "Storage",
+    "pt": "Armazenamento",
+    "pron": "STÓR-idj"
+  },
+  {
+    "id": 557,
+    "category": "Tecnologia",
+    "level": "A2",
+    "en": "Network",
+    "pt": "Rede",
+    "pron": "NÉT-uârk"
+  },
+  {
+    "id": 558,
+    "category": "Tecnologia",
+    "level": "A2",
+    "en": "Wi-Fi",
+    "pt": "Rede sem fio",
+    "pron": "UÁI-fái"
+  },
+  {
+    "id": 559,
+    "category": "Tecnologia",
+    "level": "B1",
+    "en": "Backup",
+    "pt": "Cópia de segurança",
+    "pron": "BÉK-âp"
+  },
+  {
+    "id": 560,
+    "category": "Tecnologia",
+    "level": "B1",
+    "en": "Database",
+    "pt": "Banco de dados",
+    "pron": "DÊI-ta-bêis"
+  },
+  {
+    "id": 561,
+    "category": "Tecnologia",
+    "level": "B1",
+    "en": "Server",
+    "pt": "Servidor",
+    "pron": "SÂR-ver"
+  },
+  {
+    "id": 562,
+    "category": "Tecnologia",
+    "level": "B1",
+    "en": "Cloud computing",
+    "pt": "Computação em nuvem",
+    "pron": "kláud kam-PIÚU-ting"
+  },
+  {
+    "id": 563,
+    "category": "Tecnologia",
+    "level": "B1",
+    "en": "Bug",
+    "pt": "Falha de software",
+    "pron": "bâg"
+  },
+  {
+    "id": 564,
+    "category": "Tecnologia",
+    "level": "B1",
+    "en": "Dashboard",
+    "pt": "Painel",
+    "pron": "DÉSH-bórd"
+  },
+  {
+    "id": 565,
+    "category": "Tecnologia",
+    "level": "B1",
+    "en": "Firewall",
+    "pt": "Barreira de segurança",
+    "pron": "FÁI-er-uól"
+  },
+  {
+    "id": 566,
+    "category": "Tecnologia",
+    "level": "B1",
+    "en": "Spreadsheet",
+    "pt": "Planilha",
+    "pron": "SPRÉD-shíit"
+  },
+  {
+    "id": 567,
+    "category": "Tecnologia",
+    "level": "B2",
+    "en": "Authentication",
+    "pt": "Autenticação",
+    "pron": "ó-then-ti-KÊI-shan"
+  },
+  {
+    "id": 568,
+    "category": "Tecnologia",
+    "level": "B2",
+    "en": "Deployment",
+    "pt": "Implantação",
+    "pron": "di-PLÓI-mant"
+  },
+  {
+    "id": 569,
+    "category": "Tecnologia",
+    "level": "B2",
+    "en": "Framework",
+    "pt": "Estrutura de desenvolvimento",
+    "pron": "FRÊIM-uârk"
+  },
+  {
+    "id": 570,
+    "category": "Tecnologia",
+    "level": "B2",
+    "en": "Algorithm",
+    "pt": "Algoritmo",
+    "pron": "ÉL-ga-ri-dham"
+  },
+  {
+    "id": 571,
+    "category": "Tecnologia",
+    "level": "B2",
+    "en": "Repository",
+    "pt": "Repositório",
+    "pron": "ri-PÁ-za-tó-ri"
+  },
+  {
+    "id": 572,
+    "category": "Tecnologia",
+    "level": "B2",
+    "en": "Latency",
+    "pt": "Latência",
+    "pron": "LÊI-tan-si"
+  },
+  {
+    "id": 573,
+    "category": "Tecnologia",
+    "level": "B2",
+    "en": "Scalability",
+    "pt": "Escalabilidade",
+    "pron": "skêi-la-BÍ-la-ti"
+  },
+  {
+    "id": 574,
+    "category": "Tecnologia",
+    "level": "B2",
+    "en": "Vulnerability",
+    "pt": "Vulnerabilidade",
+    "pron": "vâl-na-ra-BÍ-la-ti"
+  },
+  {
+    "id": 575,
+    "category": "Família e pessoas",
+    "level": "A1",
+    "en": "Mother",
+    "pt": "Mãe",
+    "pron": "MÂ-dher"
+  },
+  {
+    "id": 576,
+    "category": "Família e pessoas",
+    "level": "A1",
+    "en": "Father",
+    "pt": "Pai",
+    "pron": "FÁ-dher"
+  },
+  {
+    "id": 577,
+    "category": "Família e pessoas",
+    "level": "A1",
+    "en": "Sister",
+    "pt": "Irmã",
+    "pron": "SÍS-ter"
+  },
+  {
+    "id": 578,
+    "category": "Família e pessoas",
+    "level": "A1",
+    "en": "Brother",
+    "pt": "Irmão",
+    "pron": "BRÂ-dher"
+  },
+  {
+    "id": 579,
+    "category": "Família e pessoas",
+    "level": "A1",
+    "en": "Son",
+    "pt": "Filho",
+    "pron": "sân"
+  },
+  {
+    "id": 580,
+    "category": "Família e pessoas",
+    "level": "A1",
+    "en": "Daughter",
+    "pt": "Filha",
+    "pron": "DÓ-ter"
+  },
+  {
+    "id": 581,
+    "category": "Família e pessoas",
+    "level": "A1",
+    "en": "Grandmother",
+    "pt": "Avó",
+    "pron": "GRÉND-mâ-dher"
+  },
+  {
+    "id": 582,
+    "category": "Família e pessoas",
+    "level": "A1",
+    "en": "Grandfather",
+    "pt": "Avô",
+    "pron": "GRÉND-fá-dher"
+  },
+  {
+    "id": 583,
+    "category": "Família e pessoas",
+    "level": "A1",
+    "en": "Baby",
+    "pt": "Bebê",
+    "pron": "BÊI-bi"
+  },
+  {
+    "id": 584,
+    "category": "Família e pessoas",
+    "level": "A1",
+    "en": "Child",
+    "pt": "Criança",
+    "pron": "tcháild"
+  },
+  {
+    "id": 585,
+    "category": "Família e pessoas",
+    "level": "A1",
+    "en": "Children",
+    "pt": "Crianças",
+    "pron": "TCHÍL-dren"
+  },
+  {
+    "id": 586,
+    "category": "Família e pessoas",
+    "level": "A1",
+    "en": "Friend",
+    "pt": "Amigo",
+    "pron": "frénd"
+  },
+  {
+    "id": 587,
+    "category": "Família e pessoas",
+    "level": "A1",
+    "en": "Family",
+    "pt": "Família",
+    "pron": "FÉ-ma-li"
+  },
+  {
+    "id": 588,
+    "category": "Família e pessoas",
+    "level": "A1",
+    "en": "Man",
+    "pt": "Homem",
+    "pron": "mén"
+  },
+  {
+    "id": 589,
+    "category": "Família e pessoas",
+    "level": "A1",
+    "en": "Woman",
+    "pt": "Mulher",
+    "pron": "UÚ-man"
+  },
+  {
+    "id": 590,
+    "category": "Família e pessoas",
+    "level": "A1",
+    "en": "Boy",
+    "pt": "Menino",
+    "pron": "bói"
+  },
+  {
+    "id": 591,
+    "category": "Família e pessoas",
+    "level": "A1",
+    "en": "Girl",
+    "pt": "Menina",
+    "pron": "gârl"
+  },
+  {
+    "id": 592,
+    "category": "Família e pessoas",
+    "level": "A1",
+    "en": "Parents",
+    "pt": "Pais",
+    "pron": "PÉ-rents"
+  },
+  {
+    "id": 593,
+    "category": "Família e pessoas",
+    "level": "A2",
+    "en": "Aunt",
+    "pt": "Tia",
+    "pron": "ént / ánt"
+  },
+  {
+    "id": 594,
+    "category": "Família e pessoas",
+    "level": "A2",
+    "en": "Uncle",
+    "pt": "Tio",
+    "pron": "ÂN-kol"
+  },
+  {
+    "id": 595,
+    "category": "Família e pessoas",
+    "level": "A2",
+    "en": "Cousin",
+    "pt": "Primo ou prima",
+    "pron": "KÂ-zan"
+  },
+  {
+    "id": 596,
+    "category": "Família e pessoas",
+    "level": "A2",
+    "en": "Nephew",
+    "pt": "Sobrinho",
+    "pron": "NÉ-fiu"
+  },
+  {
+    "id": 597,
+    "category": "Família e pessoas",
+    "level": "A2",
+    "en": "Niece",
+    "pt": "Sobrinha",
+    "pron": "níis"
+  },
+  {
+    "id": 598,
+    "category": "Família e pessoas",
+    "level": "A2",
+    "en": "Wife",
+    "pt": "Esposa",
+    "pron": "uáif"
+  },
+  {
+    "id": 599,
+    "category": "Família e pessoas",
+    "level": "A2",
+    "en": "Husband",
+    "pt": "Marido",
+    "pron": "HÂZ-band"
+  },
+  {
+    "id": 600,
+    "category": "Família e pessoas",
+    "level": "A2",
+    "en": "Neighbor",
+    "pt": "Vizinho",
+    "pron": "NÊI-ber"
+  },
+  {
+    "id": 601,
+    "category": "Família e pessoas",
+    "level": "A2",
+    "en": "Teenager",
+    "pt": "Adolescente",
+    "pron": "TÍIN-êi-djer"
+  },
+  {
+    "id": 602,
+    "category": "Família e pessoas",
+    "level": "A2",
+    "en": "Adult",
+    "pt": "Adulto",
+    "pron": "a-DÂLT"
+  },
+  {
+    "id": 603,
+    "category": "Família e pessoas",
+    "level": "A2",
+    "en": "Couple",
+    "pt": "Casal",
+    "pron": "KÂ-pol"
+  },
+  {
+    "id": 604,
+    "category": "Família e pessoas",
+    "level": "A2",
+    "en": "Twins",
+    "pt": "Gêmeos",
+    "pron": "tuínz"
+  },
+  {
+    "id": 605,
+    "category": "Família e pessoas",
+    "level": "B1",
+    "en": "Relative",
+    "pt": "Parente",
+    "pron": "RÉ-la-tiv"
+  },
+  {
+    "id": 606,
+    "category": "Família e pessoas",
+    "level": "B1",
+    "en": "Sibling",
+    "pt": "Irmão ou irmã",
+    "pron": "SÍB-ling"
+  },
+  {
+    "id": 607,
+    "category": "Família e pessoas",
+    "level": "B1",
+    "en": "In-laws",
+    "pt": "Parentes por casamento",
+    "pron": "ÍN-lóz"
+  },
+  {
+    "id": 608,
+    "category": "Família e pessoas",
+    "level": "B1",
+    "en": "Roommate",
+    "pt": "Colega de quarto",
+    "pron": "RÚUM-mêit"
+  },
+  {
+    "id": 609,
+    "category": "Família e pessoas",
+    "level": "B1",
+    "en": "Acquaintance",
+    "pt": "Conhecido",
+    "pron": "a-KUÊIN-tans"
+  },
+  {
+    "id": 610,
+    "category": "Família e pessoas",
+    "level": "B1",
+    "en": "Guardian",
+    "pt": "Responsável legal",
+    "pron": "GÁR-di-an"
+  },
+  {
+    "id": 611,
+    "category": "Família e pessoas",
+    "level": "B1",
+    "en": "Ancestor",
+    "pt": "Antepassado",
+    "pron": "ÉN-ses-ter"
+  },
+  {
+    "id": 612,
+    "category": "Família e pessoas",
+    "level": "B1",
+    "en": "Generation",
+    "pt": "Geração",
+    "pron": "dje-na-RÊI-shan"
+  },
+  {
+    "id": 613,
+    "category": "Família e pessoas",
+    "level": "B2",
+    "en": "Upbringing",
+    "pt": "Criação familiar",
+    "pron": "ÂP-bring-ing"
+  },
+  {
+    "id": 614,
+    "category": "Família e pessoas",
+    "level": "B2",
+    "en": "Kinship",
+    "pt": "Parentesco",
+    "pron": "KÍN-ship"
+  },
+  {
+    "id": 615,
+    "category": "Família e pessoas",
+    "level": "B2",
+    "en": "Descendant",
+    "pt": "Descendente",
+    "pron": "di-SÉN-dant"
+  },
+  {
+    "id": 616,
+    "category": "Família e pessoas",
+    "level": "B2",
+    "en": "Companionship",
+    "pt": "Companheirismo",
+    "pron": "kam-PÉN-ian-ship"
+  },
+  {
+    "id": 617,
+    "category": "Corpo e saúde",
+    "level": "A1",
+    "en": "Head",
+    "pt": "Cabeça",
+    "pron": "héd"
+  },
+  {
+    "id": 618,
+    "category": "Corpo e saúde",
+    "level": "A1",
+    "en": "Hair",
+    "pt": "Cabelo",
+    "pron": "hér"
+  },
+  {
+    "id": 619,
+    "category": "Corpo e saúde",
+    "level": "A1",
+    "en": "Eye",
+    "pt": "Olho",
+    "pron": "ái"
+  },
+  {
+    "id": 620,
+    "category": "Corpo e saúde",
+    "level": "A1",
+    "en": "Ear",
+    "pt": "Orelha",
+    "pron": "íir"
+  },
+  {
+    "id": 621,
+    "category": "Corpo e saúde",
+    "level": "A1",
+    "en": "Nose",
+    "pt": "Nariz",
+    "pron": "nôuz"
+  },
+  {
+    "id": 622,
+    "category": "Corpo e saúde",
+    "level": "A1",
+    "en": "Mouth",
+    "pt": "Boca",
+    "pron": "máuth"
+  },
+  {
+    "id": 623,
+    "category": "Corpo e saúde",
+    "level": "A1",
+    "en": "Tooth",
+    "pt": "Dente",
+    "pron": "túuth"
+  },
+  {
+    "id": 624,
+    "category": "Corpo e saúde",
+    "level": "A1",
+    "en": "Hand",
+    "pt": "Mão",
+    "pron": "hénd"
+  },
+  {
+    "id": 625,
+    "category": "Corpo e saúde",
+    "level": "A1",
+    "en": "Arm",
+    "pt": "Braço",
+    "pron": "árm"
+  },
+  {
+    "id": 626,
+    "category": "Corpo e saúde",
+    "level": "A1",
+    "en": "Leg",
+    "pt": "Perna",
+    "pron": "lég"
+  },
+  {
+    "id": 627,
+    "category": "Corpo e saúde",
+    "level": "A1",
+    "en": "Foot",
+    "pt": "Pé",
+    "pron": "fut"
+  },
+  {
+    "id": 628,
+    "category": "Corpo e saúde",
+    "level": "A1",
+    "en": "Back",
+    "pt": "Costas",
+    "pron": "bék"
+  },
+  {
+    "id": 629,
+    "category": "Corpo e saúde",
+    "level": "A1",
+    "en": "Face",
+    "pt": "Rosto",
+    "pron": "fêis"
+  },
+  {
+    "id": 630,
+    "category": "Corpo e saúde",
+    "level": "A1",
+    "en": "Finger",
+    "pt": "Dedo da mão",
+    "pron": "FÍN-ger"
+  },
+  {
+    "id": 631,
+    "category": "Corpo e saúde",
+    "level": "A1",
+    "en": "Neck",
+    "pt": "Pescoço",
+    "pron": "nék"
+  },
+  {
+    "id": 632,
+    "category": "Corpo e saúde",
+    "level": "A1",
+    "en": "Heart",
+    "pt": "Coração",
+    "pron": "hárt"
+  },
+  {
+    "id": 633,
+    "category": "Corpo e saúde",
+    "level": "A2",
+    "en": "Shoulder",
+    "pt": "Ombro",
+    "pron": "SHÔUL-der"
+  },
+  {
+    "id": 634,
+    "category": "Corpo e saúde",
+    "level": "A2",
+    "en": "Elbow",
+    "pt": "Cotovelo",
+    "pron": "ÉL-bou"
+  },
+  {
+    "id": 635,
+    "category": "Corpo e saúde",
+    "level": "A2",
+    "en": "Ankle",
+    "pt": "Tornozelo",
+    "pron": "ÉN-kol"
+  },
+  {
+    "id": 636,
+    "category": "Corpo e saúde",
+    "level": "A2",
+    "en": "Chest",
+    "pt": "Peito",
+    "pron": "tchést"
+  },
+  {
+    "id": 637,
+    "category": "Corpo e saúde",
+    "level": "A2",
+    "en": "Stomach",
+    "pt": "Estômago",
+    "pron": "STÂ-mak"
+  },
+  {
+    "id": 638,
+    "category": "Corpo e saúde",
+    "level": "A2",
+    "en": "Skin",
+    "pt": "Pele",
+    "pron": "skin"
+  },
+  {
+    "id": 639,
+    "category": "Corpo e saúde",
+    "level": "A2",
+    "en": "Bone",
+    "pt": "Osso",
+    "pron": "bôun"
+  },
+  {
+    "id": 640,
+    "category": "Corpo e saúde",
+    "level": "A2",
+    "en": "Muscle",
+    "pt": "Músculo",
+    "pron": "MÂ-sol"
+  },
+  {
+    "id": 641,
+    "category": "Corpo e saúde",
+    "level": "A2",
+    "en": "Blood",
+    "pt": "Sangue",
+    "pron": "blâd"
+  },
+  {
+    "id": 642,
+    "category": "Corpo e saúde",
+    "level": "A2",
+    "en": "Fever",
+    "pt": "Febre",
+    "pron": "FÍI-ver"
+  },
+  {
+    "id": 643,
+    "category": "Corpo e saúde",
+    "level": "A2",
+    "en": "Cough",
+    "pt": "Tosse",
+    "pron": "kóf"
+  },
+  {
+    "id": 644,
+    "category": "Corpo e saúde",
+    "level": "A2",
+    "en": "Headache",
+    "pt": "Dor de cabeça",
+    "pron": "HÉD-êik"
+  },
+  {
+    "id": 645,
+    "category": "Corpo e saúde",
+    "level": "A2",
+    "en": "Medicine",
+    "pt": "Remédio",
+    "pron": "MÉ-da-san"
+  },
+  {
+    "id": 646,
+    "category": "Corpo e saúde",
+    "level": "A2",
+    "en": "Doctor",
+    "pt": "Médico",
+    "pron": "DÁK-ter"
+  },
+  {
+    "id": 647,
+    "category": "Corpo e saúde",
+    "level": "A2",
+    "en": "Nurse",
+    "pt": "Enfermeiro",
+    "pron": "nârs"
+  },
+  {
+    "id": 648,
+    "category": "Corpo e saúde",
+    "level": "B1",
+    "en": "Symptom",
+    "pt": "Sintoma",
+    "pron": "SÍMP-tam"
+  },
+  {
+    "id": 649,
+    "category": "Corpo e saúde",
+    "level": "B1",
+    "en": "Allergy",
+    "pt": "Alergia",
+    "pron": "É-ler-dji"
+  },
+  {
+    "id": 650,
+    "category": "Corpo e saúde",
+    "level": "B1",
+    "en": "Appointment",
+    "pt": "Consulta",
+    "pron": "a-PÓINT-mant"
+  },
+  {
+    "id": 651,
+    "category": "Corpo e saúde",
+    "level": "B1",
+    "en": "Prescription",
+    "pt": "Receita médica",
+    "pron": "pri-SKRÍP-shan"
+  },
+  {
+    "id": 652,
+    "category": "Corpo e saúde",
+    "level": "B1",
+    "en": "Checkup",
+    "pt": "Exame de rotina",
+    "pron": "TCHÉK-âp"
+  },
+  {
+    "id": 653,
+    "category": "Corpo e saúde",
+    "level": "B1",
+    "en": "Treatment",
+    "pt": "Tratamento",
+    "pron": "TRÍIT-mant"
+  },
+  {
+    "id": 654,
+    "category": "Corpo e saúde",
+    "level": "B1",
+    "en": "Bandage",
+    "pt": "Curativo",
+    "pron": "BÉN-didj"
+  },
+  {
+    "id": 655,
+    "category": "Corpo e saúde",
+    "level": "B1",
+    "en": "Bruise",
+    "pt": "Hematoma",
+    "pron": "brúuz"
+  },
+  {
+    "id": 656,
+    "category": "Corpo e saúde",
+    "level": "B2",
+    "en": "Diagnosis",
+    "pt": "Diagnóstico",
+    "pron": "dai-ag-NÔU-sis"
+  },
+  {
+    "id": 657,
+    "category": "Corpo e saúde",
+    "level": "B2",
+    "en": "Inflammation",
+    "pt": "Inflamação",
+    "pron": "in-fla-MÊI-shan"
+  },
+  {
+    "id": 658,
+    "category": "Corpo e saúde",
+    "level": "B2",
+    "en": "Preventive care",
+    "pt": "Cuidado preventivo",
+    "pron": "pri-VÉN-tiv kér"
+  },
+  {
+    "id": 659,
+    "category": "Corpo e saúde",
+    "level": "B2",
+    "en": "Well-being",
+    "pt": "Bem-estar",
+    "pron": "uél BÍI-ing"
+  },
+  {
+    "id": 660,
+    "category": "Educação",
+    "level": "A1",
+    "en": "Student",
+    "pt": "Estudante",
+    "pron": "STÚU-dant"
+  },
+  {
+    "id": 661,
+    "category": "Educação",
+    "level": "A1",
+    "en": "Teacher",
+    "pt": "Professor",
+    "pron": "TÍI-tcher"
+  },
+  {
+    "id": 662,
+    "category": "Educação",
+    "level": "A1",
+    "en": "Book",
+    "pt": "Livro",
+    "pron": "buk"
+  },
+  {
+    "id": 663,
+    "category": "Educação",
+    "level": "A1",
+    "en": "Notebook",
+    "pt": "Caderno",
+    "pron": "NÔUT-buk"
+  },
+  {
+    "id": 664,
+    "category": "Educação",
+    "level": "A1",
+    "en": "Pencil",
+    "pt": "Lápis",
+    "pron": "PÉN-sol"
+  },
+  {
+    "id": 665,
+    "category": "Educação",
+    "level": "A1",
+    "en": "Class",
+    "pt": "Turma ou aula",
+    "pron": "klés"
+  },
+  {
+    "id": 666,
+    "category": "Educação",
+    "level": "A1",
+    "en": "Lesson",
+    "pt": "Lição",
+    "pron": "LÉ-san"
+  },
+  {
+    "id": 667,
+    "category": "Educação",
+    "level": "A1",
+    "en": "Homework",
+    "pt": "Lição de casa",
+    "pron": "HÔUM-uârk"
+  },
+  {
+    "id": 668,
+    "category": "Educação",
+    "level": "A1",
+    "en": "Test",
+    "pt": "Prova",
+    "pron": "tést"
+  },
+  {
+    "id": 669,
+    "category": "Educação",
+    "level": "A1",
+    "en": "Question",
+    "pt": "Pergunta",
+    "pron": "KUÉS-tchan"
+  },
+  {
+    "id": 670,
+    "category": "Educação",
+    "level": "A1",
+    "en": "Answer",
+    "pt": "Resposta",
+    "pron": "ÉN-ser"
+  },
+  {
+    "id": 671,
+    "category": "Educação",
+    "level": "A1",
+    "en": "Board",
+    "pt": "Quadro",
+    "pron": "bórd"
+  },
+  {
+    "id": 672,
+    "category": "Educação",
+    "level": "A1",
+    "en": "Page",
+    "pt": "Página",
+    "pron": "pêidj"
+  },
+  {
+    "id": 673,
+    "category": "Educação",
+    "level": "A1",
+    "en": "Schoolbag",
+    "pt": "Mochila escolar",
+    "pron": "SKÚUL-bég"
+  },
+  {
+    "id": 674,
+    "category": "Educação",
+    "level": "A2",
+    "en": "Subject",
+    "pt": "Matéria escolar",
+    "pron": "SÂB-djekt"
+  },
+  {
+    "id": 675,
+    "category": "Educação",
+    "level": "A2",
+    "en": "Grade",
+    "pt": "Nota ou série",
+    "pron": "grêid"
+  },
+  {
+    "id": 676,
+    "category": "Educação",
+    "level": "A2",
+    "en": "Classroom",
+    "pt": "Sala de aula",
+    "pron": "KLÉS-rúum"
+  },
+  {
+    "id": 677,
+    "category": "Educação",
+    "level": "A2",
+    "en": "Dictionary",
+    "pt": "Dicionário",
+    "pron": "DÍK-sha-né-ri"
+  },
+  {
+    "id": 678,
+    "category": "Educação",
+    "level": "A2",
+    "en": "Vocabulary",
+    "pt": "Vocabulário",
+    "pron": "vou-KÉ-biua-lé-ri"
+  },
+  {
+    "id": 679,
+    "category": "Educação",
+    "level": "A2",
+    "en": "Grammar",
+    "pt": "Gramática",
+    "pron": "GRÉ-mer"
+  },
+  {
+    "id": 680,
+    "category": "Educação",
+    "level": "A2",
+    "en": "Pronunciation",
+    "pt": "Pronúncia",
+    "pron": "pra-nân-si-ÊI-shan"
+  },
+  {
+    "id": 681,
+    "category": "Educação",
+    "level": "A2",
+    "en": "Exercise",
+    "pt": "Exercício",
+    "pron": "ÉK-ser-saiz"
+  },
+  {
+    "id": 682,
+    "category": "Educação",
+    "level": "A2",
+    "en": "Course",
+    "pt": "Curso",
+    "pron": "kórs"
+  },
+  {
+    "id": 683,
+    "category": "Educação",
+    "level": "A2",
+    "en": "Exam",
+    "pt": "Exame",
+    "pron": "ig-ZÉM"
+  },
+  {
+    "id": 684,
+    "category": "Educação",
+    "level": "A2",
+    "en": "University",
+    "pt": "Universidade",
+    "pron": "yu-ni-VÂR-si-ti"
+  },
+  {
+    "id": 685,
+    "category": "Educação",
+    "level": "A2",
+    "en": "Assignment",
+    "pt": "Tarefa acadêmica",
+    "pron": "a-SÁIN-mant"
+  },
+  {
+    "id": 686,
+    "category": "Educação",
+    "level": "B1",
+    "en": "Scholarship",
+    "pt": "Bolsa de estudos",
+    "pron": "SKÁ-ler-ship"
+  },
+  {
+    "id": 687,
+    "category": "Educação",
+    "level": "B1",
+    "en": "Lecture",
+    "pt": "Aula expositiva",
+    "pron": "LÉK-tcher"
+  },
+  {
+    "id": 688,
+    "category": "Educação",
+    "level": "B1",
+    "en": "Research",
+    "pt": "Pesquisa",
+    "pron": "RÍI-sertch"
+  },
+  {
+    "id": 689,
+    "category": "Educação",
+    "level": "B1",
+    "en": "Degree",
+    "pt": "Diploma ou grau",
+    "pron": "di-GRÍI"
+  },
+  {
+    "id": 690,
+    "category": "Educação",
+    "level": "B1",
+    "en": "Semester",
+    "pt": "Semestre",
+    "pron": "si-MÉS-ter"
+  },
+  {
+    "id": 691,
+    "category": "Educação",
+    "level": "B1",
+    "en": "Tuition",
+    "pt": "Mensalidade acadêmica",
+    "pron": "tu-Í-shan"
+  },
+  {
+    "id": 692,
+    "category": "Educação",
+    "level": "B1",
+    "en": "Literacy",
+    "pt": "Alfabetização",
+    "pron": "LÍ-ta-ra-si"
+  },
+  {
+    "id": 693,
+    "category": "Educação",
+    "level": "B1",
+    "en": "Fluency",
+    "pt": "Fluência",
+    "pron": "FLÚU-an-si"
+  },
+  {
+    "id": 694,
+    "category": "Educação",
+    "level": "B1",
+    "en": "Attendance",
+    "pt": "Frequência",
+    "pron": "a-TÉN-dans"
+  },
+  {
+    "id": 695,
+    "category": "Educação",
+    "level": "B2",
+    "en": "Curriculum",
+    "pt": "Currículo pedagógico",
+    "pron": "ka-RÍ-kiu-lam"
+  },
+  {
+    "id": 696,
+    "category": "Educação",
+    "level": "B2",
+    "en": "Assessment",
+    "pt": "Avaliação",
+    "pron": "a-SÉS-mant"
+  },
+  {
+    "id": 697,
+    "category": "Educação",
+    "level": "B2",
+    "en": "Thesis",
+    "pt": "Tese",
+    "pron": "THÍI-sis"
+  },
+  {
+    "id": 698,
+    "category": "Educação",
+    "level": "B2",
+    "en": "Proficiency",
+    "pt": "Proficiência",
+    "pron": "pra-FÍ-shan-si"
+  },
+  {
+    "id": 699,
+    "category": "Educação",
+    "level": "B2",
+    "en": "Comprehension",
+    "pt": "Compreensão",
+    "pron": "kam-pri-HÉN-shan"
+  },
+  {
+    "id": 700,
+    "category": "Educação",
+    "level": "B2",
+    "en": "Critical thinking",
+    "pt": "Pensamento crítico",
+    "pron": "KRÍ-ti-kal THÍN-king"
+  },
+  {
+    "id": 701,
+    "category": "Roupas e acessórios",
+    "level": "A1",
+    "en": "Shirt",
+    "pt": "Camisa",
+    "pron": "shârt"
+  },
+  {
+    "id": 702,
+    "category": "Roupas e acessórios",
+    "level": "A1",
+    "en": "T-shirt",
+    "pt": "Camiseta",
+    "pron": "TÍI-shârt"
+  },
+  {
+    "id": 703,
+    "category": "Roupas e acessórios",
+    "level": "A1",
+    "en": "Pants",
+    "pt": "Calça",
+    "pron": "pénts"
+  },
+  {
+    "id": 704,
+    "category": "Roupas e acessórios",
+    "level": "A1",
+    "en": "Jeans",
+    "pt": "Calça jeans",
+    "pron": "djíinz"
+  },
+  {
+    "id": 705,
+    "category": "Roupas e acessórios",
+    "level": "A1",
+    "en": "Dress",
+    "pt": "Vestido",
+    "pron": "drés"
+  },
+  {
+    "id": 706,
+    "category": "Roupas e acessórios",
+    "level": "A1",
+    "en": "Skirt",
+    "pt": "Saia",
+    "pron": "skârt"
+  },
+  {
+    "id": 707,
+    "category": "Roupas e acessórios",
+    "level": "A1",
+    "en": "Coat",
+    "pt": "Casaco",
+    "pron": "kôut"
+  },
+  {
+    "id": 708,
+    "category": "Roupas e acessórios",
+    "level": "A1",
+    "en": "Hat",
+    "pt": "Chapéu",
+    "pron": "hét"
+  },
+  {
+    "id": 709,
+    "category": "Roupas e acessórios",
+    "level": "A1",
+    "en": "Cap",
+    "pt": "Boné",
+    "pron": "kép"
+  },
+  {
+    "id": 710,
+    "category": "Roupas e acessórios",
+    "level": "A1",
+    "en": "Socks",
+    "pt": "Meias",
+    "pron": "sáks"
+  },
+  {
+    "id": 711,
+    "category": "Roupas e acessórios",
+    "level": "A1",
+    "en": "Boots",
+    "pt": "Botas",
+    "pron": "búuts"
+  },
+  {
+    "id": 712,
+    "category": "Roupas e acessórios",
+    "level": "A1",
+    "en": "Sweater",
+    "pt": "Suéter",
+    "pron": "SUÉ-ter"
+  },
+  {
+    "id": 713,
+    "category": "Roupas e acessórios",
+    "level": "A1",
+    "en": "Jacket",
+    "pt": "Jaqueta",
+    "pron": "DJÉ-ket"
+  },
+  {
+    "id": 714,
+    "category": "Roupas e acessórios",
+    "level": "A1",
+    "en": "Belt",
+    "pt": "Cinto",
+    "pron": "bélt"
+  },
+  {
+    "id": 715,
+    "category": "Roupas e acessórios",
+    "level": "A2",
+    "en": "Hoodie",
+    "pt": "Moletom com capuz",
+    "pron": "HÚ-di"
+  },
+  {
+    "id": 716,
+    "category": "Roupas e acessórios",
+    "level": "A2",
+    "en": "Scarf",
+    "pt": "Cachecol",
+    "pron": "skárf"
+  },
+  {
+    "id": 717,
+    "category": "Roupas e acessórios",
+    "level": "A2",
+    "en": "Gloves",
+    "pt": "Luvas",
+    "pron": "glâvz"
+  },
+  {
+    "id": 718,
+    "category": "Roupas e acessórios",
+    "level": "A2",
+    "en": "Suit",
+    "pt": "Terno",
+    "pron": "súut"
+  },
+  {
+    "id": 719,
+    "category": "Roupas e acessórios",
+    "level": "A2",
+    "en": "Tie",
+    "pt": "Gravata",
+    "pron": "tái"
+  },
+  {
+    "id": 720,
+    "category": "Roupas e acessórios",
+    "level": "A2",
+    "en": "Blouse",
+    "pt": "Blusa",
+    "pron": "bláus"
+  },
+  {
+    "id": 721,
+    "category": "Roupas e acessórios",
+    "level": "A2",
+    "en": "Pajamas",
+    "pt": "Pijama",
+    "pron": "pa-DJÉ-maz"
+  },
+  {
+    "id": 722,
+    "category": "Roupas e acessórios",
+    "level": "A2",
+    "en": "Underwear",
+    "pt": "Roupa íntima",
+    "pron": "ÂN-der-uér"
+  },
+  {
+    "id": 723,
+    "category": "Roupas e acessórios",
+    "level": "A2",
+    "en": "Sandals",
+    "pt": "Sandálias",
+    "pron": "SÉN-dalz"
+  },
+  {
+    "id": 724,
+    "category": "Roupas e acessórios",
+    "level": "A2",
+    "en": "Wallet",
+    "pt": "Carteira",
+    "pron": "UÓ-let"
+  },
+  {
+    "id": 725,
+    "category": "Roupas e acessórios",
+    "level": "A2",
+    "en": "Purse",
+    "pt": "Bolsa (de mão)",
+    "pron": "pârs"
+  },
+  {
+    "id": 726,
+    "category": "Roupas e acessórios",
+    "level": "A2",
+    "en": "Earrings",
+    "pt": "Brincos",
+    "pron": "ÍIR-ringz"
+  },
+  {
+    "id": 727,
+    "category": "Roupas e acessórios",
+    "level": "A2",
+    "en": "Necklace",
+    "pt": "Colar",
+    "pron": "NÉK-las"
+  },
+  {
+    "id": 728,
+    "category": "Roupas e acessórios",
+    "level": "A2",
+    "en": "Bracelet",
+    "pt": "Pulseira",
+    "pron": "BRÊIS-let"
+  },
+  {
+    "id": 729,
+    "category": "Roupas e acessórios",
+    "level": "B1",
+    "en": "Sleeve",
+    "pt": "Manga",
+    "pron": "slíiv"
+  },
+  {
+    "id": 730,
+    "category": "Roupas e acessórios",
+    "level": "B1",
+    "en": "Collar",
+    "pt": "Gola",
+    "pron": "KÁ-ler"
+  },
+  {
+    "id": 731,
+    "category": "Roupas e acessórios",
+    "level": "B1",
+    "en": "Pocket",
+    "pt": "Bolso",
+    "pron": "PÁ-kit"
+  },
+  {
+    "id": 732,
+    "category": "Roupas e acessórios",
+    "level": "B1",
+    "en": "Zipper",
+    "pt": "Zíper",
+    "pron": "ZÍ-per"
+  },
+  {
+    "id": 733,
+    "category": "Roupas e acessórios",
+    "level": "B1",
+    "en": "Button",
+    "pt": "Botão",
+    "pron": "BÂ-tan"
+  },
+  {
+    "id": 734,
+    "category": "Roupas e acessórios",
+    "level": "B1",
+    "en": "Fabric",
+    "pt": "Tecido",
+    "pron": "FÉ-brik"
+  },
+  {
+    "id": 735,
+    "category": "Roupas e acessórios",
+    "level": "B1",
+    "en": "Cotton",
+    "pt": "Algodão",
+    "pron": "KÁ-tan"
+  },
+  {
+    "id": 736,
+    "category": "Roupas e acessórios",
+    "level": "B1",
+    "en": "Wool",
+    "pt": "Lã",
+    "pron": "ul"
+  },
+  {
+    "id": 737,
+    "category": "Roupas e acessórios",
+    "level": "B1",
+    "en": "Leather",
+    "pt": "Couro",
+    "pron": "LÉ-dher"
+  },
+  {
+    "id": 738,
+    "category": "Roupas e acessórios",
+    "level": "B1",
+    "en": "Outfit",
+    "pt": "Conjunto de roupas",
+    "pron": "ÁUT-fit"
+  },
+  {
+    "id": 739,
+    "category": "Roupas e acessórios",
+    "level": "B2",
+    "en": "Tailored",
+    "pt": "Feito sob medida",
+    "pron": "TÊI-lerd"
+  },
+  {
+    "id": 740,
+    "category": "Roupas e acessórios",
+    "level": "B2",
+    "en": "Wrinkled",
+    "pt": "Amassado",
+    "pron": "RÍN-kold"
+  },
+  {
+    "id": 741,
+    "category": "Roupas e acessórios",
+    "level": "B2",
+    "en": "Waterproof",
+    "pt": "À prova d'água",
+    "pron": "UÓ-ter-prúuf"
+  },
+  {
+    "id": 742,
+    "category": "Roupas e acessórios",
+    "level": "B2",
+    "en": "Breathable",
+    "pt": "Respirável",
+    "pron": "BRÍI-dha-bol"
+  },
+  {
+    "id": 743,
+    "category": "Roupas e acessórios",
+    "level": "B2",
+    "en": "Seam",
+    "pt": "Costura",
+    "pron": "síim"
+  },
+  {
+    "id": 744,
+    "category": "Compras e dinheiro",
+    "level": "A1",
+    "en": "Money",
+    "pt": "Dinheiro",
+    "pron": "MÂ-ni"
+  },
+  {
+    "id": 745,
+    "category": "Compras e dinheiro",
+    "level": "A1",
+    "en": "Cash",
+    "pt": "Dinheiro em espécie",
+    "pron": "késh"
+  },
+  {
+    "id": 746,
+    "category": "Compras e dinheiro",
+    "level": "A1",
+    "en": "Card",
+    "pt": "Cartão",
+    "pron": "kárd"
+  },
+  {
+    "id": 747,
+    "category": "Compras e dinheiro",
+    "level": "A1",
+    "en": "Price",
+    "pt": "Preço",
+    "pron": "práis"
+  },
+  {
+    "id": 748,
+    "category": "Compras e dinheiro",
+    "level": "A1",
+    "en": "Shop",
+    "pt": "Loja",
+    "pron": "sháp"
+  },
+  {
+    "id": 749,
+    "category": "Compras e dinheiro",
+    "level": "A1",
+    "en": "Sale",
+    "pt": "Promoção",
+    "pron": "sêil"
+  },
+  {
+    "id": 750,
+    "category": "Compras e dinheiro",
+    "level": "A1",
+    "en": "Dollar",
+    "pt": "Dólar",
+    "pron": "DÁ-ler"
+  },
+  {
+    "id": 751,
+    "category": "Compras e dinheiro",
+    "level": "A1",
+    "en": "Coin",
+    "pt": "Moeda",
+    "pron": "kóin"
+  },
+  {
+    "id": 752,
+    "category": "Compras e dinheiro",
+    "level": "A1",
+    "en": "Bill",
+    "pt": "Conta ou cédula",
+    "pron": "bil"
+  },
+  {
+    "id": 753,
+    "category": "Compras e dinheiro",
+    "level": "A1",
+    "en": "Receipt",
+    "pt": "Recibo",
+    "pron": "ri-SÍIT"
+  },
+  {
+    "id": 754,
+    "category": "Compras e dinheiro",
+    "level": "A1",
+    "en": "Change",
+    "pt": "Troco",
+    "pron": "tchêindj"
+  },
+  {
+    "id": 755,
+    "category": "Compras e dinheiro",
+    "level": "A1",
+    "en": "Cheap",
+    "pt": "Barato",
+    "pron": "tchíip"
+  },
+  {
+    "id": 756,
+    "category": "Compras e dinheiro",
+    "level": "A1",
+    "en": "Expensive",
+    "pt": "Caro",
+    "pron": "ek-SPÉN-siv"
+  },
+  {
+    "id": 757,
+    "category": "Compras e dinheiro",
+    "level": "A2",
+    "en": "Discount",
+    "pt": "Desconto",
+    "pron": "DÍS-káunt"
+  },
+  {
+    "id": 758,
+    "category": "Compras e dinheiro",
+    "level": "A2",
+    "en": "Credit card",
+    "pt": "Cartão de crédito",
+    "pron": "KRÉ-dit kárd"
+  },
+  {
+    "id": 759,
+    "category": "Compras e dinheiro",
+    "level": "A2",
+    "en": "Debit card",
+    "pt": "Cartão de débito",
+    "pron": "DÉ-bit kárd"
+  },
+  {
+    "id": 760,
+    "category": "Compras e dinheiro",
+    "level": "A2",
+    "en": "Cashier",
+    "pt": "Caixa",
+    "pron": "ka-SHÍR"
+  },
+  {
+    "id": 761,
+    "category": "Compras e dinheiro",
+    "level": "A2",
+    "en": "Checkout",
+    "pt": "Finalização de compra",
+    "pron": "TCHÉK-áut"
+  },
+  {
+    "id": 762,
+    "category": "Compras e dinheiro",
+    "level": "A2",
+    "en": "Cart",
+    "pt": "Carrinho",
+    "pron": "kárt"
+  },
+  {
+    "id": 763,
+    "category": "Compras e dinheiro",
+    "level": "A2",
+    "en": "Shopping mall",
+    "pt": "Shopping center",
+    "pron": "SHÁ-ping mól"
+  },
+  {
+    "id": 764,
+    "category": "Compras e dinheiro",
+    "level": "A2",
+    "en": "Size",
+    "pt": "Tamanho",
+    "pron": "sáiz"
+  },
+  {
+    "id": 765,
+    "category": "Compras e dinheiro",
+    "level": "A2",
+    "en": "Brand",
+    "pt": "Marca",
+    "pron": "brénd"
+  },
+  {
+    "id": 766,
+    "category": "Compras e dinheiro",
+    "level": "A2",
+    "en": "Refund",
+    "pt": "Reembolso",
+    "pron": "RÍI-fând"
+  },
+  {
+    "id": 767,
+    "category": "Compras e dinheiro",
+    "level": "A2",
+    "en": "Budget",
+    "pt": "Orçamento",
+    "pron": "BÂ-djit"
+  },
+  {
+    "id": 768,
+    "category": "Compras e dinheiro",
+    "level": "A2",
+    "en": "Payment",
+    "pt": "Pagamento",
+    "pron": "PÊI-mant"
+  },
+  {
+    "id": 769,
+    "category": "Compras e dinheiro",
+    "level": "A2",
+    "en": "Order",
+    "pt": "Pedido",
+    "pron": "ÓR-der"
+  },
+  {
+    "id": 770,
+    "category": "Compras e dinheiro",
+    "level": "A2",
+    "en": "Delivery",
+    "pt": "Entrega",
+    "pron": "di-LÍ-va-ri"
+  },
+  {
+    "id": 771,
+    "category": "Compras e dinheiro",
+    "level": "B1",
+    "en": "Bargain",
+    "pt": "Pechincha",
+    "pron": "BÁR-guin"
+  },
+  {
+    "id": 772,
+    "category": "Compras e dinheiro",
+    "level": "B1",
+    "en": "Warranty",
+    "pt": "Garantia",
+    "pron": "UÓ-ran-ti"
+  },
+  {
+    "id": 773,
+    "category": "Compras e dinheiro",
+    "level": "B1",
+    "en": "Exchange",
+    "pt": "Troca",
+    "pron": "eks-TCHÊINDJ"
+  },
+  {
+    "id": 774,
+    "category": "Compras e dinheiro",
+    "level": "B1",
+    "en": "Invoice",
+    "pt": "Fatura",
+    "pron": "ÍN-vois"
+  },
+  {
+    "id": 775,
+    "category": "Compras e dinheiro",
+    "level": "B1",
+    "en": "Expense",
+    "pt": "Despesa",
+    "pron": "eks-PÉNS"
+  },
+  {
+    "id": 776,
+    "category": "Compras e dinheiro",
+    "level": "B1",
+    "en": "Income",
+    "pt": "Renda",
+    "pron": "ÍN-kâm"
+  },
+  {
+    "id": 777,
+    "category": "Compras e dinheiro",
+    "level": "B1",
+    "en": "Savings",
+    "pt": "Economias",
+    "pron": "SÊI-vingz"
+  },
+  {
+    "id": 778,
+    "category": "Compras e dinheiro",
+    "level": "B1",
+    "en": "Loan",
+    "pt": "Empréstimo",
+    "pron": "lôun"
+  },
+  {
+    "id": 779,
+    "category": "Compras e dinheiro",
+    "level": "B1",
+    "en": "Interest",
+    "pt": "Juros",
+    "pron": "ÍN-trest"
+  },
+  {
+    "id": 780,
+    "category": "Compras e dinheiro",
+    "level": "B1",
+    "en": "Installment",
+    "pt": "Parcela",
+    "pron": "in-STÓL-mant"
+  },
+  {
+    "id": 781,
+    "category": "Compras e dinheiro",
+    "level": "B2",
+    "en": "Affordability",
+    "pt": "Acessibilidade de preço",
+    "pron": "a-fór-da-BÍ-la-ti"
+  },
+  {
+    "id": 782,
+    "category": "Compras e dinheiro",
+    "level": "B2",
+    "en": "Inflation",
+    "pt": "Inflação",
+    "pron": "in-FLÊI-shan"
+  },
+  {
+    "id": 783,
+    "category": "Compras e dinheiro",
+    "level": "B2",
+    "en": "Transaction",
+    "pt": "Transação",
+    "pron": "tran-ZÉK-shan"
+  },
+  {
+    "id": 784,
+    "category": "Compras e dinheiro",
+    "level": "B2",
+    "en": "Purchasing power",
+    "pt": "Poder de compra",
+    "pron": "PÂR-tcha-sing PÁU-er"
+  },
+  {
+    "id": 785,
+    "category": "Compras e dinheiro",
+    "level": "B2",
+    "en": "Subscription",
+    "pt": "Assinatura",
+    "pron": "sab-SKRÍP-shan"
+  },
+  {
+    "id": 786,
+    "category": "Tempo e clima",
+    "level": "A1",
+    "en": "Today",
+    "pt": "Hoje",
+    "pron": "ta-DÊI"
+  },
+  {
+    "id": 787,
+    "category": "Tempo e clima",
+    "level": "A1",
+    "en": "Tomorrow",
+    "pt": "Amanhã",
+    "pron": "ta-MÁ-rou"
+  },
+  {
+    "id": 788,
+    "category": "Tempo e clima",
+    "level": "A1",
+    "en": "Yesterday",
+    "pt": "Ontem",
+    "pron": "YÉS-ter-dêi"
+  },
+  {
+    "id": 789,
+    "category": "Tempo e clima",
+    "level": "A1",
+    "en": "Morning",
+    "pt": "Manhã",
+    "pron": "MÓR-ning"
+  },
+  {
+    "id": 790,
+    "category": "Tempo e clima",
+    "level": "A1",
+    "en": "Afternoon",
+    "pt": "Tarde",
+    "pron": "éf-ter-NÚUN"
+  },
+  {
+    "id": 791,
+    "category": "Tempo e clima",
+    "level": "A1",
+    "en": "Evening",
+    "pt": "Fim da tarde ou noite",
+    "pron": "ÍI-vning"
+  },
+  {
+    "id": 792,
+    "category": "Tempo e clima",
+    "level": "A1",
+    "en": "Night",
+    "pt": "Noite",
+    "pron": "náit"
+  },
+  {
+    "id": 793,
+    "category": "Tempo e clima",
+    "level": "A1",
+    "en": "Day",
+    "pt": "Dia",
+    "pron": "dêi"
+  },
+  {
+    "id": 794,
+    "category": "Tempo e clima",
+    "level": "A1",
+    "en": "Week",
+    "pt": "Semana",
+    "pron": "uíik"
+  },
+  {
+    "id": 795,
+    "category": "Tempo e clima",
+    "level": "A1",
+    "en": "Month",
+    "pt": "Mês",
+    "pron": "mânth"
+  },
+  {
+    "id": 796,
+    "category": "Tempo e clima",
+    "level": "A1",
+    "en": "Year",
+    "pt": "Ano",
+    "pron": "yír"
+  },
+  {
+    "id": 797,
+    "category": "Tempo e clima",
+    "level": "A1",
+    "en": "Sunny",
+    "pt": "Ensolarado",
+    "pron": "SÂ-ni"
+  },
+  {
+    "id": 798,
+    "category": "Tempo e clima",
+    "level": "A1",
+    "en": "Cloudy",
+    "pt": "Nublado",
+    "pron": "KLÁU-di"
+  },
+  {
+    "id": 799,
+    "category": "Tempo e clima",
+    "level": "A1",
+    "en": "Rainy",
+    "pt": "Chuvoso",
+    "pron": "RÊI-ni"
+  },
+  {
+    "id": 800,
+    "category": "Tempo e clima",
+    "level": "A2",
+    "en": "Hour",
+    "pt": "Hora",
+    "pron": "ÁU-er"
+  },
+  {
+    "id": 801,
+    "category": "Tempo e clima",
+    "level": "A2",
+    "en": "Minute",
+    "pt": "Minuto",
+    "pron": "MÍ-nit"
+  },
+  {
+    "id": 802,
+    "category": "Tempo e clima",
+    "level": "A2",
+    "en": "Second",
+    "pt": "Segundo",
+    "pron": "SÉ-kand"
+  },
+  {
+    "id": 803,
+    "category": "Tempo e clima",
+    "level": "A2",
+    "en": "Midnight",
+    "pt": "Meia-noite",
+    "pron": "MÍD-náit"
+  },
+  {
+    "id": 804,
+    "category": "Tempo e clima",
+    "level": "A2",
+    "en": "Noon",
+    "pt": "Meio-dia",
+    "pron": "núun"
+  },
+  {
+    "id": 805,
+    "category": "Tempo e clima",
+    "level": "A2",
+    "en": "Spring",
+    "pt": "Primavera",
+    "pron": "spring"
+  },
+  {
+    "id": 806,
+    "category": "Tempo e clima",
+    "level": "A2",
+    "en": "Summer",
+    "pt": "Verão",
+    "pron": "SÂ-mer"
+  },
+  {
+    "id": 807,
+    "category": "Tempo e clima",
+    "level": "A2",
+    "en": "Fall",
+    "pt": "Outono",
+    "pron": "fól"
+  },
+  {
+    "id": 808,
+    "category": "Tempo e clima",
+    "level": "A2",
+    "en": "Winter",
+    "pt": "Inverno",
+    "pron": "UÍN-ter"
+  },
+  {
+    "id": 809,
+    "category": "Tempo e clima",
+    "level": "A2",
+    "en": "Weather",
+    "pt": "Tempo meteorológico",
+    "pron": "UÉ-dher"
+  },
+  {
+    "id": 810,
+    "category": "Tempo e clima",
+    "level": "A2",
+    "en": "Storm",
+    "pt": "Tempestade",
+    "pron": "stórm"
+  },
+  {
+    "id": 811,
+    "category": "Tempo e clima",
+    "level": "A2",
+    "en": "Thunder",
+    "pt": "Trovão",
+    "pron": "THÂN-der"
+  },
+  {
+    "id": 812,
+    "category": "Tempo e clima",
+    "level": "A2",
+    "en": "Lightning",
+    "pt": "Relâmpago",
+    "pron": "LÁIT-ning"
+  },
+  {
+    "id": 813,
+    "category": "Tempo e clima",
+    "level": "A2",
+    "en": "Fog",
+    "pt": "Neblina",
+    "pron": "fóg"
+  },
+  {
+    "id": 814,
+    "category": "Tempo e clima",
+    "level": "B1",
+    "en": "Forecast",
+    "pt": "Previsão do tempo",
+    "pron": "FÓR-kést"
+  },
+  {
+    "id": 815,
+    "category": "Tempo e clima",
+    "level": "B1",
+    "en": "Humidity",
+    "pt": "Umidade",
+    "pron": "hyu-MÍ-da-ti"
+  },
+  {
+    "id": 816,
+    "category": "Tempo e clima",
+    "level": "B1",
+    "en": "Breeze",
+    "pt": "Brisa",
+    "pron": "bríiz"
+  },
+  {
+    "id": 817,
+    "category": "Tempo e clima",
+    "level": "B1",
+    "en": "Heat wave",
+    "pt": "Onda de calor",
+    "pron": "híit uêiv"
+  },
+  {
+    "id": 818,
+    "category": "Tempo e clima",
+    "level": "B1",
+    "en": "Drizzle",
+    "pt": "Garoa",
+    "pron": "DRÍ-zol"
+  },
+  {
+    "id": 819,
+    "category": "Tempo e clima",
+    "level": "B1",
+    "en": "Hail",
+    "pt": "Granizo",
+    "pron": "hêil"
+  },
+  {
+    "id": 820,
+    "category": "Tempo e clima",
+    "level": "B1",
+    "en": "Frost",
+    "pt": "Geada",
+    "pron": "fróst"
+  },
+  {
+    "id": 821,
+    "category": "Tempo e clima",
+    "level": "B1",
+    "en": "Time zone",
+    "pt": "Fuso horário",
+    "pron": "táim zôun"
+  },
+  {
+    "id": 822,
+    "category": "Tempo e clima",
+    "level": "B2",
+    "en": "Precipitation",
+    "pt": "Precipitação",
+    "pron": "pri-si-pi-TÊI-shan"
+  },
+  {
+    "id": 823,
+    "category": "Tempo e clima",
+    "level": "B2",
+    "en": "Overcast",
+    "pt": "Céu encoberto",
+    "pron": "ÔU-ver-kést"
+  },
+  {
+    "id": 824,
+    "category": "Tempo e clima",
+    "level": "B2",
+    "en": "Torrential rain",
+    "pt": "Chuva torrencial",
+    "pron": "tô-RÉN-shal rêin"
+  },
+  {
+    "id": 825,
+    "category": "Tempo e clima",
+    "level": "B2",
+    "en": "Daylight saving time",
+    "pt": "Horário de verão",
+    "pron": "DÊI-láit SÊI-ving táim"
+  },
+  {
+    "id": 826,
+    "category": "Tempo e clima",
+    "level": "B2",
+    "en": "Climate change",
+    "pt": "Mudança climática",
+    "pron": "KLÁI-mat tchêindj"
+  },
+  {
+    "id": 827,
+    "category": "Animais",
+    "level": "A1",
+    "en": "Dog",
+    "pt": "Cachorro",
+    "pron": "dóg"
+  },
+  {
+    "id": 828,
+    "category": "Animais",
+    "level": "A1",
+    "en": "Cat",
+    "pt": "Gato",
+    "pron": "két"
+  },
+  {
+    "id": 829,
+    "category": "Animais",
+    "level": "A1",
+    "en": "Bird",
+    "pt": "Pássaro",
+    "pron": "bârd"
+  },
+  {
+    "id": 830,
+    "category": "Animais",
+    "level": "A1",
+    "en": "Horse",
+    "pt": "Cavalo",
+    "pron": "hórs"
+  },
+  {
+    "id": 831,
+    "category": "Animais",
+    "level": "A1",
+    "en": "Cow",
+    "pt": "Vaca",
+    "pron": "káu"
+  },
+  {
+    "id": 832,
+    "category": "Animais",
+    "level": "A1",
+    "en": "Pig",
+    "pt": "Porco",
+    "pron": "pig"
+  },
+  {
+    "id": 833,
+    "category": "Animais",
+    "level": "A1",
+    "en": "Sheep",
+    "pt": "Ovelha",
+    "pron": "shíip"
+  },
+  {
+    "id": 834,
+    "category": "Animais",
+    "level": "A1",
+    "en": "Rabbit",
+    "pt": "Coelho",
+    "pron": "RÉ-bit"
+  },
+  {
+    "id": 835,
+    "category": "Animais",
+    "level": "A1",
+    "en": "Duck",
+    "pt": "Pato",
+    "pron": "dâk"
+  },
+  {
+    "id": 836,
+    "category": "Animais",
+    "level": "A1",
+    "en": "Goat",
+    "pt": "Cabra",
+    "pron": "gôut"
+  },
+  {
+    "id": 837,
+    "category": "Animais",
+    "level": "A1",
+    "en": "Bear",
+    "pt": "Urso",
+    "pron": "bér"
+  },
+  {
+    "id": 838,
+    "category": "Animais",
+    "level": "A1",
+    "en": "Lion",
+    "pt": "Leão",
+    "pron": "LÁI-an"
+  },
+  {
+    "id": 839,
+    "category": "Animais",
+    "level": "A1",
+    "en": "Tiger",
+    "pt": "Tigre",
+    "pron": "TÁI-ger"
+  },
+  {
+    "id": 840,
+    "category": "Animais",
+    "level": "A1",
+    "en": "Monkey",
+    "pt": "Macaco",
+    "pron": "MÂN-ki"
+  },
+  {
+    "id": 841,
+    "category": "Animais",
+    "level": "A2",
+    "en": "Elephant",
+    "pt": "Elefante",
+    "pron": "É-la-fant"
+  },
+  {
+    "id": 842,
+    "category": "Animais",
+    "level": "A2",
+    "en": "Giraffe",
+    "pt": "Girafa",
+    "pron": "dja-RÉF"
+  },
+  {
+    "id": 843,
+    "category": "Animais",
+    "level": "A2",
+    "en": "Zebra",
+    "pt": "Zebra",
+    "pron": "ZÍI-bra"
+  },
+  {
+    "id": 844,
+    "category": "Animais",
+    "level": "A2",
+    "en": "Wolf",
+    "pt": "Lobo",
+    "pron": "ulf"
+  },
+  {
+    "id": 845,
+    "category": "Animais",
+    "level": "A2",
+    "en": "Fox",
+    "pt": "Raposa",
+    "pron": "fóks"
+  },
+  {
+    "id": 846,
+    "category": "Animais",
+    "level": "A2",
+    "en": "Deer",
+    "pt": "Veado",
+    "pron": "díir"
+  },
+  {
+    "id": 847,
+    "category": "Animais",
+    "level": "A2",
+    "en": "Squirrel",
+    "pt": "Esquilo",
+    "pron": "SKUÂR-al"
+  },
+  {
+    "id": 848,
+    "category": "Animais",
+    "level": "A2",
+    "en": "Owl",
+    "pt": "Coruja",
+    "pron": "ául"
+  },
+  {
+    "id": 849,
+    "category": "Animais",
+    "level": "A2",
+    "en": "Eagle",
+    "pt": "Águia",
+    "pron": "ÍI-gol"
+  },
+  {
+    "id": 850,
+    "category": "Animais",
+    "level": "A2",
+    "en": "Shark",
+    "pt": "Tubarão",
+    "pron": "shárk"
+  },
+  {
+    "id": 851,
+    "category": "Animais",
+    "level": "A2",
+    "en": "Whale",
+    "pt": "Baleia",
+    "pron": "uêil"
+  },
+  {
+    "id": 852,
+    "category": "Animais",
+    "level": "A2",
+    "en": "Dolphin",
+    "pt": "Golfinho",
+    "pron": "DÁL-fin"
+  },
+  {
+    "id": 853,
+    "category": "Animais",
+    "level": "A2",
+    "en": "Turtle",
+    "pt": "Tartaruga",
+    "pron": "TÂR-tol"
+  },
+  {
+    "id": 854,
+    "category": "Animais",
+    "level": "A2",
+    "en": "Frog",
+    "pt": "Sapo",
+    "pron": "fróg"
+  },
+  {
+    "id": 855,
+    "category": "Animais",
+    "level": "B1",
+    "en": "Insect",
+    "pt": "Inseto",
+    "pron": "ÍN-sekt"
+  },
+  {
+    "id": 856,
+    "category": "Animais",
+    "level": "B1",
+    "en": "Butterfly",
+    "pt": "Borboleta",
+    "pron": "BÂ-ter-flái"
+  },
+  {
+    "id": 857,
+    "category": "Animais",
+    "level": "B1",
+    "en": "Mosquito",
+    "pt": "Mosquito",
+    "pron": "mas-KÍI-tou"
+  },
+  {
+    "id": 858,
+    "category": "Animais",
+    "level": "B1",
+    "en": "Bee",
+    "pt": "Abelha",
+    "pron": "bíi"
+  },
+  {
+    "id": 859,
+    "category": "Animais",
+    "level": "B1",
+    "en": "Ant",
+    "pt": "Formiga",
+    "pron": "ént"
+  },
+  {
+    "id": 860,
+    "category": "Animais",
+    "level": "B1",
+    "en": "Spider",
+    "pt": "Aranha",
+    "pron": "SPÁI-der"
+  },
+  {
+    "id": 861,
+    "category": "Animais",
+    "level": "B1",
+    "en": "Feather",
+    "pt": "Pena",
+    "pron": "FÉ-dher"
+  },
+  {
+    "id": 862,
+    "category": "Animais",
+    "level": "B1",
+    "en": "Beak",
+    "pt": "Bico",
+    "pron": "bíik"
+  },
+  {
+    "id": 863,
+    "category": "Animais",
+    "level": "B1",
+    "en": "Paw",
+    "pt": "Pata",
+    "pron": "pó"
+  },
+  {
+    "id": 864,
+    "category": "Animais",
+    "level": "B1",
+    "en": "Tail",
+    "pt": "Cauda",
+    "pron": "têil"
+  },
+  {
+    "id": 865,
+    "category": "Animais",
+    "level": "B2",
+    "en": "Predator",
+    "pt": "Predador",
+    "pron": "PRÉ-da-ter"
+  },
+  {
+    "id": 866,
+    "category": "Animais",
+    "level": "B2",
+    "en": "Prey",
+    "pt": "Presa",
+    "pron": "prêi"
+  },
+  {
+    "id": 867,
+    "category": "Animais",
+    "level": "B2",
+    "en": "Mammal",
+    "pt": "Mamífero",
+    "pron": "MÉ-mal"
+  },
+  {
+    "id": 868,
+    "category": "Animais",
+    "level": "B2",
+    "en": "Reptile",
+    "pt": "Réptil",
+    "pron": "RÉP-táil"
+  },
+  {
+    "id": 869,
+    "category": "Animais",
+    "level": "B2",
+    "en": "Amphibian",
+    "pt": "Anfíbio",
+    "pron": "am-FÍ-bi-an"
+  },
+  {
+    "id": 870,
+    "category": "Comunicação",
+    "level": "A1",
+    "en": "Hello",
+    "pt": "Olá",
+    "pron": "ha-LÔU"
+  },
+  {
+    "id": 871,
+    "category": "Comunicação",
+    "level": "A1",
+    "en": "Hi",
+    "pt": "Oi",
+    "pron": "hái"
+  },
+  {
+    "id": 872,
+    "category": "Comunicação",
+    "level": "A1",
+    "en": "Goodbye",
+    "pt": "Adeus",
+    "pron": "gud-BÁI"
+  },
+  {
+    "id": 873,
+    "category": "Comunicação",
+    "level": "A1",
+    "en": "Please",
+    "pt": "Por favor",
+    "pron": "plíiz"
+  },
+  {
+    "id": 874,
+    "category": "Comunicação",
+    "level": "A1",
+    "en": "Thanks",
+    "pt": "Obrigado",
+    "pron": "thénks"
+  },
+  {
+    "id": 875,
+    "category": "Comunicação",
+    "level": "A1",
+    "en": "Sorry",
+    "pt": "Desculpe",
+    "pron": "SÁ-ri"
+  },
+  {
+    "id": 876,
+    "category": "Comunicação",
+    "level": "A1",
+    "en": "Yes",
+    "pt": "Sim",
+    "pron": "yés"
+  },
+  {
+    "id": 877,
+    "category": "Comunicação",
+    "level": "A1",
+    "en": "No",
+    "pt": "Não",
+    "pron": "nôu"
+  },
+  {
+    "id": 878,
+    "category": "Comunicação",
+    "level": "A1",
+    "en": "Maybe",
+    "pt": "Talvez",
+    "pron": "MÊI-bi"
+  },
+  {
+    "id": 879,
+    "category": "Comunicação",
+    "level": "A1",
+    "en": "Okay",
+    "pt": "Certo",
+    "pron": "ou-KÊI"
+  },
+  {
+    "id": 880,
+    "category": "Comunicação",
+    "level": "A1",
+    "en": "Message",
+    "pt": "Mensagem",
+    "pron": "MÉ-sidj"
+  },
+  {
+    "id": 881,
+    "category": "Comunicação",
+    "level": "A1",
+    "en": "Word",
+    "pt": "Palavra",
+    "pron": "uârd"
+  },
+  {
+    "id": 882,
+    "category": "Comunicação",
+    "level": "A1",
+    "en": "Language",
+    "pt": "Idioma",
+    "pron": "LÉN-guidj"
+  },
+  {
+    "id": 883,
+    "category": "Comunicação",
+    "level": "A2",
+    "en": "Conversation",
+    "pt": "Conversa",
+    "pron": "kan-ver-SÊI-shan"
+  },
+  {
+    "id": 884,
+    "category": "Comunicação",
+    "level": "A2",
+    "en": "Voice",
+    "pt": "Voz",
+    "pron": "vóis"
+  },
+  {
+    "id": 885,
+    "category": "Comunicação",
+    "level": "A2",
+    "en": "Call",
+    "pt": "Ligação",
+    "pron": "kól"
+  },
+  {
+    "id": 886,
+    "category": "Comunicação",
+    "level": "A2",
+    "en": "Letter",
+    "pt": "Carta",
+    "pron": "LÉ-ter"
+  },
+  {
+    "id": 887,
+    "category": "Comunicação",
+    "level": "A2",
+    "en": "Text message",
+    "pt": "Mensagem de texto",
+    "pron": "tékst MÉ-sidj"
+  },
+  {
+    "id": 888,
+    "category": "Comunicação",
+    "level": "A2",
+    "en": "News",
+    "pt": "Notícia",
+    "pron": "niúuz"
+  },
+  {
+    "id": 889,
+    "category": "Comunicação",
+    "level": "A2",
+    "en": "Information",
+    "pt": "Informação",
+    "pron": "in-fer-MÊI-shan"
+  },
+  {
+    "id": 890,
+    "category": "Comunicação",
+    "level": "A2",
+    "en": "Opinion",
+    "pt": "Opinião",
+    "pron": "a-PÍ-ni-an"
+  },
+  {
+    "id": 891,
+    "category": "Comunicação",
+    "level": "A2",
+    "en": "Story",
+    "pt": "História",
+    "pron": "STÓ-ri"
+  },
+  {
+    "id": 892,
+    "category": "Comunicação",
+    "level": "A2",
+    "en": "Advice",
+    "pt": "Conselho",
+    "pron": "ad-VÁIS"
+  },
+  {
+    "id": 893,
+    "category": "Comunicação",
+    "level": "A2",
+    "en": "Invitation",
+    "pt": "Convite",
+    "pron": "in-va-TÊI-shan"
+  },
+  {
+    "id": 894,
+    "category": "Comunicação",
+    "level": "A2",
+    "en": "Joke",
+    "pt": "Piada",
+    "pron": "djôuk"
+  },
+  {
+    "id": 895,
+    "category": "Comunicação",
+    "level": "B1",
+    "en": "Discussion",
+    "pt": "Discussão",
+    "pron": "dis-KÂ-shan"
+  },
+  {
+    "id": 896,
+    "category": "Comunicação",
+    "level": "B1",
+    "en": "Debate",
+    "pt": "Debate",
+    "pron": "di-BÊIT"
+  },
+  {
+    "id": 897,
+    "category": "Comunicação",
+    "level": "B1",
+    "en": "Announcement",
+    "pt": "Anúncio",
+    "pron": "a-NÁUNS-mant"
+  },
+  {
+    "id": 898,
+    "category": "Comunicação",
+    "level": "B1",
+    "en": "Agreement",
+    "pt": "Acordo",
+    "pron": "a-GRÍI-mant"
+  },
+  {
+    "id": 899,
+    "category": "Comunicação",
+    "level": "B1",
+    "en": "Disagreement",
+    "pt": "Desacordo",
+    "pron": "dis-a-GRÍI-mant"
+  },
+  {
+    "id": 900,
+    "category": "Comunicação",
+    "level": "B1",
+    "en": "Misunderstanding",
+    "pt": "Mal-entendido",
+    "pron": "mis-ân-der-STÉN-ding"
+  },
+  {
+    "id": 901,
+    "category": "Comunicação",
+    "level": "B1",
+    "en": "Clarification",
+    "pt": "Esclarecimento",
+    "pron": "klé-ra-fi-KÊI-shan"
+  },
+  {
+    "id": 902,
+    "category": "Comunicação",
+    "level": "B1",
+    "en": "Statement",
+    "pt": "Declaração",
+    "pron": "STÊIT-mant"
+  },
+  {
+    "id": 903,
+    "category": "Comunicação",
+    "level": "B1",
+    "en": "Request",
+    "pt": "Solicitação",
+    "pron": "ri-KUÉST"
+  },
+  {
+    "id": 904,
+    "category": "Comunicação",
+    "level": "B1",
+    "en": "Complaint",
+    "pt": "Reclamação",
+    "pron": "kam-PLÊINT"
+  },
+  {
+    "id": 905,
+    "category": "Comunicação",
+    "level": "B2",
+    "en": "Nuance",
+    "pt": "Nuance",
+    "pron": "NÚU-ans"
+  },
+  {
+    "id": 906,
+    "category": "Comunicação",
+    "level": "B2",
+    "en": "Implication",
+    "pt": "Implicação",
+    "pron": "im-pli-KÊI-shan"
+  },
+  {
+    "id": 907,
+    "category": "Comunicação",
+    "level": "B2",
+    "en": "Persuasion",
+    "pt": "Persuasão",
+    "pron": "per-SUÊI-jan"
+  },
+  {
+    "id": 908,
+    "category": "Comunicação",
+    "level": "B2",
+    "en": "Articulate",
+    "pt": "Expressar com clareza",
+    "pron": "ar-TÍ-kiu-lêit"
+  },
+  {
+    "id": 909,
+    "category": "Comunicação",
+    "level": "B2",
+    "en": "Assertive",
+    "pt": "Assertivo",
+    "pron": "a-SÂR-tiv"
+  },
+  {
+    "id": 910,
+    "category": "Comunicação",
+    "level": "B2",
+    "en": "Eloquent",
+    "pt": "Eloquente",
+    "pron": "É-la-kuant"
+  },
+  {
+    "id": 911,
+    "category": "Comunicação",
+    "level": "B2",
+    "en": "Ambiguous",
+    "pt": "Ambíguo",
+    "pron": "am-BÍ-guiu-as"
+  },
+  {
+    "id": 912,
+    "category": "Verbos e ações",
+    "level": "A1",
+    "en": "Be",
+    "pt": "Ser ou estar",
+    "pron": "bíi"
+  },
+  {
+    "id": 913,
+    "category": "Verbos e ações",
+    "level": "A1",
+    "en": "Have",
+    "pt": "Ter",
+    "pron": "hév"
+  },
+  {
+    "id": 914,
+    "category": "Verbos e ações",
+    "level": "A1",
+    "en": "Do",
+    "pt": "Fazer",
+    "pron": "dúu"
+  },
+  {
+    "id": 915,
+    "category": "Verbos e ações",
+    "level": "A1",
+    "en": "Make",
+    "pt": "Fazer ou criar",
+    "pron": "mêik"
+  },
+  {
+    "id": 916,
+    "category": "Verbos e ações",
+    "level": "A1",
+    "en": "Go",
+    "pt": "Ir",
+    "pron": "gôu"
+  },
+  {
+    "id": 917,
+    "category": "Verbos e ações",
+    "level": "A1",
+    "en": "Come",
+    "pt": "Vir",
+    "pron": "kâm"
+  },
+  {
+    "id": 918,
+    "category": "Verbos e ações",
+    "level": "A1",
+    "en": "See",
+    "pt": "Ver",
+    "pron": "síi"
+  },
+  {
+    "id": 919,
+    "category": "Verbos e ações",
+    "level": "A1",
+    "en": "Look",
+    "pt": "Olhar",
+    "pron": "luk"
+  },
+  {
+    "id": 920,
+    "category": "Verbos e ações",
+    "level": "A1",
+    "en": "Hear",
+    "pt": "Ouvir",
+    "pron": "hír"
+  },
+  {
+    "id": 921,
+    "category": "Verbos e ações",
+    "level": "A1",
+    "en": "Listen",
+    "pt": "Escutar",
+    "pron": "LÍ-san"
+  },
+  {
+    "id": 922,
+    "category": "Verbos e ações",
+    "level": "A1",
+    "en": "Eat",
+    "pt": "Comer",
+    "pron": "íit"
+  },
+  {
+    "id": 923,
+    "category": "Verbos e ações",
+    "level": "A1",
+    "en": "Drink",
+    "pt": "Beber",
+    "pron": "drink"
+  },
+  {
+    "id": 924,
+    "category": "Verbos e ações",
+    "level": "A1",
+    "en": "Sleep",
+    "pt": "Dormir",
+    "pron": "slíip"
+  },
+  {
+    "id": 925,
+    "category": "Verbos e ações",
+    "level": "A1",
+    "en": "Read",
+    "pt": "Ler",
+    "pron": "ríid"
+  },
+  {
+    "id": 926,
+    "category": "Verbos e ações",
+    "level": "A1",
+    "en": "Write",
+    "pt": "Escrever",
+    "pron": "ráit"
+  },
+  {
+    "id": 927,
+    "category": "Verbos e ações",
+    "level": "A1",
+    "en": "Speak",
+    "pt": "Falar",
+    "pron": "spíik"
+  },
+  {
+    "id": 928,
+    "category": "Verbos e ações",
+    "level": "A1",
+    "en": "Buy",
+    "pt": "Comprar",
+    "pron": "bái"
+  },
+  {
+    "id": 929,
+    "category": "Verbos e ações",
+    "level": "A1",
+    "en": "Sell",
+    "pt": "Vender",
+    "pron": "sél"
+  },
+  {
+    "id": 930,
+    "category": "Verbos e ações",
+    "level": "A1",
+    "en": "Give",
+    "pt": "Dar",
+    "pron": "guiv"
+  },
+  {
+    "id": 931,
+    "category": "Verbos e ações",
+    "level": "A1",
+    "en": "Take",
+    "pt": "Pegar",
+    "pron": "têik"
+  },
+  {
+    "id": 932,
+    "category": "Verbos e ações",
+    "level": "A1",
+    "en": "Open",
+    "pt": "Abrir",
+    "pron": "ÔU-pan"
+  },
+  {
+    "id": 933,
+    "category": "Verbos e ações",
+    "level": "A1",
+    "en": "Close",
+    "pt": "Fechar",
+    "pron": "klôuz"
+  },
+  {
+    "id": 934,
+    "category": "Verbos e ações",
+    "level": "A2",
+    "en": "Understand",
+    "pt": "Entender",
+    "pron": "ân-der-STÉND"
+  },
+  {
+    "id": 935,
+    "category": "Verbos e ações",
+    "level": "A2",
+    "en": "Remember",
+    "pt": "Lembrar",
+    "pron": "ri-MÉM-ber"
+  },
+  {
+    "id": 936,
+    "category": "Verbos e ações",
+    "level": "A2",
+    "en": "Forget",
+    "pt": "Esquecer",
+    "pron": "fer-GÉT"
+  },
+  {
+    "id": 937,
+    "category": "Verbos e ações",
+    "level": "A2",
+    "en": "Choose",
+    "pt": "Escolher",
+    "pron": "tchúuz"
+  },
+  {
+    "id": 938,
+    "category": "Verbos e ações",
+    "level": "A2",
+    "en": "Decide",
+    "pt": "Decidir",
+    "pron": "di-SÁID"
+  },
+  {
+    "id": 939,
+    "category": "Verbos e ações",
+    "level": "A2",
+    "en": "Wait",
+    "pt": "Esperar",
+    "pron": "uêit"
+  },
+  {
+    "id": 940,
+    "category": "Verbos e ações",
+    "level": "A2",
+    "en": "Need",
+    "pt": "Precisar",
+    "pron": "níid"
+  },
+  {
+    "id": 941,
+    "category": "Verbos e ações",
+    "level": "A2",
+    "en": "Want",
+    "pt": "Querer",
+    "pron": "uánt"
+  },
+  {
+    "id": 942,
+    "category": "Verbos e ações",
+    "level": "A2",
+    "en": "Help",
+    "pt": "Ajudar",
+    "pron": "hélp"
+  },
+  {
+    "id": 943,
+    "category": "Verbos e ações",
+    "level": "A2",
+    "en": "Find",
+    "pt": "Encontrar",
+    "pron": "fáind"
+  },
+  {
+    "id": 944,
+    "category": "Verbos e ações",
+    "level": "A2",
+    "en": "Lose",
+    "pt": "Perder",
+    "pron": "lúuz"
+  },
+  {
+    "id": 945,
+    "category": "Verbos e ações",
+    "level": "A2",
+    "en": "Bring",
+    "pt": "Trazer",
+    "pron": "bring"
+  },
+  {
+    "id": 946,
+    "category": "Verbos e ações",
+    "level": "A2",
+    "en": "Leave",
+    "pt": "Sair ou deixar",
+    "pron": "líiv"
+  },
+  {
+    "id": 947,
+    "category": "Verbos e ações",
+    "level": "A2",
+    "en": "Arrive",
+    "pt": "Chegar",
+    "pron": "a-RÁIV"
+  },
+  {
+    "id": 948,
+    "category": "Verbos e ações",
+    "level": "B1",
+    "en": "Improve",
+    "pt": "Melhorar",
+    "pron": "im-PRÚUV"
+  },
+  {
+    "id": 949,
+    "category": "Verbos e ações",
+    "level": "B1",
+    "en": "Achieve",
+    "pt": "Alcançar",
+    "pron": "a-TCHÍIV"
+  },
+  {
+    "id": 950,
+    "category": "Verbos e ações",
+    "level": "B1",
+    "en": "Avoid",
+    "pt": "Evitar",
+    "pron": "a-VÓID"
+  },
+  {
+    "id": 951,
+    "category": "Verbos e ações",
+    "level": "B1",
+    "en": "Suggest",
+    "pt": "Sugerir",
+    "pron": "sag-DJÉST"
+  },
+  {
+    "id": 952,
+    "category": "Verbos e ações",
+    "level": "B1",
+    "en": "Manage",
+    "pt": "Gerenciar ou conseguir",
+    "pron": "MÉ-nidj"
+  },
+  {
+    "id": 953,
+    "category": "Verbos e ações",
+    "level": "B1",
+    "en": "Encourage",
+    "pt": "Incentivar",
+    "pron": "en-KÂ-ridj"
+  },
+  {
+    "id": 954,
+    "category": "Verbos e ações",
+    "level": "B1",
+    "en": "Realize",
+    "pt": "Perceber",
+    "pron": "RÍI-a-láiz"
+  },
+  {
+    "id": 955,
+    "category": "Verbos e ações",
+    "level": "B2",
+    "en": "Overcome",
+    "pt": "Superar",
+    "pron": "ou-ver-KÂM"
+  },
+  {
+    "id": 956,
+    "category": "Verbos e ações",
+    "level": "B2",
+    "en": "Enhance",
+    "pt": "Aprimorar",
+    "pron": "en-HÉNS"
+  },
+  {
+    "id": 957,
+    "category": "Verbos e ações",
+    "level": "B2",
+    "en": "Maintain",
+    "pt": "Manter",
+    "pron": "mêin-TÊIN"
+  },
+  {
+    "id": 958,
+    "category": "Verbos e ações",
+    "level": "B2",
+    "en": "Anticipate",
+    "pt": "Antecipar",
+    "pron": "an-TÍ-sa-pêit"
+  },
+  {
+    "id": 959,
+    "category": "Verbos e ações",
+    "level": "B2",
+    "en": "Evaluate",
+    "pt": "Avaliar",
+    "pron": "i-VÉ-liu-êit"
+  },
+  {
+    "id": 960,
+    "category": "Expressões",
+    "level": "A1",
+    "en": "Good morning",
+    "pt": "Bom dia",
+    "pron": "gud MÓR-ning"
+  },
+  {
+    "id": 961,
+    "category": "Expressões",
+    "level": "A1",
+    "en": "Good afternoon",
+    "pt": "Boa tarde",
+    "pron": "gud éf-ter-NÚUN"
+  },
+  {
+    "id": 962,
+    "category": "Expressões",
+    "level": "A1",
+    "en": "Good evening",
+    "pt": "Boa noite (cumprimento)",
+    "pron": "gud ÍI-vning"
+  },
+  {
+    "id": 963,
+    "category": "Expressões",
+    "level": "A1",
+    "en": "Good night",
+    "pt": "Boa noite (despedida)",
+    "pron": "gud náit"
+  },
+  {
+    "id": 964,
+    "category": "Expressões",
+    "level": "A1",
+    "en": "How are you?",
+    "pt": "Como você está?",
+    "pron": "háu ar yúu"
+  },
+  {
+    "id": 965,
+    "category": "Expressões",
+    "level": "A1",
+    "en": "Nice to meet you",
+    "pt": "Prazer em conhecer você",
+    "pron": "náis tu míit yúu"
+  },
+  {
+    "id": 966,
+    "category": "Expressões",
+    "level": "A1",
+    "en": "Thank you",
+    "pt": "Obrigado",
+    "pron": "thénk yúu"
+  },
+  {
+    "id": 967,
+    "category": "Expressões",
+    "level": "A1",
+    "en": "You're welcome",
+    "pt": "De nada",
+    "pron": "yur UÉL-kam"
+  },
+  {
+    "id": 968,
+    "category": "Expressões",
+    "level": "A1",
+    "en": "See you later",
+    "pt": "Até mais",
+    "pron": "síi yúu LÊI-ter"
+  },
+  {
+    "id": 969,
+    "category": "Expressões",
+    "level": "A1",
+    "en": "Excuse me",
+    "pt": "Com licença",
+    "pron": "eks-KIÚUZ míi"
+  },
+  {
+    "id": 970,
+    "category": "Expressões",
+    "level": "A1",
+    "en": "I don't know",
+    "pt": "Não sei",
+    "pron": "ái dount nôu"
+  },
+  {
+    "id": 971,
+    "category": "Expressões",
+    "level": "A1",
+    "en": "No problem",
+    "pt": "Sem problema",
+    "pron": "nôu PRÁ-blam"
+  },
+  {
+    "id": 972,
+    "category": "Expressões",
+    "level": "A2",
+    "en": "Of course",
+    "pt": "Claro",
+    "pron": "av kórs"
+  },
+  {
+    "id": 973,
+    "category": "Expressões",
+    "level": "A2",
+    "en": "Take care",
+    "pt": "Se cuide",
+    "pron": "têik kér"
+  },
+  {
+    "id": 974,
+    "category": "Expressões",
+    "level": "A2",
+    "en": "Never mind",
+    "pt": "Deixa pra lá",
+    "pron": "NÉ-ver máind"
+  },
+  {
+    "id": 975,
+    "category": "Expressões",
+    "level": "A2",
+    "en": "Just a moment",
+    "pt": "Só um momento",
+    "pron": "djâst a MÔU-mant"
+  },
+  {
+    "id": 976,
+    "category": "Expressões",
+    "level": "A2",
+    "en": "I'm not sure",
+    "pt": "Não tenho certeza",
+    "pron": "áim nát shúr"
+  },
+  {
+    "id": 977,
+    "category": "Expressões",
+    "level": "A2",
+    "en": "Sounds good",
+    "pt": "Parece bom",
+    "pron": "sáundz gud"
+  },
+  {
+    "id": 978,
+    "category": "Expressões",
+    "level": "A2",
+    "en": "By the way",
+    "pt": "A propósito",
+    "pron": "bái dha uêi"
+  },
+  {
+    "id": 979,
+    "category": "Expressões",
+    "level": "A2",
+    "en": "It depends",
+    "pt": "Depende",
+    "pron": "it di-PÉNDZ"
+  },
+  {
+    "id": 980,
+    "category": "Expressões",
+    "level": "A2",
+    "en": "Have a good day",
+    "pt": "Tenha um bom dia",
+    "pron": "hév a gud dêi"
+  },
+  {
+    "id": 981,
+    "category": "Expressões",
+    "level": "A2",
+    "en": "Long time no see",
+    "pt": "Quanto tempo!",
+    "pron": "lóng táim nôu síi"
+  },
+  {
+    "id": 982,
+    "category": "Expressões",
+    "level": "A2",
+    "en": "That's great",
+    "pt": "Que ótimo",
+    "pron": "dhéts grêit"
+  },
+  {
+    "id": 983,
+    "category": "Expressões",
+    "level": "B1",
+    "en": "It's up to you",
+    "pt": "Você decide",
+    "pron": "its âp tu yúu"
+  },
+  {
+    "id": 984,
+    "category": "Expressões",
+    "level": "B1",
+    "en": "I'm down",
+    "pt": "Eu topo",
+    "pron": "áim dáun"
+  },
+  {
+    "id": 985,
+    "category": "Expressões",
+    "level": "B1",
+    "en": "Hang out",
+    "pt": "Passar tempo juntos",
+    "pron": "héng áut"
+  },
+  {
+    "id": 986,
+    "category": "Expressões",
+    "level": "B1",
+    "en": "Figure out",
+    "pt": "Descobrir ou entender",
+    "pron": "FÍ-guer áut"
+  },
+  {
+    "id": 987,
+    "category": "Expressões",
+    "level": "B1",
+    "en": "Run into",
+    "pt": "Encontrar por acaso",
+    "pron": "rân ÍN-tu"
+  },
+  {
+    "id": 988,
+    "category": "Expressões",
+    "level": "B1",
+    "en": "Give up",
+    "pt": "Desistir",
+    "pron": "guiv âp"
+  },
+  {
+    "id": 989,
+    "category": "Expressões",
+    "level": "B1",
+    "en": "Keep in touch",
+    "pt": "Manter contato",
+    "pron": "kíip in tâtch"
+  },
+  {
+    "id": 990,
+    "category": "Expressões",
+    "level": "B1",
+    "en": "Make up your mind",
+    "pt": "Tomar uma decisão",
+    "pron": "mêik âp yur máind"
+  },
+  {
+    "id": 991,
+    "category": "Expressões",
+    "level": "B1",
+    "en": "Take your time",
+    "pt": "Vá com calma",
+    "pron": "têik yur táim"
+  },
+  {
+    "id": 992,
+    "category": "Expressões",
+    "level": "B1",
+    "en": "On my way",
+    "pt": "A caminho",
+    "pron": "ón mái uêi"
+  },
+  {
+    "id": 993,
+    "category": "Expressões",
+    "level": "B2",
+    "en": "A piece of cake",
+    "pt": "Muito fácil",
+    "pron": "a píis av kêik"
+  },
+  {
+    "id": 994,
+    "category": "Expressões",
+    "level": "B2",
+    "en": "Break the ice",
+    "pt": "Quebrar o gelo",
+    "pron": "brêik dhi áis"
+  },
+  {
+    "id": 995,
+    "category": "Expressões",
+    "level": "B2",
+    "en": "Under the weather",
+    "pt": "Indisposto",
+    "pron": "ÂN-der dha UÉ-dher"
+  },
+  {
+    "id": 996,
+    "category": "Expressões",
+    "level": "B2",
+    "en": "Go the extra mile",
+    "pt": "Ir além do esperado",
+    "pron": "gôu dhi ÉKS-tra máil"
+  },
+  {
+    "id": 997,
+    "category": "Expressões",
+    "level": "B2",
+    "en": "Once in a blue moon",
+    "pt": "Raramente",
+    "pron": "uâns in a blúu múun"
+  },
+  {
+    "id": 998,
+    "category": "Expressões",
+    "level": "B2",
+    "en": "Get the hang of it",
+    "pt": "Pegar o jeito",
+    "pron": "guét dha héng av it"
+  },
+  {
+    "id": 999,
+    "category": "Expressões",
+    "level": "B2",
+    "en": "The ball is in your court",
+    "pt": "Agora depende de você",
+    "pron": "dha ból iz in yur kórt"
+  },
+  {
+    "id": 1000,
+    "category": "Expressões",
+    "level": "B2",
+    "en": "Keep an eye on",
+    "pt": "Ficar de olho em",
+    "pron": "kíip an ái ón"
+  }
+]

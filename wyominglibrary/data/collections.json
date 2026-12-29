@@ -1,0 +1,178 @@
+[
+  {
+    "title": "A Classic American Home",
+    "category": "Cotidiano",
+    "description": "Observe os elementos externos de uma casa tipicamente americana.",
+    "symbol": "HOME",
+    "kind": "series",
+    "wordIds": [
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140
+    ],
+    "images": [
+      "assets/images/classic-american-home.jpeg"
+    ]
+  },
+  {
+    "title": "The Art of Woodworking",
+    "category": "Ferramentas",
+    "description": "Aprenda as ferramentas, materiais e ações de uma oficina de marcenaria.",
+    "symbol": "WOODWORKING",
+    "kind": "series",
+    "wordIds": [
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ],
+    "images": [
+      "assets/images/woodworking-1.jpeg",
+      "assets/images/woodworking-2.jpeg"
+    ]
+  },
+  {
+    "title": "Into the Wild",
+    "category": "Natureza",
+    "description": "Explore o vocabulário de camping, trilhas e equipamentos ao ar livre.",
+    "symbol": "OUTDOORS",
+    "kind": "series",
+    "wordIds": [
+      161,
+      162,
+      16,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170
+    ],
+    "images": [
+      "assets/images/into-the-wild-1.jpeg",
+      "assets/images/into-the-wild-2.jpeg"
+    ]
+  },
+  {
+    "title": "A Roadside Stop",
+    "category": "Viagem",
+    "description": "Vocabulário de uma parada durante uma viagem de carro.",
+    "symbol": "ROAD TRIP",
+    "kind": "series",
+    "wordIds": [
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177
+    ],
+    "images": [
+      "assets/images/roadside-stop.jpeg"
+    ]
+  },
+  {
+    "title": "Beyond the Golden Gate",
+    "category": "Natureza",
+    "description": "Identifique elementos da paisagem e da ponte Golden Gate em São Francisco.",
+    "symbol": "LANDMARKS",
+    "kind": "series",
+    "wordIds": [
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      20
+    ],
+    "images": [
+      "assets/images/golden-gate.jpeg"
+    ]
+  },
+  {
+    "title": "Inside the House",
+    "category": "Cotidiano",
+    "description": "Objetos e espaços que encontramos em casa.",
+    "symbol": "HOME",
+    "kind": "general"
+  },
+  {
+    "title": "At the Table",
+    "category": "Alimentação",
+    "description": "O vocabulário da cozinha e das refeições.",
+    "symbol": "FOOD",
+    "kind": "general"
+  },
+  {
+    "title": "Ready for Takeoff",
+    "category": "Viagem",
+    "description": "O inglês que você precisa no aeroporto e em viagens.",
+    "symbol": "TRAVEL",
+    "kind": "general"
+  },
+  {
+    "title": "The Workshop",
+    "category": "Ferramentas",
+    "description": "Ferramentas e materiais de uma oficina.",
+    "symbol": "TOOLS",
+    "kind": "general"
+  },
+  {
+    "title": "Around Town",
+    "category": "Cidade",
+    "description": "Ruas, espaços urbanos e pontos de referência.",
+    "symbol": "CITY",
+    "kind": "general"
+  },
+  {
+    "title": "On the Run",
+    "category": "Esportes",
+    "description": "Palavras úteis para corredores e esportistas.",
+    "symbol": "SPORT",
+    "kind": "general"
+  },
+  {
+    "title": "The Digital World",
+    "category": "Tecnologia",
+    "description": "Tecnologia e dispositivos do dia a dia.",
+    "symbol": "TECH",
+    "kind": "general"
+  }
+]
