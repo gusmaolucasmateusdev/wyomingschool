@@ -6,12 +6,12 @@
   <link rel="icon" type="image/png" href="assets/logo-symbol.png"><link rel="apple-touch-icon" href="assets/logo-symbol.png">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="global-account.css">
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="global-account.css?v=61">
 </head>
 <body class="global-account enrollment-page">
   <header class="auth-header">
     <a class="brand" href="index.html" aria-label="Wyoming School Global, início"><img src="assets/logo-transparent.png" alt="Wyoming School" class="brand-logo"></a>
-    <div class="account-header-actions"><a class="auth-back" href="index.html">Site<span aria-hidden="true"></span></a><button id="logout" class="account-outline" type="button">Sair da conta</button></div>
+    <div class="account-header-actions"><a class="auth-back" href="index.html">Site <span aria-hidden="true">↗</span></a><button id="logout" class="account-outline" type="button">Sair da conta</button></div>
   </header>
   <main class="enrollment-main">
     <section class="account-intro">
@@ -21,7 +21,7 @@
         <p id="greeting">Preparando sua conta…</p>
       </div>
       <div class="account-intro-actions">
-        <a id="dashboard-link" href="aluno.html" class="account-primary" hidden>Área do aluno<span aria-hidden="true"></span></a>
+        <a id="dashboard-link" href="aluno.html" class="account-primary" hidden>Área do aluno <span aria-hidden="true">↗</span></a>
         <button id="refresh" type="button" class="account-outline">Atualizar situação <span aria-hidden="true">↻</span></button>
       </div>
     </section>
@@ -43,14 +43,14 @@
       </section>
       <div class="enrollment-layout">
         <section class="account-catalog">
-          <div class="account-section-heading"><h2>Idiomas e planos</h2><p>Escolha um curso individual ou o combo de idiomas.</p></div>
+          <div class="account-section-heading"><h2>Idiomas e planos</h2><p>Escolha um curso individual disponível ou o combo completo, com os próximos idiomas incluídos quando lançados.</p></div>
           <div id="enrollment-language-list" class="enrollment-language-list" aria-label="Idiomas cadastrados"></div>
           <div id="offers" class="offer-list"></div>
           <p id="offers-empty" class="account-empty" hidden>As matrículas ainda não estão abertas. Acompanhe a disponibilidade dos idiomas e volte em breve.</p>
           <section id="confirm-panel" class="account-panel confirm-panel" aria-labelledby="confirm-title" hidden>
             <p class="eyebrow dark"><span></span>CONFIRMAR ESCOLHA</p><h3 id="confirm-title"></h3>
             <p id="confirm-description"></p><strong id="confirm-price" class="account-price"></strong>
-            <p>Ao confirmar, uma matrícula pendente será criada. O acesso só será liberado após a confirmação do pagamento pela escola.</p>
+            <p>Ao confirmar, uma matrícula pendente será criada pelo valor confirmado. O acesso só será liberado após a confirmação do pagamento pela escola.</p>
             <div class="confirm-actions"><button id="confirm-create" class="account-primary" type="button">Criar matrícula</button><button id="cancel-selection" class="account-outline" type="button">Cancelar</button></div>
           </section>
         </section>
@@ -68,7 +68,7 @@
               <h3>Pagamento via Pix</h3><p>Confira o valor e o beneficiário no aplicativo do seu banco. Se houver divergência, não pague.</p>
               <label for="pix">Chave Pix · e-mail</label><div class="pix-copy-row"><input id="pix" readonly><button id="copy-pix" type="button" class="account-outline">Copiar</button></div>
               <dl><div><dt>Beneficiário</dt><dd id="pix-recipient"></dd></div><div><dt>Banco</dt><dd id="pix-bank"></dd></div></dl>
-              <a id="whatsapp" class="account-primary" target="_blank" rel="noopener noreferrer">Enviar comprovante pelo WhatsApp <span aria-hidden="true"></span></a>
+              <a id="whatsapp" class="account-primary" target="_blank" rel="noopener noreferrer">Enviar comprovante pelo WhatsApp <span aria-hidden="true">↗</span></a>
               <p class="account-muted">Anexe o comprovante manualmente na conversa. A equipe verificará o recebimento antes de aprovar a matrícula.</p>
             </div>
           </section>
@@ -78,6 +78,6 @@
   </main>
   <footer class="auth-footer"><span>WYOMING SCHOOL GLOBAL</span><span>LANGUAGES FOR REAL LIFE.</span></footer>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script><script src="supabase.js" defer></script>
-  <script src="global-account.js" defer></script><script src="global-payment.js" defer></script><script src="matricula.js" defer></script>
+  <script src="global-account.js?v=61" defer></script><script src="global-payment.js" defer></script><script src="matricula.js?v=61" defer></script>
 </body>
 </html>
