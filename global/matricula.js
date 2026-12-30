@@ -4,7 +4,8 @@
   "use strict";
   const A=window.WyomingAccount,$=id=>document.getElementById(id);
   const paymentConfig=window.WyomingPayment||{enabled:false};
-  let state=null,busy=false,selectedPlan=null,selectedPayment=null;
+  let state=null,busy=false,selectedPlan=null,selectedAmount=null,selectedPayment=null;
+  let offerTimer=null,offerRefreshBusy=false;
 
   function notice(text,error=false){
     const el=$("message");el.textContent=text;el.className="account-notice"+(error?" error":"");el.hidden=!text;
@@ -19,7 +20,7 @@
     document.querySelectorAll("#offers button[data-plan-id]").forEach(button=>button.disabled=value||button.dataset.unavailable==="true");
   }
   function clearSelection(){
-    selectedPlan=null;$("confirm-panel").hidden=true;
+    selectedPlan=null;selectedAmount=null;$("confirm-panel").hidden=true;
   }
   function clearPayment(){
     selectedPayment=null;$("payment-panel").hidden=true;$("payment-details").hidden=true;$("payment-disabled").hidden=true;
@@ -59,6 +60,8 @@
     if(own.some(row=>row.status==="pending"))return "Matrícula pendente";
     if(own.some(row=>row.status==="blocked"))return "Matrícula bloqueada";
     if(plan.plan_type==="single"&&plan.languages.some(l=>state.languages.some(x=>x.language_id===l.id&&x.has_access===true)))return "Já incluído no seu acesso";
+    if(state.catalogStale)return "Atualize a situação";
+    if(A.offerPriceState(plan).syncing)return "Aguarde a atualização do valor";
     if(!A.paymentReady(paymentConfig))return "Matrículas em breve";
     if(!profileComplete(state.profile))return "Complete seus dados";
     return null;
@@ -66,7 +69,11 @@
   function renderOffers(){
     const host=$("offers");host.replaceChildren();
     $("offers-empty").hidden=state.catalog.offers.length>0;
-    state.catalog.offers.forEach(plan=>{
+    const ordered=[...state.catalog.offers].sort((a,b)=>{
+      const featured=p=>p.code==="combo"&&Boolean(A.offerPriceState(p).promotion)?1:0;
+      return featured(b)-featured(a);
+    });
+    ordered.forEach(plan=>{
       const card=A.node("article","offer-card"+(plan.plan_type==="all_access"?" combo-offer":""));
       const info=A.node("div","offer-info");
       info.append(A.node("p","offer-kind",plan.plan_type==="single"?"Curso individual":plan.plan_type==="all_access"?"Combo completo":"Pacote de idiomas"));
@@ -75,8 +82,17 @@
       const scope=plan.languages.map(l=>l.name+(l.status==="coming_soon"?" (em breve)":"")).join(", ");
       if(scope)info.append(A.node("p","offer-scope",scope));
       if(plan.includes_future_languages)info.append(A.node("p","offer-benefit","Inclui futuros idiomas."));
+      const price=A.offerPriceState(plan);
       const aside=A.node("div","offer-price");
-      aside.append(A.node("strong","",A.money(plan.amount_cents,plan.currency)),A.node("small","","Pagamento único"));
+      if(price.promotion&&!state.catalogStale&&A.paymentReady(paymentConfig)){
+        const promo=price.promotion;
+        info.append(A.node("p","offer-promotion-tag",promo.discountPercent+"% OFF"));
+        info.append(A.node("p","offer-promotion-terms","Até "+A.promotionDeadline(promo.endsAt)+". Depois, "+A.money(promo.regularAmountCents)+"."));
+        aside.append(A.node("s","offer-regular-price",A.money(promo.regularAmountCents)));
+      }else if(price.syncing){
+        info.append(A.node("p","offer-promotion-terms","Oferta encerrada. Aguarde a confirmação do preço atualizado."));
+      }
+      aside.append(A.node("strong","",A.money(price.amountCents,plan.currency)),A.node("small","","Pagamento único"));
       const reason=offerBlockReason(plan);
       const button=makeButton(reason||"Selecionar plano","account-primary",()=>selectOffer(plan.id));
       button.dataset.planId=plan.id;
@@ -110,16 +126,64 @@
     $("dashboard-link").hidden=false; // A área de idiomas é acessível a todos os alunos autenticados; o conteúdo continua protegido.
     $("account-content").hidden=false;
     showProfile(!profileComplete(state.profile));
-    renderLanguages();renderOffers();renderEnrollments();
+    renderLanguages();renderOffers();renderEnrollments();scheduleOfferRefresh();
   }
+  // Atualiza apenas o catálogo (sem apagar um pagamento pendente ou formulário).
+  // A seleção antiga é descartada se o valor mudar, jamais confirmada automaticamente.
+  function invalidateQuoteIfChanged(){
+    if(!selectedPlan||!state)return;
+    const plan=state.catalog.offers.find(p=>p.id===selectedPlan);
+    const current=plan?A.offerPriceState(plan):null;
+    if(!current||current.syncing||current.amountCents!==selectedAmount){
+      clearSelection();
+      notice("O valor do plano mudou. Confira o preço atualizado e selecione novamente.",true);
+    }
+  }
+  function scheduleOfferRefresh(){
+    window.clearTimeout(offerTimer);
+    if(!state)return;
+    const deadlines=state.catalog.offers.map(p=>Date.parse(p.promotion_ends_at||"")).filter(Number.isFinite);
+    if(!deadlines.length)return;
+    const future=deadlines.filter(end=>end>Date.now());
+    const delay=future.length?Math.min(60000,Math.max(1,Math.min(...future)-Date.now())):30000;
+    offerTimer=window.setTimeout(refreshOfferCatalog,delay);
+  }
+  async function refreshOfferCatalog(){
+    window.clearTimeout(offerTimer);
+    if(!state)return;
+    if(busy||offerRefreshBusy){
+      offerTimer=window.setTimeout(refreshOfferCatalog,5000);return;
+    }
+    const originalState=state;
+    offerRefreshBusy=true;
+    invalidateQuoteIfChanged();renderOffers();
+    try{
+      const catalog=await A.catalog();
+      if(state===originalState&&!busy){
+        state.catalog=catalog;state.catalogStale=false;invalidateQuoteIfChanged();renderLanguages();renderOffers();
+      }
+    }catch(error){
+      // O servidor ainda valida o preço. Não reabre uma promoção localmente vencida.
+      if(state===originalState&&!busy){
+        state.catalogStale=true;clearSelection();renderOffers();
+        notice("Não foi possível atualizar as ofertas. Use Atualizar situação antes de contratar.",true);
+      }
+    }finally{
+      offerRefreshBusy=false;scheduleOfferRefresh();
+    }
+  }
+  document.addEventListener("visibilitychange",()=>{
+    if(!document.hidden&&state&&state.catalog.offers.some(p=>p.promotion_ends_at))refreshOfferCatalog();
+  });
   function selectOffer(planId){
     if(busy||!state)return;
     const plan=state.catalog.offers.find(p=>p.id===planId);
     if(!plan||offerBlockReason(plan))return;
-    clearPayment();selectedPlan=plan.id;
+    const price=A.offerPriceState(plan);
+    clearPayment();selectedPlan=plan.id;selectedAmount=price.amountCents;
     $("confirm-title").textContent=plan.name;
-    $("confirm-description").textContent=plan.includes_future_languages?"Acesso aos idiomas atuais do combo e aos futuros idiomas quando lançados.":"Acesso ao plano selecionado.";
-    $("confirm-price").textContent=A.money(plan.amount_cents,plan.currency);
+    $("confirm-description").textContent=(plan.includes_future_languages?"Acesso aos idiomas atuais do combo e aos futuros idiomas quando lançados.":"Acesso ao plano selecionado.")+(price.promotion?" Oferta até "+A.promotionDeadline(price.promotion.endsAt)+".":"");
+    $("confirm-price").textContent=A.money(selectedAmount,plan.currency);
     $("confirm-panel").hidden=false;
     $("confirm-panel").scrollIntoView({block:"nearest",behavior:"smooth"});
   }
@@ -157,7 +221,7 @@
     const profile=await A.profile(user);
     if(profile.role==="admin"){A.go("admin.html");return null;}
     const [enrollments,languages,catalog]=await Promise.all([A.enrollments(),A.myLanguages(),A.catalog()]);
-    return {user,profile,enrollments,languages,catalog};
+    return {user,profile,enrollments,languages,catalog,catalogStale:false};
   }
   async function refresh({paymentId=null,message=null}={}){
     if(busy)return;
@@ -195,13 +259,18 @@
   $("confirm-create").addEventListener("click",async()=>{
     if(busy||!state||!selectedPlan)return;
     const plan=state.catalog.offers.find(p=>p.id===selectedPlan);
-    if(!plan||offerBlockReason(plan)){clearSelection();return;}
+    const quote=selectedAmount,price=plan?A.offerPriceState(plan):null;
+    if(!plan||!price||price.syncing||price.amountCents!==quote||offerBlockReason(plan)){
+      clearSelection();
+      await refresh({message:"Confira as ofertas atualizadas e confirme novamente."});return;
+    }
     lock(true);notice("Criando sua matrícula…");
-    let created=null;
-    try{created=await A.createEnrollment(plan.id);}
-    catch(error){notice(A.errorText(error),true);clearSelection();}
+    let created=null,changed=false;
+    try{created=await A.createEnrollment(plan.id,quote);}
+    catch(error){changed=A.isPriceChanged(error);notice(A.errorText(error),true);clearSelection();}
     finally{lock(false);}
     if(created)await refresh({paymentId:created,message:"Matrícula criada. Acompanhe o status e as instruções de pagamento."});
+    else if(changed)await refresh({message:"O valor mudou. Confira o novo preço e confirme novamente. Nenhuma nova matrícula foi criada."});
   });
   $("close-payment").addEventListener("click",()=>{if(!busy)clearPayment();});
   $("copy-pix").addEventListener("click",async()=>{
