@@ -174,3 +174,26 @@
 @media(prefers-reduced-motion:reduce) {
   .global-home.has-reveal .reveal:not(.visible) { opacity:1; transform:none; }
 }
+
+/* Etapa 61 — promoção comercial, com vigência confirmada pelo banco. */
+.global-home [hidden] { display:none !important; }
+.global-home .global-offer-banner { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 7%; background:#dce4d3; color:#183d32; border-bottom:1px solid #b9c9b0; }
+.global-home .global-offer-content { min-width:0; }
+.global-home .global-offer-kicker { display:block; font-size:10px; letter-spacing:.14em; font-weight:800; margin-bottom:6px; }
+.global-home .global-offer-content strong { display:block; font:700 clamp(24px,3vw,36px)/1.12 var(--display); letter-spacing:-.05em; }
+.global-home .global-offer-content p,.global-home .global-offer-action p { font-size:12px; line-height:1.5; color:#315c48; margin-top:5px; }
+.global-home .global-offer-action { display:flex; flex-direction:column; align-items:flex-end; gap:9px; text-align:right; }
+.global-home .global-offer-action a { display:inline-flex; align-items:center; gap:18px; background:var(--forest); color:var(--cream); font-size:12px; font-weight:700; padding:12px 17px; }
+.global-home .global-offer-action a:hover { background:var(--pine); }
+.global-home .combo-plan-heading { display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+.global-home .combo-discount { font-size:11px; font-weight:800; letter-spacing:.05em; color:var(--cream); background:var(--forest); padding:7px 11px; }
+.global-home .combo-regular-price { margin-top:19px; color:#526b58; font-size:14px; text-decoration:line-through; text-decoration-thickness:1px; }
+.global-home .combo-regular-price:not([hidden]) + .plan-price { margin-top:5px; }
+.global-home .combo-promotion-terms { color:#315c48; font-size:12px; line-height:1.6; font-weight:600; margin-top:12px; }
+.global-home .plan-price.price-unconfirmed { font-size:clamp(22px,3vw,32px); letter-spacing:-.035em; white-space:normal; }
+@media(max-width:700px) {
+  .global-home .global-offer-banner { align-items:flex-start; flex-direction:column; gap:13px; padding:20px 6%; }
+  .global-home .global-offer-action { flex-direction:row; align-items:center; justify-content:space-between; text-align:left; width:100%; flex-wrap:wrap; gap:9px; }
+  .global-home .global-offer-action p { margin-top:0; max-width:215px; }
+  .global-home .global-offer-action a { padding:10px 13px; gap:8px; }
+}
