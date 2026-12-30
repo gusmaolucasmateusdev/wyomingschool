@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#183d32">
-  <meta name="description" content="Wyoming School Global — uma escola, múltiplos idiomas. Conheça nossos cursos de inglês, espanhol, italiano, francês e alemão.">
-  <title>Wyoming School Global — </title>
+  <meta name="description" content="Wyoming School Global — uma escola, múltiplos idiomas. Conheça os idiomas disponíveis e em preparação, os cursos individuais e o combo completo.">
+  <title>Wyoming School Global — One place. The whole world.</title>
   <link rel="icon" type="image/png" href="assets/logo-symbol.png">
   <link rel="apple-touch-icon" href="assets/logo-symbol.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="global-home.css">
+  <link rel="stylesheet" href="global-home.css?v=61">
 </head>
 <body class="global-home" id="top">
   <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
@@ -34,7 +34,7 @@
       <a href="#faq">Dúvidas</a>
     </nav>
     <div class="header-actions">
-      <a class="header-cta" href="acesso.html?modo=login">Área do aluno <span aria-hidden="true"></span></a>
+      <a class="header-cta" href="acesso.html?modo=login">Área do aluno<span aria-hidden="true"></span></a>
       <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-navigation">
         <span></span><span></span>
       </button>
@@ -42,13 +42,25 @@
   </header>
 
   <main id="main-content">
+    <section class="global-offer-banner" id="global-offer-banner" aria-label="Oferta do combo completo" hidden>
+      <div class="global-offer-content">
+        <span class="global-offer-kicker" id="global-offer-kicker">OFERTA POR TEMPO LIMITADO</span>
+        <strong id="global-offer-title"></strong>
+        <p id="global-offer-detail"></p>
+      </div>
+      <div class="global-offer-action">
+        <p id="global-offer-deadline"></p>
+        <a href="#matricula">Conhecer o combo<span aria-hidden="true"></span></a>
+      </div>
+    </section>
     <section class="hero global-hero" aria-labelledby="hero-title">
       <div class="hero-image" aria-hidden="true"></div>
       <div class="hero-shade" aria-hidden="true"></div>
       <div class="hero-content reveal">
-        <p class="eyebrow light"><span></span>LANGUAGES FOR REAL LIFE.</p>
+        <p class="eyebrow light"><span></span>ONE PLACE. THE WHOLE WORLD.</p>
         <h1 id="hero-title">Explore<br><em>o mundo.</em></h1>
         <p class="hero-copy">Novos idiomas, novas possibilidades. Aprenda a se comunicar com confiança e descubra até onde uma língua pode levar você.</p>
+        
       </div>
       <div class="hero-bottom" aria-hidden="true">
         <span>WYOMING SCHOOL</span>
@@ -61,37 +73,62 @@
           <p class="eyebrow dark"><span></span>ESCOLHA SEU IDIOMA</p>
           <h2 id="languages-title">Uma escola.<br><em>Um mundo de possibilidades.</em></h2>
         </div>
-        <p class="heading-note">Comece por um idioma ou prepare-se para explorar vários. Os cursos da plataforma Global serão liberados conforme a conclusão de cada conteúdo.</p>
+        <p class="heading-note">Comece pelos idiomas disponíveis. Os próximos cursos estarão acessíveis aos alunos do combo assim que forem lançados.</p>
       </div>
-      <!-- Catálogo inicial conhecido. O JavaScript o atualiza com o Supabase V2. -->
+      <!-- Nomes conhecidos; a disponibilidade e os preços são confirmados pelo Supabase V2. -->
       <div class="language-grid" id="language-grid" aria-label="Catálogo de idiomas">
         <article class="language-card" data-language-code="en">
           <div class="language-card-top"><span class="language-flag" aria-hidden="true">🇺🇸</span><span class="language-code">EN</span></div>
           <div class="language-card-main"><h3>Inglês</h3><p>English</p></div>
-          <div class="language-card-bottom"><span class="language-status coming-soon"><i aria-hidden="true"></i>Em breve</span></div>
+          <div class="language-card-bottom"><span class="language-status unavailable"><i aria-hidden="true"></i>Consultar</span></div>
         </article>
         <article class="language-card" data-language-code="es">
           <div class="language-card-top"><span class="language-flag" aria-hidden="true">🇪🇸</span><span class="language-code">ES</span></div>
           <div class="language-card-main"><h3>Espanhol</h3><p>Español</p></div>
-          <div class="language-card-bottom"><span class="language-status coming-soon"><i aria-hidden="true"></i>Em breve</span></div>
+          <div class="language-card-bottom"><span class="language-status unavailable"><i aria-hidden="true"></i>Consultar</span></div>
         </article>
         <article class="language-card" data-language-code="it">
           <div class="language-card-top"><span class="language-flag" aria-hidden="true">🇮🇹</span><span class="language-code">IT</span></div>
           <div class="language-card-main"><h3>Italiano</h3><p>Italiano</p></div>
-          <div class="language-card-bottom"><span class="language-status coming-soon"><i aria-hidden="true"></i>Em breve</span></div>
+          <div class="language-card-bottom"><span class="language-status unavailable"><i aria-hidden="true"></i>Consultar</span></div>
         </article>
         <article class="language-card" data-language-code="fr">
           <div class="language-card-top"><span class="language-flag" aria-hidden="true">🇫🇷</span><span class="language-code">FR</span></div>
           <div class="language-card-main"><h3>Francês</h3><p>Français</p></div>
-          <div class="language-card-bottom"><span class="language-status coming-soon"><i aria-hidden="true"></i>Em breve</span></div>
+          <div class="language-card-bottom"><span class="language-status unavailable"><i aria-hidden="true"></i>Consultar</span></div>
         </article>
         <article class="language-card" data-language-code="de">
           <div class="language-card-top"><span class="language-flag" aria-hidden="true">🇩🇪</span><span class="language-code">DE</span></div>
           <div class="language-card-main"><h3>Alemão</h3><p>Deutsch</p></div>
-          <div class="language-card-bottom"><span class="language-status coming-soon"><i aria-hidden="true"></i>Em breve</span></div>
+          <div class="language-card-bottom"><span class="language-status unavailable"><i aria-hidden="true"></i>Consultar</span></div>
+        </article>
+        <article class="language-card" data-language-code="ko">
+          <div class="language-card-top"><span class="language-flag" aria-hidden="true">🇰🇷</span><span class="language-code">KO</span></div>
+          <div class="language-card-main"><h3>Coreano</h3><p>한국어</p></div>
+          <div class="language-card-bottom"><span class="language-status unavailable"><i aria-hidden="true"></i>Consultar</span></div>
+        </article>
+        <article class="language-card" data-language-code="ja">
+          <div class="language-card-top"><span class="language-flag" aria-hidden="true">🇯🇵</span><span class="language-code">JA</span></div>
+          <div class="language-card-main"><h3>Japonês</h3><p>日本語</p></div>
+          <div class="language-card-bottom"><span class="language-status unavailable"><i aria-hidden="true"></i>Consultar</span></div>
+        </article>
+        <article class="language-card" data-language-code="zh">
+          <div class="language-card-top"><span class="language-flag" aria-hidden="true">🇨🇳</span><span class="language-code">ZH</span></div>
+          <div class="language-card-main"><h3>Mandarim</h3><p>普通话</p></div>
+          <div class="language-card-bottom"><span class="language-status unavailable"><i aria-hidden="true"></i>Consultar</span></div>
+        </article>
+        <article class="language-card" data-language-code="ru">
+          <div class="language-card-top"><span class="language-flag" aria-hidden="true">🇷🇺</span><span class="language-code">RU</span></div>
+          <div class="language-card-main"><h3>Russo</h3><p>Русский</p></div>
+          <div class="language-card-bottom"><span class="language-status unavailable"><i aria-hidden="true"></i>Consultar</span></div>
+        </article>
+        <article class="language-card" data-language-code="nl">
+          <div class="language-card-top"><span class="language-flag" aria-hidden="true">🇳🇱</span><span class="language-code">NL</span></div>
+          <div class="language-card-main"><h3>Holandês</h3><p>Nederlands</p></div>
+          <div class="language-card-bottom"><span class="language-status unavailable"><i aria-hidden="true"></i>Consultar</span></div>
         </article>
       </div>
-      <p class="catalog-note" id="catalog-note" role="status">Catálogo inicial da plataforma Global.</p>
+      <p class="catalog-note" id="catalog-note" role="status">Confirmando a disponibilidade dos cursos…</p>
     </section>
 
     <section class="method global-method" id="metodo" aria-labelledby="method-title">
@@ -106,7 +143,7 @@
           <div><span aria-hidden="true">3</span><p><b>Fale desde o início</b>Pratique a pronúncia e desenvolva confiança.</p></div>
           <div><span aria-hidden="true">4</span><p><b>Revise com inteligência</b>Retome conteúdos a partir dos seus erros.</p></div>
         </div>
-        <a class="text-link light-link" href="#experiencia">Veja como funciona uma aula <span aria-hidden="true"></span></a>
+        <a class="text-link light-link" href="#experiencia">Veja como funciona uma aula<span aria-hidden="true"></span></a>
       </div>
     </section>
 
@@ -143,7 +180,7 @@
         <p class="eyebrow dark"><span></span>POR DENTRO DE CADA AULA</p>
         <h2 id="experience-title">Aprenda.<br>Pratique.<br><em>Avance.</em></h2>
         <p>Uma sequência de atividades para construir conhecimento, testar a compreensão e acompanhar sua evolução.</p>
-        <a class="text-link dark-link" href="#matricula">Conheça as formas de acesso <span aria-hidden="true"></span></a>
+        <a class="text-link dark-link" href="#matricula">Conheça as formas de acesso<span aria-hidden="true"></span></a>
       </div>
       <div class="lesson-steps reveal">
         <div class="step"><span aria-hidden="true">1</span><div><b>Revisão</b><small>Retome o que precisa ficar.</small></div></div>
@@ -167,7 +204,7 @@
       <div class="plan-grid reveal">
         <article class="plan-card" id="individual-plan">
           <p class="plan-name">Curso individual</p>
-          <p class="plan-price" id="individual-plan-price"><span>R$</span> 149<span>,00</span></p>
+          <p class="plan-price price-unconfirmed" id="individual-plan-price">Consultar valor</p>
           <p class="plan-payment" id="individual-payment-label">Pagamento único por idioma</p>
           <hr>
           <p class="plan-description">Para quem quer se concentrar em um idioma de cada vez.</p>
@@ -177,24 +214,26 @@
             <li>Acompanhamento do progresso</li>
             <li>Certificação conforme os critérios do curso</li>
           </ul>
-          <a class="plan-link" id="individual-plan-link" href="#idiomas">Ver idiomas <span aria-hidden="true"></span></a>
+          <a class="plan-link" id="individual-plan-link" href="#idiomas">Ver idiomas <span aria-hidden="true">↗</span></a>
         </article>
         <article class="plan-card plan-card-featured" id="combo-plan">
-          <p class="plan-name">Combo completo</p>
-          <p class="plan-price" id="combo-plan-price"><span>R$</span> 1.000<span>,00</span></p>
+          <div class="combo-plan-heading"><p class="plan-name">Combo completo</p><span id="combo-discount" class="combo-discount" hidden></span></div>
+          <p id="combo-regular-price" class="combo-regular-price" hidden></p>
+          <p class="plan-price price-unconfirmed" id="combo-plan-price">Consultar valor</p>
           <p class="plan-payment">Pagamento único</p>
+          <p class="combo-promotion-terms" id="combo-promotion-terms" hidden></p>
           <hr>
-          <p class="plan-description">Para quem quer ampliar as possibilidades de aprendizado.</p>
+          <p class="plan-description" id="combo-scope">Acesso aos idiomas atuais e aos futuros cursos conforme os lançamentos.</p>
           <ul class="plan-includes">
             <li>Todos os idiomas da plataforma Global</li>
             <li>Futuros idiomas incluídos, quando lançados</li>
             <li>Progressão independente em cada curso</li>
             <li>Aulas, quizzes, revisões e certificações</li>
           </ul>
-          <a class="plan-link" id="combo-plan-link" href="#idiomas">Conhecer o catálogo <span aria-hidden="true"></span></a>
+          <a class="plan-link" id="combo-plan-link" href="#idiomas">Conhecer o catálogo<span aria-hidden="true"></span></a>
         </article>
       </div>
-      <p class="plans-notice" id="plans-notice" aria-live="polite">Matrículas em breve. Os valores são os previstos para a plataforma Global; a contratação será habilitada após a liberação dos cursos.</p>
+      <p class="plans-notice" id="plans-notice" aria-live="polite">Consultando valores e disponibilidade das matrículas…</p>
     </section>
 
     <section class="faq section-pad" id="faq" aria-labelledby="faq-title">
@@ -202,11 +241,11 @@
       <div class="faq-list reveal">
         <details><summary>Preciso ter conhecimento prévio do idioma?<span aria-hidden="true">+</span></summary><p>Não para começar pelo nível inicial. A proposta é oferecer uma jornada estruturada, respeitando a evolução de cada aluno.</p></details>
         <details><summary>Como funciona o curso individual?<span aria-hidden="true">+</span></summary><p>Você escolhe um idioma disponível e realiza um pagamento único pelo valor exibido na matrícula. O acesso fica vinculado ao curso contratado e aos critérios de progressão.</p></details>
-        <details><summary>O que está incluído no combo completo?<span aria-hidden="true">+</span></summary><p>O combo inclui os idiomas atuais e os futuros idiomas da plataforma Global. Cada novo curso fica acessível ao aluno do combo quando for disponibilizado.</p></details>
+        <details><summary>O que está incluído no combo completo?<span aria-hidden="true">+</span></summary><p>O combo inclui os cursos disponíveis e os futuros idiomas da plataforma Global, sem novo pagamento pelo lançamento. Cada curso fica acessível ao aluno do combo quando for disponibilizado.</p></details>
         <details><summary>Os cursos já estão disponíveis?<span aria-hidden="true">+</span></summary><p id="faq-availability">Acompanhe a seção de idiomas para consultar a disponibilidade de cada curso. As matrículas serão habilitadas após a preparação e os testes.</p></details>
         <details><summary>Posso avançar no meu próprio ritmo?<span aria-hidden="true">+</span></summary><p>Sim. O aprendizado será organizado em aulas e módulos, com progressão de acordo com as atividades e os critérios definidos em seu curso.</p></details>
         <details><summary>Os cursos terão certificados?<span aria-hidden="true">+</span></summary><p>A plataforma foi estruturada para emitir certificados por idioma, conforme os requisitos de conclusão estabelecidos para cada curso.</p></details>
-        <details><summary>Já sou aluno da Wyoming School de inglês. Meu acesso muda?<span aria-hidden="true">+</span></summary><p>Não. O curso original permanece no <a href="https://wyomingschool.com.br/">endereço principal da Wyoming School</a>. A plataforma Global terá seu próprio cadastro e suas próprias matrículas.</p></details>
+        <details><summary>Já sou aluno da Wyoming School de inglês. Meu acesso muda?<span aria-hidden="true">+</span></summary><p>Não. O curso original permanece no <a href="https://wyomingschool.com.br/">endereço principal da Wyoming School</a>. A plataforma Global possui seu próprio cadastro e suas próprias matrículas.</p></details>
       </div>
     </section>
   </main>
@@ -216,7 +255,7 @@
       <a class="brand brand-footer" href="#top" aria-label="Wyoming School Global, início">
         <img src="assets/logo-white.png" alt="Wyoming School" class="brand-logo" loading="lazy">
       </a>
-      <p>Languages<br><em>for real life.</em></p>
+      <p>One place.<br><em>The whole world.</em></p>
       <div class="footer-links"><a href="validar.html">Validar certificado</a><a href="https://wyomingschool.com.br/">Wyoming School English</a><a href="#top">Voltar ao início</a></div>
     </div>
     <div class="footer-bottom"><span>© <span id="year">2026</span> WYOMING SCHOOL.</span><span>DESENVOLVIDA POR GUSMÃO TECNOLOGIA.</span><a href="mailto:contato@wyomingschool.com.br">FALE CONOSCO</a></div>
@@ -224,8 +263,8 @@
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
   <script src="supabase.js" defer></script>
-  <script src="global-account.js" defer></script>
+  <script src="global-account.js?v=61" defer></script>
   <script src="global-payment.js" defer></script>
-  <script src="global-home.js" defer></script>
+  <script src="global-home.js?v=61" defer></script>
 </body>
 </html>
