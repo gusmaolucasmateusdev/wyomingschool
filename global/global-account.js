@@ -27,6 +27,33 @@
     if (!Number.isSafeInteger(cents) || cents <= 0 || currency !== "BRL") throw new Error("invalid_amount");
     return new Intl.NumberFormat("pt-BR", { style:"currency", currency }).format(cents / 100);
   }
+  // Preço e vigência vêm do plano no banco; o relógio local apenas melhora a interface.
+  // A RPC e o trigger no Supabase são a autoridade, inclusive se o relógio local divergir.
+  function offerPriceState(plan, now=Date.now()) {
+    money(plan.amount_cents,plan.currency);
+    const end=plan.promotion_ends_at,regular=plan.regular_amount_cents;
+    if(end==null && regular==null)
+      return {amountCents:plan.amount_cents,promotion:null,syncing:false};
+    const endsAt=typeof end==="string"?Date.parse(end):NaN;
+    if(!Number.isFinite(endsAt)||!Number.isSafeInteger(regular)||regular<=plan.amount_cents)
+      throw new Error("invalid_amount");
+    if(now>=endsAt)
+      return {amountCents:regular,promotion:null,syncing:true,endsAt};
+    return {amountCents:plan.amount_cents,promotion:{
+      endsAt,regularAmountCents:regular,
+      discountPercent:Math.floor((regular-plan.amount_cents)*100/regular)
+    },syncing:false,endsAt};
+  }
+  function promotionDeadline(endsAt) {
+    const last=new Date(endsAt-1);
+    const options={timeZone:"America/Belem"};
+    const day=new Intl.DateTimeFormat("pt-BR",{...options,day:"2-digit",month:"2-digit",year:"numeric"}).format(last);
+    const hour=new Intl.DateTimeFormat("pt-BR",{...options,hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(last);
+    return day+" às "+hour+" (horário de Belém)";
+  }
+  function isPriceChanged(error) {
+    return String(error?.message||"").toUpperCase().includes("WYOMING_PRICE_CHANGED");
+  }
   function paymentReady(config=window.WyomingPayment) {
     return Boolean(config?.enabled===true &&
       typeof config.pixKey==="string"&&config.pixKey.trim() &&
@@ -69,7 +96,7 @@
         .select("id,code,slug,name,native_name,flag_emoji,status,is_visible,position")
         .eq("is_visible",true).in("status",["available","coming_soon"]).order("position",{ascending:true})),
       read(client.from("access_plans")
-        .select("id,code,name,description,plan_type,amount_cents,currency,includes_future_languages,is_active,is_visible,position")
+        .select("id,code,name,description,plan_type,amount_cents,currency,includes_future_languages,is_active,is_visible,position,promotion_ends_at,regular_amount_cents")
         .eq("is_active",true).eq("is_visible",true).order("position",{ascending:true})),
       read(client.from("plan_languages").select("plan_id,language_id"))
     ]);
@@ -80,7 +107,7 @@
     for (const plan of plans) {
       if (!validId(plan.id) || plan.is_active!==true || plan.is_visible!==true ||
           !["single","bundle","all_access"].includes(plan.plan_type)) continue;
-      try { money(plan.amount_cents,plan.currency); } catch { continue; }
+      try { offerPriceState(plan); } catch { continue; }
       const included = [...new Set(links.filter(l=>l.plan_id===plan.id).map(l=>l.language_id))]
         .map(id=>byId.get(id)).filter(Boolean).sort((a,b)=>a.position-b.position);
       // Um curso individual só pode ser contratado quando o idioma está disponível.
@@ -91,9 +118,11 @@
     }
     return {languages:publicLanguages,offers};
   }
-  async function createEnrollment(planId) {
+  async function createEnrollment(planId,expectedAmountCents) {
     if (!validId(planId)) throw new Error("invalid_plan");
-    const id=await read(db().rpc("create_enrollment",{p_plan_id:planId}));
+    money(expectedAmountCents);
+    // O banco confirma o valor exibido. Divergências revertem a tentativa inteira.
+    const id=await read(db().rpc("create_enrollment_at_price",{p_plan_id:planId,p_expected_amount_cents:expectedAmountCents}));
     if (!validId(id)) throw new Error("invalid_enrollment_response");
     return id;
   }
@@ -120,6 +149,7 @@
     if(code==="weak_password"||msg.includes("password should be")||msg.includes("weak password")) return "Escolha uma senha segura com pelo menos oito caracteres.";
     if(code==="user_already_exists"||msg.includes("already registered")) return "Se você já possui uma conta, utilize a opção Entrar.";
     if(msg.includes("invalid_profile")) return "Seu perfil ainda não está disponível. Entre em contato com a escola.";
+    if(isPriceChanged(error)) return "O valor do plano mudou. Confira o preço atualizado e confirme novamente. Nenhuma nova matrícula foi criada.";
     if(msg.includes("invalid_amount")) return "Não foi possível validar o valor da matrícula. Não efetue pagamento.";
     if(msg.includes("connection_unavailable")||msg.includes("failed to fetch")||msg.includes("network")) return "Não foi possível conectar ao sistema. Verifique sua conexão e tente novamente.";
     return "Não foi possível concluir a operação. Tente novamente ou entre em contato com a Wyoming School.";
@@ -133,5 +163,5 @@
   const STATUS = Object.freeze({
     pending:"Aguardando pagamento",active:"Aprovada",blocked:"Bloqueada",cancelled:"Cancelada",refunded:"Reembolsada"
   });
-  window.WyomingAccount=Object.freeze({db,url,go,read,user,profile,enrollments,myLanguages,catalog,createEnrollment,money,paymentReady,validId,routeAfterLogin,redirectAuthenticated,errorText,node,STATUS});
+  window.WyomingAccount=Object.freeze({db,url,go,read,user,profile,enrollments,myLanguages,catalog,createEnrollment,money,offerPriceState,promotionDeadline,isPriceChanged,paymentReady,validId,routeAfterLogin,redirectAuthenticated,errorText,node,STATUS});
 })();
