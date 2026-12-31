@@ -1,123 +1,74 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#183d32">
-  <meta name="robots" content="noindex,nofollow">
-  <meta name="referrer" content="no-referrer">
-
-  <title>Validar certificado — Wyoming School Global</title>
-  <!-- WYOMING SCHOOL — OFFICIAL FAVICON -->
-
-  <link rel="icon" type="image/png" href="assets/logo-symbol.png">
-  <link rel="apple-touch-icon" href="assets/logo-symbol.png">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="validar.css?v=97">
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#183d32">
+<title>Learning Space — Wyoming School Global</title>
+<link rel="icon" type="image/png" href="assets/logo-symbol.png">
+<link rel="apple-touch-icon" href="assets/logo-symbol.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="global-student.css?v=97">
+<link rel="stylesheet" href="global-learning.css?v=97">
+<link rel="stylesheet" href="global-documents.css?v=97">
 </head>
-
 <body>
-
-  <!-- CABEÇALHO -->
-
-  <header>
-
-    <a href="index.html" class="brand" aria-label="Wyoming School, início">
-
-      <img
-        src="assets/logo-white.png"
-        alt="Wyoming School"
-        class="brand-logo"
-      >
-
-    </a>
-
-    <span class="header-slogan">
-      LANGUAGES FOR REAL LIFE.
-    </span>
-
-  </header>
-
-  <!-- CONTEÚDO PRINCIPAL -->
-
+<div id="gate" class="gate" role="status">
+  <img src="assets/logo-transparent.png" alt="Wyoming School">
+  <p id="gate-message">Verificando sua conta…</p>
+  <button id="retry-account" class="primary" type="button" hidden>Tentar novamente</button>
+  <a href="acesso.html">Voltar ao acesso</a>
+</div>
+<div id="app" class="app" hidden>
+  <aside class="sidebar">
+    <a class="brand" href="index.html"><img src="assets/logo-white.png" alt="Wyoming School"><span>LEARNING SPACE</span></a>
+    <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="sidebar-navigation">Menu <span aria-hidden="true">☰</span></button>
+    <div id="sidebar-navigation" class="sidebar-navigation">
+      <nav aria-label="Área do aluno">
+        <p class="nav-label">PLATAFORMA</p>
+        <button data-view="languages" class="nav-button active" aria-current="page"><span aria-hidden="true">◎</span> Meus idiomas</button>
+        <button data-view="certificate_archive" class="nav-button"><span aria-hidden="true">◇</span> Meus certificados</button>
+        <div id="course-navigation" hidden>
+          <p class="nav-label" id="nav-language">CURSO</p>
+          <button data-view="overview" class="nav-button"><span aria-hidden="true">◫</span> Visão geral</button>
+          <button data-view="journey" class="nav-button"><span aria-hidden="true">≡</span> Minha jornada</button>
+          <button data-view="progress" class="nav-button"><span aria-hidden="true">↗</span> Meu progresso</button>
+          <button data-view="favorites" class="nav-button"><span aria-hidden="true">♡</span> Favoritos</button>
+          <button data-view="review" class="nav-button"><span aria-hidden="true">⟳</span> Revisão diária</button>
+          <button data-view="assessments" class="nav-button"><span aria-hidden="true">✓</span> Avaliações</button>
+          <button data-view="certificates" class="nav-button"><span aria-hidden="true">◇</span> Certificados</button>
+        </div>
+        <p class="nav-label">CONTA</p>
+        <a class="nav-button" href="matricula.html"><span aria-hidden="true">▤</span> Minha conta e planos</a>
+        <a class="nav-button" href="index.html"><span aria-hidden="true">↖</span> Site da escola</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="student"><span id="initials" class="avatar"></span><div><strong id="student-name"></strong><small>Estudante</small></div></div>
+        <button id="logout" type="button" class="logout">Sair da plataforma <span aria-hidden="true"></span></button>
+      </div>
+    </div>
+  </aside>
   <main>
-
-    <p class="eyebrow">
-      CERTIFICATE VERIFICATION
-    </p>
-
-    <h1>Validação de certificados.</h1>
-
-    <p>
-      Consulte a autenticidade de um certificado de
-      conclusão emitido pela Wyoming School Global.
-    </p>
-
-    <!-- FORMULÁRIO DE VALIDAÇÃO -->
-
-    <form id="verify">
-
-      <label for="code">
-        Código de verificação
-      </label>
-
-      <input
-        id="code"
-        required
-        maxlength="36"
-        autocomplete="off"
-        spellcheck="false"
-        placeholder="xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
-      >
-
-      <button type="submit">
-        Verificar certificado
-      </button>
-
-    </form>
-
-    <!-- RESULTADO DA CONSULTA -->
-
-    <section
-      id="result"
-      aria-live="polite"
-      hidden
-    ></section>
-
-    <!-- INFORMAÇÕES IMPORTANTES -->
-
-    <p class="note">
-      Certificados de conclusão da trilha, não exames
-      independentes de proficiência. Compare os dados
-      retornados com o documento recebido.
-    </p>
-
-    <a href="index.html" class="back-link">
-      Voltar ao site
-    </a>
-
+    <header class="topbar"><div><p class="eyebrow">ONE PLACE. THE WHOLE WORLD.</p><h1 id="page-title" tabindex="-1">Meus idiomas</h1></div><div class="topbar-actions"><span id="account-status" class="status-chip"></span><button id="refresh" class="outline" type="button">Atualizar <span aria-hidden="true">↻</span></button></div></header>
+    <div class="content">
+      <p id="notice" class="notice" role="status" hidden></p>
+      <section id="view" aria-live="polite" aria-busy="false"></section>
+      <footer>Wyoming School Global <span>One place. The whole world.</span></footer>
+    </div>
   </main>
-
-  <!-- RODAPÉ -->
-
-  <footer>
-    WYOMING SCHOOL GLOBAL — LANGUAGES FOR REAL LIFE.
-  </footer>
-
-  <!-- SCRIPTS -->
-
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="supabase.js?v=97"></script>
-  <script src="global-verify.js?v=97"></script>
-
+</div>
+<noscript>Ative o JavaScript para acessar sua área do aluno.</noscript>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+<script src="supabase.js?v=97" defer></script>
+<script src="global-account.js?v=97" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/jspdf@3.0.4/dist/jspdf.umd.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js" defer></script>
+<script src="global-certificate-pdf.js?v=97" defer></script>
+<script src="global-certificates.js?v=97" defer></script>
+<script src="global-materials.js?v=97" defer></script>
+<script src="global-learning.js?v=97" defer></script>
+<script src="global-student.js?v=97" defer></script>
 </body>
-
 </html>
