@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183d32">
+  <title>Acesse sua conta — Wyoming School Global</title>
+  <link rel="icon" type="image/png" href="assets/logo-symbol.png"><link rel="apple-touch-icon" href="assets/logo-symbol.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=97"><link rel="stylesheet" href="global-account.css?v=97">
+</head>
+<body class="auth-page global-account">
+  <header class="auth-header">
+    <a class="brand" href="index.html" aria-label="Wyoming School Global, início"><img src="assets/logo-transparent.png" alt="Wyoming School" class="brand-logo"></a>
+    <a href="index.html" class="auth-back">Voltar ao site ↗</a>
+  </header>
+  <main class="auth-main">
+    <section class="auth-intro">
+      <p class="eyebrow dark"><span></span>WYOMING SCHOOL GLOBAL</p>
+      <h1>Seu próximo capítulo começa <em>aqui.</em></h1>
+      <p>Uma conta para sua jornada em diferentes idiomas. Cadastre-se para conhecer os cursos e acompanhar suas matrículas.</p>
+      <div class="access-summary">
+        <div><span>Curso individual</span><strong>R$ 149,00</strong><small>Por idioma escolhido</small></div>
+        <div><span>Combo completo</span><strong>R$ 1.000,00</strong><small>Inclui os futuros idiomas</small></div>
+      </div>
+      <p class="auth-note">Criar a conta é gratuito e não gera cobrança. As matrículas serão disponibilizadas conforme a liberação dos cursos.</p>
+    </section>
+    <section class="auth-card" aria-label="Acesso à sua conta">
+      <div class="auth-tabs" aria-label="Escolha o tipo de acesso">
+        <button type="button" class="auth-tab" data-mode="cadastro" aria-pressed="false">Criar conta</button>
+        <button type="button" class="auth-tab active" data-mode="login" aria-pressed="true">Entrar</button>
+      </div>
+      <div id="signup-panel" hidden>
+        <div class="auth-card-heading"><span>WELCOME TO WYOMING</span><h2>Comece sua jornada.</h2><p>Crie sua conta gratuita na plataforma Global.</p></div>
+        <form id="signup-form">
+          <label for="signup-name">Nome completo</label><input id="signup-name" type="text" placeholder="Como podemos chamar você?" autocomplete="name" maxlength="120" required>
+          <label for="signup-email">E-mail</label><input id="signup-email" type="email" placeholder="seuemail@exemplo.com" autocomplete="email" maxlength="254" required>
+          <label for="signup-phone">WhatsApp</label><input id="signup-phone" type="tel" placeholder="(91) 99999-9999" autocomplete="tel" maxlength="24" required>
+          <label for="signup-password">Senha</label><input id="signup-password" type="password" placeholder="Mínimo de 8 caracteres" minlength="8" autocomplete="new-password" required>
+          <label for="signup-confirm">Confirme sua senha</label><input id="signup-confirm" type="password" placeholder="Digite sua senha novamente" minlength="8" autocomplete="new-password" required>
+          <button class="auth-submit" type="submit">Criar minha conta <span aria-hidden="true">↗</span></button>
+        </form>
+      </div>
+      <div id="login-panel">
+        <div class="auth-card-heading"><span>WELCOME BACK</span><h2>Bom ter você de volta.</h2><p>Entre e acompanhe seus idiomas e matrículas.</p></div>
+        <form id="login-form">
+          <label for="login-email">E-mail</label><input id="login-email" type="email" placeholder="seuemail@exemplo.com" autocomplete="email" required>
+          <label for="login-password">Senha</label><input id="login-password" type="password" placeholder="Sua senha" autocomplete="current-password" required>
+          <div class="auth-recovery"><a href="recuperar.html">Esqueci minha senha</a></div>
+          <button class="auth-submit" type="submit">Entrar na minha conta <span aria-hidden="true">↗</span></button>
+        </form>
+        <div class="auth-confirmation"><p>Ainda não confirmou seu e-mail?</p><button type="button" id="resend-confirmation" class="auth-text-button">Reenviar e-mail de confirmação</button></div>
+      </div>
+      <div id="auth-message" class="auth-message" role="status" aria-live="polite" hidden></div>
+      <noscript><p class="auth-message error">Ative o JavaScript para entrar ou criar uma conta.</p></noscript>
+      <p class="auth-separate">Sua conta da Global é independente do <a href="https://wyomingschool.com.br/">curso de inglês original</a>.</p>
+    </section>
+  </main>
+  <footer class="auth-footer"><span>© <span id="year">2026</span> WYOMING SCHOOL GLOBAL</span><span>LANGUAGES FOR REAL LIFE.</span></footer>
+  <script>window.wyomingAccessInitialURL=window.location.href;</script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="supabase.js?v=97" defer></script><script src="global-account.js?v=97" defer></script><script src="global-access.js?v=97" defer></script>
+</body>
+</html>
